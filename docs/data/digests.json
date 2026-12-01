@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-01",
+  "drive_url": "https://docs.google.com/document/d/10uMvU7u7NnL5b9gPuhHz5PrjOoEFzjdnAzHGUJWc6kM/edit",
+  "latest_url": "https://docs.google.com/document/d/1pU_qedEUjRd5C6kZpRF3w-_njpS6_zsmQIqwBUvN0kw/edit",
+  "folder_url": "https://drive.google.com/drive/folders/10LXhVLmbA6xekUOXLUgVO_JFM9BjCw6d",
+  "n_events": 11,
+  "n_signals": 0,
+  "n_sensors": 0
+ },
+ {
   "date": "2026-11-30",
   "drive_url": "https://docs.google.com/document/d/13xSh5ZiDDKitTLNTbhm8xj5SauK8eCV-0VhCM6XV_rw/edit",
   "latest_url": "https://docs.google.com/document/d/1pU_qedEUjRd5C6kZpRF3w-_njpS6_zsmQIqwBUvN0kw/edit",
@@ -529,14 +538,5 @@
   "n_events": 13,
   "n_signals": 0,
   "n_sensors": 0
- },
- {
-  "date": "2026-10-02",
-  "drive_url": "https://docs.google.com/document/d/1ZQSXgl4xYsFGqVkkoC1z_swtTxm30v_bgbdwOg2g3fA/edit",
-  "latest_url": "https://docs.google.com/document/d/1pU_qedEUjRd5C6kZpRF3w-_njpS6_zsmQIqwBUvN0kw/edit",
-  "folder_url": "https://drive.google.com/drive/folders/10LXhVLmbA6xekUOXLUgVO_JFM9BjCw6d",
-  "n_events": 15,
-  "n_signals": 1,
-  "n_sensors": 1
  }
 ]
