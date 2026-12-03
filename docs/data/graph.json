@@ -124,14 +124,14 @@
    "kind": "topic",
    "label": "Air",
    "topic": "air",
-   "n": 467
+   "n": 521
   },
   {
    "id": "metric:pm25_ugm3",
    "kind": "metric",
    "label": "PM2.5",
    "topic": "air",
-   "n": 447,
+   "n": 500,
    "flag": false
   },
   {
@@ -147,7 +147,7 @@
    "kind": "metric",
    "label": "Ozone",
    "topic": "air",
-   "n": 20,
+   "n": 21,
    "flag": false
   },
   {
@@ -455,14 +455,14 @@
    "kind": "topic",
    "label": "Water",
    "topic": "water",
-   "n": 10473
+   "n": 10424
   },
   {
    "id": "metric:stage_m",
    "kind": "metric",
    "label": "Stage (gauge height)",
    "topic": "water",
-   "n": 5500,
+   "n": 5468,
    "flag": false
   },
   {
@@ -470,7 +470,7 @@
    "kind": "metric",
    "label": "Streamflow",
    "topic": "water",
-   "n": 4472,
+   "n": 4447,
    "flag": false
   },
   {
@@ -478,7 +478,7 @@
    "kind": "metric",
    "label": "Water temperature",
    "topic": "water",
-   "n": 501,
+   "n": 509,
    "flag": false
   },
   {
@@ -574,14 +574,14 @@
    "kind": "topic",
    "label": "Weather",
    "topic": "weather",
-   "n": 9035
+   "n": 9022
   },
   {
    "id": "metric:temp_c",
    "kind": "metric",
    "label": "Temperature",
    "topic": "weather",
-   "n": 1290,
+   "n": 1289,
    "flag": false
   },
   {
@@ -589,7 +589,7 @@
    "kind": "metric",
    "label": "Dew point",
    "topic": "weather",
-   "n": 1287,
+   "n": 1282,
    "flag": false
   },
   {
@@ -597,7 +597,7 @@
    "kind": "metric",
    "label": "Relative humidity",
    "topic": "weather",
-   "n": 1287,
+   "n": 1282,
    "flag": false
   },
   {
@@ -605,7 +605,7 @@
    "kind": "metric",
    "label": "Pressure",
    "topic": "weather",
-   "n": 1294,
+   "n": 1293,
    "flag": false
   },
   {
@@ -621,7 +621,7 @@
    "kind": "metric",
    "label": "Wind gust",
    "topic": "weather",
-   "n": 24,
+   "n": 18,
    "flag": false
   },
   {
@@ -629,7 +629,7 @@
    "kind": "metric",
    "label": "Rainfall",
    "topic": "weather",
-   "n": 1303,
+   "n": 1299,
    "flag": false
   },
   {
@@ -653,7 +653,7 @@
    "kind": "metric",
    "label": "Visibility",
    "topic": "weather",
-   "n": 1280,
+   "n": 1289,
    "flag": false
   },
   {
@@ -716,19 +716,19 @@
    "id": "feed:usgs_water",
    "kind": "feed",
    "label": "usgs_water",
-   "n": 10473
-  },
-  {
-   "id": "feed:iem_asos",
-   "kind": "feed",
-   "label": "iem_asos",
-   "n": 9026
+   "n": 10424
   },
   {
    "id": "feed:airnow",
    "kind": "feed",
    "label": "airnow",
-   "n": 467
+   "n": 521
+  },
+  {
+   "id": "feed:iem_asos",
+   "kind": "feed",
+   "label": "iem_asos",
+   "n": 9017
   },
   {
    "id": "feed:ams_grain",
@@ -740,7 +740,7 @@
    "id": "feed:cocorahs",
    "kind": "feed",
    "label": "cocorahs",
-   "n": 9
+   "n": 5
   },
   {
    "id": "event:226",
@@ -1035,6 +1035,20 @@
    "id": "county:17199",
    "kind": "county",
    "label": "Williamson"
+  },
+  {
+   "id": "event:284",
+   "kind": "event",
+   "label": "PM2.5 58.9 \u00b5g/m\u00b3 (AQI 153, unhealthy) \u2014 DuPage County",
+   "topic": "air",
+   "n": 1,
+   "score": 1.662,
+   "verified": true
+  },
+  {
+   "id": "county:17043",
+   "kind": "county",
+   "label": "DuPage"
   },
   {
    "id": "event:271",
@@ -1500,15 +1514,6 @@
    "label": "Rainfall 1.06 in \u2014 Douglas County",
    "topic": "weather",
    "n": 2,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "event:270",
-   "kind": "event",
-   "label": "PM2.5 41.3 \u00b5g/m\u00b3 (AQI 115, unhealthy for sensitive groups) \u2014 St. Clair County",
-   "topic": "air",
-   "n": 1,
    "score": 0.95,
    "verified": true
   }
@@ -2008,39 +2013,51 @@
   },
   {
    "source": "feed:usgs_water",
-   "target": "metric:stage_m",
+   "target": "metric:discharge_cms",
    "kind": "reports",
-   "weight": 5500
+   "weight": 4447
   },
   {
    "source": "feed:usgs_water",
-   "target": "metric:discharge_cms",
+   "target": "metric:stage_m",
    "kind": "reports",
-   "weight": 4472
+   "weight": 5468
   },
   {
    "source": "feed:usgs_water",
    "target": "metric:water_temp_c",
    "kind": "reports",
-   "weight": 501
+   "weight": 509
+  },
+  {
+   "source": "feed:airnow",
+   "target": "metric:pm25_ugm3",
+   "kind": "reports",
+   "weight": 500
+  },
+  {
+   "source": "feed:airnow",
+   "target": "metric:ozone_ppb",
+   "kind": "reports",
+   "weight": 21
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:temp_c",
    "kind": "reports",
-   "weight": 1290
+   "weight": 1289
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:dewpoint_c",
    "kind": "reports",
-   "weight": 1287
+   "weight": 1282
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:humidity_pct",
    "kind": "reports",
-   "weight": 1287
+   "weight": 1282
   },
   {
    "source": "feed:iem_asos",
@@ -2058,31 +2075,19 @@
    "source": "feed:iem_asos",
    "target": "metric:pressure_hpa",
    "kind": "reports",
-   "weight": 1294
+   "weight": 1293
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:visibility_km",
    "kind": "reports",
-   "weight": 1280
-  },
-  {
-   "source": "feed:airnow",
-   "target": "metric:pm25_ugm3",
-   "kind": "reports",
-   "weight": 447
-  },
-  {
-   "source": "feed:airnow",
-   "target": "metric:ozone_ppb",
-   "kind": "reports",
-   "weight": 20
+   "weight": 1289
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:wind_gust_ms",
    "kind": "reports",
-   "weight": 24
+   "weight": 18
   },
   {
    "source": "feed:ams_grain",
@@ -2106,7 +2111,7 @@
    "source": "feed:cocorahs",
    "target": "metric:rain_mm",
    "kind": "reports",
-   "weight": 9
+   "weight": 5
   },
   {
    "source": "event:226",
@@ -2357,6 +2362,18 @@
   {
    "source": "event:265",
    "target": "county:17199",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:284",
+   "target": "metric:pm25_ugm3",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:284",
+   "target": "county:17043",
    "kind": "in",
    "weight": 1
   },
@@ -2813,18 +2830,6 @@
   {
    "source": "event:277",
    "target": "county:17041",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:270",
-   "target": "metric:pm25_ugm3",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:270",
-   "target": "county:17163",
    "kind": "in",
    "weight": 1
   }
