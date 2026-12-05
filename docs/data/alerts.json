@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "event": "Special Weather Statement",
+  "severity": "Moderate",
+  "counties": [
+   "Jefferson",
+   "Wayne",
+   "Edwards",
+   "Wabash",
+   "Perry",
+   "Franklin",
+   "Hamilton",
+   "White",
+   "Jackson",
+   "Williamson",
+   "Saline",
+   "Gallatin",
+   "Union",
+   "Johnson",
+   "Pope",
+   "Hardin",
+   "Alexander",
+   "Pulaski",
+   "Massac"
+  ],
+  "sender": "NWS Paducah KY",
+  "headline": "Locally Dense Fog Overnight",
+  "expires": "2026-12-05T13:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92807354a5ab5f466b051cfdf8730b6d02e9cf92.001.1"
+ },
+ {
+  "event": "Special Weather Statement",
+  "severity": "Moderate",
+  "counties": [
+   "Piatt",
+   "Champaign",
+   "Vermilion",
+   "Moultrie",
+   "Douglas",
+   "Coles",
+   "Edgar",
+   "Shelby",
+   "Cumberland",
+   "Clark",
+   "Effingham",
+   "Jasper",
+   "Crawford",
+   "Clay",
+   "Richland",
+   "Lawrence"
+  ],
+  "sender": "NWS Lincoln IL",
+  "headline": "PATCHY DENSE FOG OVER EASTERN AND SOUTHEAST ILLINOIS OVERNIGHT",
+  "expires": "2026-12-05T14:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4652344ec4b458930ccb584184a04076fcbb8b88.001.1"
+ }
+]
