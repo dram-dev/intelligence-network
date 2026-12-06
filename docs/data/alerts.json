@@ -1,17 +1,9 @@
 [
  {
-  "event": "Special Weather Statement",
-  "severity": "Moderate",
+  "event": "Flood Watch",
+  "severity": "Severe",
   "counties": [
-   "Jefferson",
-   "Wayne",
-   "Edwards",
-   "Wabash",
-   "Perry",
-   "Franklin",
-   "Hamilton",
    "White",
-   "Jackson",
    "Williamson",
    "Saline",
    "Gallatin",
@@ -24,34 +16,45 @@
    "Massac"
   ],
   "sender": "NWS Paducah KY",
-  "headline": "Locally Dense Fog Overnight",
-  "expires": "2026-12-05T13:00:00+00:00",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92807354a5ab5f466b051cfdf8730b6d02e9cf92.001.1"
+  "headline": "FLOOD WATCH REMAINS IN EFFECT THROUGH SUNDAY MORNING",
+  "expires": "2026-12-06T18:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.002.1"
+ },
+ {
+  "event": "Flood Watch",
+  "severity": "Severe",
+  "counties": [
+   "Franklin",
+   "Hamilton",
+   "Jackson"
+  ],
+  "sender": "NWS Paducah KY",
+  "headline": "FLOOD WATCH IN EFFECT THROUGH SUNDAY MORNING",
+  "expires": "2026-12-06T18:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b91499f0b8be985235372bcad5e5d525494cdd5f.001.1"
+ },
+ {
+  "event": "Dense Fog Advisory",
+  "severity": "Moderate",
+  "counties": [
+   "Clark",
+   "Crawford",
+   "Lawrence"
+  ],
+  "sender": "NWS Lincoln IL",
+  "headline": "DENSE FOG ADVISORY REMAINS IN EFFECT UNTIL 4 AM CST SUNDAY",
+  "expires": "2026-12-06T10:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.266e7942e08ec26e653d83f16b9c4a71ccb77658.002.1"
  },
  {
   "event": "Special Weather Statement",
   "severity": "Moderate",
   "counties": [
-   "Piatt",
-   "Champaign",
-   "Vermilion",
-   "Moultrie",
-   "Douglas",
-   "Coles",
-   "Edgar",
-   "Shelby",
-   "Cumberland",
-   "Clark",
-   "Effingham",
-   "Jasper",
-   "Crawford",
-   "Clay",
-   "Richland",
-   "Lawrence"
+   "Edgar"
   ],
   "sender": "NWS Lincoln IL",
-  "headline": "PATCHY DENSE FOG OVER EASTERN AND SOUTHEAST ILLINOIS OVERNIGHT",
-  "expires": "2026-12-05T14:00:00+00:00",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4652344ec4b458930ccb584184a04076fcbb8b88.001.1"
+  "headline": "PATCHY DENSE FOG WILL AFFECT TRAVEL OVER EDGAR COUNTY ILLINOIS",
+  "expires": "2026-12-06T08:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ac5957ac1bdda4fee28a6ba7c271d54b7d03efe.001.1"
  }
 ]
