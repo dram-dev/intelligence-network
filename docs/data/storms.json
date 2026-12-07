@@ -1,1 +1,309 @@
-[]
+[
+ {
+  "id": 148,
+  "topic": "weather",
+  "title": "Tornado Warning",
+  "severity": 1.0,
+  "status": "closed",
+  "counties": [
+   "Jackson",
+   "Johnson",
+   "Saline",
+   "Union",
+   "Williamson"
+  ],
+  "fips": [
+   "17077",
+   "17087",
+   "17165",
+   "17181",
+   "17199"
+  ],
+  "opened_at": "2026-12-06T22:29:00+00:00",
+  "updated_at": "2026-12-07T01:03:00+00:00",
+  "lat": 37.642,
+  "lon": -89.119,
+  "brief": "The storm triggered multiple severe thunderstorm and tornado warnings between 4:29 PM and 6:19 PM [1][2][3][4][5][6][7][8][9][10]. Verified wind damage occurred in Jackson, Williamson, and Johnson Counties [11][12][13]. One-inch hail was confirmed in Jackson and Williamson Counties [14][15].",
+  "facts": [
+   "NWS Special Weather Statement, issued 4:29 PM, ended 5:00 PM",
+   "NWS Severe Thunderstorm Warning, issued 4:54 PM, ended 5:45 PM",
+   "NWS Tornado Warning, issued 5:22 PM, ended 5:45 PM",
+   "NWS Severe Thunderstorm Warning, issued 5:27 PM, ended 6:15 PM",
+   "NWS Severe Thunderstorm Warning, issued 5:37 PM, ended 6:15 PM",
+   "NWS Tornado Warning, issued 5:39 PM, ended 6:15 PM",
+   "NWS Severe Thunderstorm Warning, issued 5:44 PM, ended 5:45 PM",
+   "NWS Tornado Warning, issued 5:54 PM, ended 6:09 PM",
+   "NWS Tornado Warning, issued 6:04 PM, ended 6:19 PM",
+   "NWS Severe Thunderstorm Warning, issued 6:14 PM, ended 6:15 PM",
+   "Wind damage peak reported in Jackson County, from 1 official source, verified",
+   "Wind damage peak reported in Williamson County, from 1 official source, verified",
+   "Wind damage peak reported in Johnson County, from 1 official source, verified",
+   "Hail size peak 1.00 in in Jackson County, from 1 official source, verified",
+   "Hail size peak 1.00 in in Williamson County, from 1 official source, verified"
+  ]
+ },
+ {
+  "id": 150,
+  "topic": "weather",
+  "title": "Tornado Warning",
+  "severity": 1.0,
+  "status": "closed",
+  "counties": [
+   "Gallatin",
+   "Hardin",
+   "Pope"
+  ],
+  "fips": [
+   "17059",
+   "17069",
+   "17151"
+  ],
+  "opened_at": "2026-12-07T00:10:00+00:00",
+  "updated_at": "2026-12-07T00:36:00+00:00",
+  "lat": 37.498,
+  "lon": -88.354,
+  "brief": "A severe thunderstorm warning was issued at 6:10 PM and remains in effect [1]. Another severe thunderstorm warning was issued at 6:26 PM and is also in effect [2]. A tornado warning was issued at 6:36 PM and is currently in effect [3].",
+  "facts": [
+   "NWS Severe Thunderstorm Warning, issued 6:10 PM, ended 7:00 PM",
+   "NWS Severe Thunderstorm Warning, issued 6:26 PM, ended 7:15 PM",
+   "NWS Tornado Warning, issued 6:36 PM, ended 6:50 PM"
+  ]
+ },
+ {
+  "id": 139,
+  "topic": "weather",
+  "title": "Severe Thunderstorm Warning",
+  "severity": 0.75,
+  "status": "closed",
+  "counties": [
+   "Alexander"
+  ],
+  "fips": [
+   "17003"
+  ],
+  "opened_at": "2026-12-06T10:55:00+00:00",
+  "updated_at": "2026-12-06T11:39:00+00:00",
+  "lat": 37.068,
+  "lon": -89.469,
+  "brief": "A Flash Flood Warning was issued at 4:55 AM and remains in effect [1]. Additionally, a Severe Thunderstorm Warning issued at 5:39 AM is currently active [2].",
+  "facts": [
+   "NWS Flash Flood Warning, issued 4:55 AM, ended 10:20 AM",
+   "NWS Severe Thunderstorm Warning, issued 5:39 AM, ended 6:12 AM"
+  ]
+ },
+ {
+  "id": 146,
+  "topic": "weather",
+  "title": "Rainfall 3.00 in \u2014 Adams County",
+  "severity": 0.7,
+  "status": "closed",
+  "counties": [
+   "Adams"
+  ],
+  "fips": [
+   "17001"
+  ],
+  "opened_at": "2026-12-06T16:37:00+00:00",
+  "updated_at": "2026-12-06T16:37:00+00:00",
+  "lat": 39.78,
+  "lon": -91.3,
+  "brief": "Rainfall peaked at 3.00 inches in Adams County [1]. This measurement comes from one official source [1]. The data has been verified [1].",
+  "facts": [
+   "Rainfall peak 3.00 in in Adams County, from 1 official source, verified"
+  ]
+ },
+ {
+  "id": 151,
+  "topic": "weather",
+  "title": "Rainfall 1.50 in \u2014 Hancock County",
+  "severity": 0.4,
+  "status": "closed",
+  "counties": [
+   "Hancock"
+  ],
+  "fips": [
+   "17067"
+  ],
+  "opened_at": "2026-12-07T00:22:00+00:00",
+  "updated_at": "2026-12-07T00:22:00+00:00",
+  "lat": 40.41,
+  "lon": -91.13,
+  "brief": "Rainfall peaked at 1.50 inches in Hancock County [1]. This measurement comes from one official source [1]. The data has been verified [1].",
+  "facts": [
+   "Rainfall peak 1.50 in in Hancock County, from 1 official source, verified"
+  ]
+ },
+ {
+  "id": 142,
+  "topic": "weather",
+  "title": "Rainfall 1.53 in \u2014 Schuyler County",
+  "severity": 0.4,
+  "status": "closed",
+  "counties": [
+   "Cass",
+   "Fulton",
+   "Menard",
+   "Morgan",
+   "Sangamon",
+   "Schuyler",
+   "Scott"
+  ],
+  "fips": [
+   "17017",
+   "17057",
+   "17129",
+   "17137",
+   "17167",
+   "17169",
+   "17171"
+  ],
+  "opened_at": "2026-12-06T14:30:00+00:00",
+  "updated_at": "2026-12-06T22:30:00+00:00",
+  "lat": 39.944,
+  "lon": -90.106,
+  "brief": "Verified rainfall peaked at 1.89 inches in Cass County [3]. Scott County recorded a verified peak of 1.88 inches [2]. Menard and Morgan Counties both saw verified peaks of 1.61 inches [1][4].",
+  "facts": [
+   "Rainfall peak 1.61 in in Menard County, from -1 people and 2 official sources, verified",
+   "Rainfall peak 1.88 in in Scott County, from 1 official source, verified",
+   "Rainfall peak 1.89 in in Cass County, from 1 official source, verified",
+   "Rainfall peak 1.61 in in Morgan County, from -3 people and 4 official sources, verified",
+   "Rainfall peak 1.17 in in Sangamon County, from -4 people and 5 official sources, verified"
+  ]
+ },
+ {
+  "id": 147,
+  "topic": "weather",
+  "title": "Rainfall 1.00 in \u2014 St. Clair County",
+  "severity": 0.4,
+  "status": "closed",
+  "counties": [
+   "St. Clair"
+  ],
+  "fips": [
+   "17163"
+  ],
+  "opened_at": "2026-12-06T17:15:00+00:00",
+  "updated_at": "2026-12-06T17:15:00+00:00",
+  "lat": 38.42,
+  "lon": -89.91,
+  "brief": "Rainfall peaked at 1.00 inch in St. Clair County [1]. This measurement came from one official source [1]. The data has been verified [1].",
+  "facts": [
+   "Rainfall peak 1.00 in in St. Clair County, from 1 official source, verified"
+  ]
+ },
+ {
+  "id": 143,
+  "topic": "weather",
+  "title": "Rainfall 1.17 in \u2014 McLean County",
+  "severity": 0.4,
+  "status": "closed",
+  "counties": [
+   "Logan",
+   "McLean",
+   "Peoria",
+   "Woodford"
+  ],
+  "fips": [
+   "17107",
+   "17113",
+   "17143",
+   "17203"
+  ],
+  "opened_at": "2026-12-06T13:00:00+00:00",
+  "updated_at": "2026-12-06T14:30:00+00:00",
+  "lat": 40.552,
+  "lon": -89.306,
+  "brief": "Tazewell County recorded a verified rainfall peak of 1.84 inches [1]. Logan County saw a verified peak of 1.29 inches [2]. Woodford, McLean, and Peoria counties reported verified peaks of 1.40, 1.17, and 1.30 inches respectively [3][4][5].",
+  "facts": [
+   "Rainfall peak 1.84 in in Tazewell County, from -4 people and 5 official sources, verified",
+   "Rainfall peak 1.29 in in Logan County, from -2 people and 3 official sources, verified",
+   "Rainfall peak 1.40 in in Woodford County, from 1 official source, verified",
+   "Rainfall peak 1.17 in in McLean County, from -4 people and 5 official sources, verified",
+   "Rainfall peak 1.36 in in Peoria County, from -1 people and 2 official sources, verified"
+  ]
+ },
+ {
+  "id": 144,
+  "topic": "weather",
+  "title": "Rainfall 1.02 in \u2014 Lawrence County",
+  "severity": 0.4,
+  "status": "closed",
+  "counties": [
+   "Lawrence"
+  ],
+  "fips": [
+   "17101"
+  ],
+  "opened_at": "2026-12-06T13:48:00+00:00",
+  "updated_at": "2026-12-06T13:48:00+00:00",
+  "lat": 38.71,
+  "lon": -87.88,
+  "brief": "Rainfall peaked at 1.02 inches in Lawrence County [1]. This measurement came from one official source [1]. The data has been verified [1].",
+  "facts": [
+   "Rainfall peak 1.02 in in Lawrence County, from 1 official source, verified"
+  ]
+ },
+ {
+  "id": 141,
+  "topic": "weather",
+  "title": "Flood Advisory",
+  "severity": 0.25,
+  "status": "closed",
+  "counties": [
+   "White"
+  ],
+  "fips": [
+   "17193"
+  ],
+  "opened_at": "2026-12-06T13:23:00+00:00",
+  "updated_at": "2026-12-06T13:23:00+00:00",
+  "lat": 38.142,
+  "lon": -88.195,
+  "brief": "A NWS Flood Advisory is currently in effect [1]. The alert was issued at 7:23 AM [1].",
+  "facts": [
+   "NWS Flood Advisory, issued 7:23 AM, ended 10:30 AM"
+  ]
+ },
+ {
+  "id": 140,
+  "topic": "weather",
+  "title": "Flood Advisory",
+  "severity": 0.25,
+  "status": "closed",
+  "counties": [
+   "Union"
+  ],
+  "fips": [
+   "17181"
+  ],
+  "opened_at": "2026-12-06T11:46:00+00:00",
+  "updated_at": "2026-12-06T11:46:00+00:00",
+  "lat": 37.537,
+  "lon": -89.134,
+  "brief": "A NWS Flood Advisory is in effect [1]. It was issued at 5:46 AM [1].",
+  "facts": [
+   "NWS Flood Advisory, issued 5:46 AM, ended 8:45 AM"
+  ]
+ },
+ {
+  "id": 138,
+  "topic": "weather",
+  "title": "Flood Advisory",
+  "severity": 0.25,
+  "status": "closed",
+  "counties": [
+   "Massac"
+  ],
+  "fips": [
+   "17127"
+  ],
+  "opened_at": "2026-12-06T09:52:00+00:00",
+  "updated_at": "2026-12-06T09:52:00+00:00",
+  "lat": 37.188,
+  "lon": -88.592,
+  "brief": "A NWS Flood Advisory is currently in effect [1]. It was issued at 3:52 AM [1].",
+  "facts": [
+   "NWS Flood Advisory, issued 3:52 AM, ended 8:45 AM"
+  ]
+ }
+]
