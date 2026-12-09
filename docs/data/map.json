@@ -1,45 +1,9 @@
 {
- "as_of": "2026-12-08T08:03:58+00:00",
+ "as_of": "2026-12-09T08:24:36+00:00",
  "hours": 24,
  "places": [
   {
    "id": "p1",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "2.1 mi NNE of Carlock",
-   "county": "McLean",
-   "zip": null,
-   "lat": 40.6085,
-   "lon": -89.112,
-   "person": false,
-   "label": "Rain 1.53 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.53 in",
-     "note": null,
-     "at": "2026-12-07T11:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Highest rainfall total in Illinois in the last 24 hours",
-    "Rainfall past the network's event threshold",
-    "In the news: \u201cRain and gusty winds to end the weekend\u201d"
-   ],
-   "status": "official",
-   "at": "2026-12-07T11:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [
-    "n8"
-   ],
-   "tier": 1
-  },
-  {
-   "id": "p2",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "4 mi NE of Gorham",
@@ -73,7 +37,7 @@
    "tier": 1
   },
   {
-   "id": "p3",
+   "id": "p2",
    "topic": "markets",
    "source": "USDA grain bids",
    "name": "West district",
@@ -82,14 +46,14 @@
    "lat": 40.931,
    "lon": -90.2138,
    "person": false,
-   "label": "Corn -24 \u00a2",
+   "label": "Corn -23 \u00a2",
    "lines": [
     {
      "metric": "corn_basis",
      "name": "Corn basis",
-     "value": "-24 \u00a2",
+     "value": "-23 \u00a2",
      "note": "country elevators",
-     "at": "2026-12-07T19:06+00:00",
+     "at": "2026-12-08T18:54+00:00",
      "sev": 0.0
     }
    ],
@@ -98,17 +62,17 @@
     "In the news: \u201cPost-harvest basis rally lifts corn, soybean bids\u201d"
    ],
    "status": "official",
-   "at": "2026-12-07T19:06+00:00",
+   "at": "2026-12-08T18:54+00:00",
    "url": null,
    "spark": null,
    "event": null,
    "news": [
-    "n9"
+    "n7"
    ],
    "tier": 1
   },
   {
-   "id": "p4",
+   "id": "p3",
    "topic": "markets",
    "source": "USDA grain bids",
    "name": "North district",
@@ -124,7 +88,7 @@
      "name": "Soybean basis",
      "value": "-24 \u00a2",
      "note": "country elevators",
-     "at": "2026-12-07T19:06+00:00",
+     "at": "2026-12-08T18:54+00:00",
      "sev": 0.0
     }
    ],
@@ -133,47 +97,46 @@
     "In the news: \u201cPost-harvest basis rally lifts corn, soybean bids\u201d"
    ],
    "status": "official",
-   "at": "2026-12-07T19:06+00:00",
+   "at": "2026-12-08T18:54+00:00",
    "url": null,
    "spark": null,
    "event": null,
    "news": [
-    "n9"
+    "n7"
    ],
    "tier": 1
   },
   {
-   "id": "p5",
+   "id": "p4",
    "topic": "weather",
    "source": "Airport station",
-   "name": "Cairo (CIR)",
-   "county": "Alexander",
+   "name": "Mount Vernon (MVN)",
+   "county": "Jefferson",
    "zip": null,
-   "lat": 37.0647,
-   "lon": -89.2196,
+   "lat": 38.3233,
+   "lon": -88.8583,
    "person": false,
-   "label": "High 51.3 \u00b0F",
+   "label": "Low 22 \u00b0F",
    "lines": [
     {
      "metric": "temp_c",
      "name": "Temperature",
-     "value": "51.3 \u00b0F",
-     "note": "the day's high",
-     "at": "2026-12-07T21:15+00:00",
+     "value": "22 \u00b0F",
+     "note": "the day's low",
+     "at": "2026-12-08T10:56+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Highest temperature in Illinois in the last 24 hours"
+    "Lowest temperature in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-08T07:15+00:00",
-   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=CIR&network=IL_ASOS",
+   "at": "2026-12-09T06:56+00:00",
+   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=MVN&network=IL_ASOS",
    "spark": {
     "name": "Temperature",
     "unit": "\u00b0F",
     "t": [
-     -1380,
      -1320,
      -1260,
      -1200,
@@ -199,30 +162,29 @@
      0
     ],
     "v": [
-     48.4,
-     44.2,
-     42.0,
-     40.5,
-     39.4,
-     38.3,
-     39.6,
-     41.0,
-     42.8,
-     45.0,
-     47.0,
+     23.0,
+     23.0,
+     22.0,
+     22.0,
+     22.0,
+     26.0,
+     36.0,
+     40.0,
+     43.0,
+     48.0,
      49.0,
      51.0,
-     51.3,
-     49.6,
-     46.4,
-     44.4,
-     42.4,
-     39.0,
-     37.4,
-     37.6,
-     34.0,
-     33.0,
-     33.0
+     52.0,
+     49.0,
+     42.0,
+     35.0,
+     31.0,
+     29.0,
+     27.0,
+     27.0,
+     27.0,
+     26.0,
+     24.0
     ]
    },
    "event": null,
@@ -230,31 +192,31 @@
    "tier": 1
   },
   {
-   "id": "p6",
+   "id": "p5",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "Spoon River at Seville",
-   "county": "Fulton",
+   "name": "Mississippi River at Chester",
+   "county": "Randolph",
    "zip": null,
-   "lat": 40.4901,
-   "lon": -90.3401,
+   "lat": 37.9008,
+   "lon": -89.8302,
    "person": false,
-   "label": "\u25b2 4.73 ft",
+   "label": "\u25b2 2.06 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "14.4 ft",
-     "note": "up 4.73 ft in 24 hours",
-     "at": "2026-12-08T06:45+00:00",
+     "value": "11.2 ft",
+     "note": "up 2.06 ft in 24 hours",
+     "at": "2026-12-09T07:00+00:00",
      "sev": 0.0
     },
     {
      "metric": "discharge_cms",
      "name": "Streamflow",
-     "value": "4,340 cfs",
-     "note": "up 2,630 cfs in 24 hours",
-     "at": "2026-12-08T06:45+00:00",
+     "value": "177,000 cfs",
+     "note": "up 24,000 cfs in 24 hours",
+     "at": "2026-12-09T07:00+00:00",
      "sev": 0.0
     }
    ],
@@ -262,8 +224,8 @@
     "Biggest rise in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-08T06:45+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/05570000/",
+   "at": "2026-12-09T07:00+00:00",
+   "url": "https://waterdata.usgs.gov/monitoring-location/07020500/",
    "spark": {
     "name": "Stage (gauge height)",
     "unit": "ft",
@@ -293,29 +255,114 @@
      0
     ],
     "v": [
-     9.66,
-     9.91,
-     10.21,
-     10.55,
-     10.91,
-     11.27,
-     11.63,
-     11.99,
-     12.34,
-     12.65,
-     12.92,
-     13.16,
-     13.38,
-     13.57,
-     13.72,
-     13.86,
-     13.99,
-     14.09,
-     14.18,
-     14.23,
-     14.31,
-     14.36,
-     14.39
+     9.16,
+     9.26,
+     9.33,
+     9.38,
+     9.51,
+     9.38,
+     9.64,
+     9.86,
+     10.08,
+     10.24,
+     10.31,
+     10.54,
+     10.52,
+     10.58,
+     10.7,
+     10.65,
+     10.75,
+     10.84,
+     10.85,
+     11.0,
+     11.09,
+     11.12,
+     11.22
+    ]
+   },
+   "event": null,
+   "news": [],
+   "tier": 1
+  },
+  {
+   "id": "p6",
+   "topic": "weather",
+   "source": "Airport station",
+   "name": "Cairo (CIR)",
+   "county": "Alexander",
+   "zip": null,
+   "lat": 37.0647,
+   "lon": -89.2196,
+   "person": false,
+   "label": "High 54.3 \u00b0F",
+   "lines": [
+    {
+     "metric": "temp_c",
+     "name": "Temperature",
+     "value": "54.3 \u00b0F",
+     "note": "the day's high",
+     "at": "2026-12-08T20:35+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Highest temperature in Illinois in the last 24 hours"
+   ],
+   "status": "official",
+   "at": "2026-12-09T07:35+00:00",
+   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=CIR&network=IL_ASOS",
+   "spark": {
+    "name": "Temperature",
+    "unit": "\u00b0F",
+    "t": [
+     -1340,
+     -1280,
+     -1200,
+     -1160,
+     -1100,
+     -1040,
+     -960,
+     -900,
+     -840,
+     -780,
+     -720,
+     -660,
+     -600,
+     -540,
+     -480,
+     -420,
+     -360,
+     -300,
+     -240,
+     -180,
+     -120,
+     -60,
+     0
+    ],
+    "v": [
+     31.0,
+     31.0,
+     30.7,
+     30.4,
+     30.7,
+     32.0,
+     40.0,
+     44.8,
+     47.0,
+     49.5,
+     52.0,
+     54.3,
+     52.7,
+     49.6,
+     44.8,
+     41.0,
+     38.5,
+     36.7,
+     35.4,
+     35.6,
+     36.5,
+     35.6,
+     35.0
     ]
    },
    "event": null,
@@ -326,121 +373,28 @@
    "id": "p7",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "Edwards River near New Boston",
-   "county": "Mercer",
-   "zip": null,
-   "lat": 41.187,
-   "lon": -90.9674,
-   "person": false,
-   "label": "Near flood 16 ft",
-   "lines": [
-    {
-     "metric": "stage_m",
-     "name": "Stage (gauge height)",
-     "value": "16 ft",
-     "note": "up 1.62 ft in 24 hours",
-     "at": "2026-12-08T06:30+00:00",
-     "sev": 0.0
-    },
-    {
-     "metric": "discharge_cms",
-     "name": "Streamflow",
-     "value": "750 cfs",
-     "note": "up 375 cfs in 24 hours",
-     "at": "2026-12-08T06:30+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Near flood stage (flood stage 17 ft)"
-   ],
-   "status": "official",
-   "at": "2026-12-08T06:30+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/05466500/",
-   "spark": {
-    "name": "Stage (gauge height)",
-    "unit": "ft",
-    "t": [
-     -1320,
-     -1260,
-     -1200,
-     -1140,
-     -1080,
-     -1020,
-     -960,
-     -900,
-     -840,
-     -780,
-     -720,
-     -660,
-     -600,
-     -540,
-     -480,
-     -420,
-     -360,
-     -300,
-     -240,
-     -180,
-     -120,
-     -60,
-     0
-    ],
-    "v": [
-     14.41,
-     14.5,
-     14.62,
-     14.71,
-     14.83,
-     14.96,
-     15.08,
-     15.22,
-     15.27,
-     15.42,
-     15.52,
-     15.61,
-     15.71,
-     15.82,
-     15.94,
-     15.98,
-     16.04,
-     16.08,
-     16.08,
-     16.11,
-     16.08,
-     16.09,
-     16.03
-    ]
-   },
-   "event": null,
-   "news": [],
-   "tier": 1
-  },
-  {
-   "id": "p8",
-   "topic": "water",
-   "source": "USGS stream gauge",
    "name": "Wabash River at Mt. Carmel",
    "county": "Wabash",
    "zip": null,
    "lat": 38.3983,
    "lon": -87.7564,
    "person": false,
-   "label": "Near flood 11 ft",
+   "label": "Near flood 11.3 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "11 ft",
+     "value": "11.3 ft",
      "note": null,
-     "at": "2026-12-08T06:45+00:00",
+     "at": "2026-12-09T06:45+00:00",
      "sev": 0.0
     },
     {
      "metric": "discharge_cms",
      "name": "Streamflow",
-     "value": "36,900 cfs",
-     "note": "up 1,600 cfs in 24 hours",
-     "at": "2026-12-08T06:45+00:00",
+     "value": "38,100 cfs",
+     "note": "up 1,300 cfs in 24 hours",
+     "at": "2026-12-09T06:45+00:00",
      "sev": 0.0
     }
    ],
@@ -448,7 +402,7 @@
     "Near flood stage (flood stage 19 ft)"
    ],
    "status": "official",
-   "at": "2026-12-08T06:45+00:00",
+   "at": "2026-12-09T06:45+00:00",
    "url": "https://waterdata.usgs.gov/monitoring-location/03377500/",
    "spark": {
     "name": "Stage (gauge height)",
@@ -479,29 +433,29 @@
      0
     ],
     "v": [
-     10.68,
-     10.73,
-     10.78,
-     10.82,
-     10.87,
-     10.89,
-     10.93,
-     10.95,
-     10.98,
-     10.99,
-     11.01,
-     11.02,
      11.03,
      11.03,
-     11.05,
-     11.05,
-     11.06,
-     11.06,
-     11.05,
-     11.06,
-     11.05,
+     11.03,
+     11.03,
+     11.03,
      11.04,
-     11.04
+     11.03,
+     11.05,
+     11.06,
+     11.07,
+     11.07,
+     11.1,
+     11.11,
+     11.13,
+     11.15,
+     11.17,
+     11.2,
+     11.23,
+     11.25,
+     11.28,
+     11.3,
+     11.31,
+     11.33
     ]
    },
    "event": null,
@@ -509,147 +463,7 @@
    "tier": 1
   },
   {
-   "id": "p9",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "1.9 mi SE of Oak Lawn",
-   "county": "Cook",
-   "zip": null,
-   "lat": 41.6936,
-   "lon": -87.729,
-   "person": false,
-   "label": "Rain 1.04 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.04 in",
-     "note": null,
-     "at": "2026-12-07T12:45+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold",
-    "In the news: \u201cChicago just broke a 27-year weather record as December temperatures hover near 50 degrees\u201d"
-   ],
-   "status": "official",
-   "at": "2026-12-07T12:45+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [
-    "n1"
-   ],
-   "tier": 2
-  },
-  {
-   "id": "p10",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "1.3 mi SW of Palos Park",
-   "county": "Cook",
-   "zip": null,
-   "lat": 41.6528,
-   "lon": -87.8631,
-   "person": false,
-   "label": "Rain 1.07 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.07 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold",
-    "In the news: \u201cChicago just broke a 27-year weather record as December temperatures hover near 50 degrees\u201d"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [
-    "n1"
-   ],
-   "tier": 2
-  },
-  {
-   "id": "p11",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "1.2 mi ESE of Flossmoor",
-   "county": "Cook",
-   "zip": null,
-   "lat": 41.5319,
-   "lon": -87.6641,
-   "person": false,
-   "label": "Rain 1.13 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.13 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold",
-    "In the news: \u201cChicago just broke a 27-year weather record as December temperatures hover near 50 degrees\u201d"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [
-    "n1"
-   ],
-   "tier": 2
-  },
-  {
-   "id": "p12",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.6 mi N of Oak Forest",
-   "county": "Cook",
-   "zip": null,
-   "lat": 41.6155,
-   "lon": -87.7507,
-   "person": false,
-   "label": "Rain 1.10 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.10 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold",
-    "In the news: \u201cChicago just broke a 27-year weather record as December temperatures hover near 50 degrees\u201d"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [
-    "n1"
-   ],
-   "tier": 2
-  },
-  {
-   "id": "p13",
+   "id": "p8",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "Murphysboro",
@@ -682,7 +496,7 @@
    "tier": 2
   },
   {
-   "id": "p14",
+   "id": "p9",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "7 mi E of Pittsburg",
@@ -715,7 +529,7 @@
    "tier": 2
   },
   {
-   "id": "p15",
+   "id": "p10",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "Vienna",
@@ -748,7 +562,7 @@
    "tier": 2
   },
   {
-   "id": "p16",
+   "id": "p11",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "Colp",
@@ -781,739 +595,97 @@
    "tier": 2
   },
   {
-   "id": "p17",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "2 mi S of Grandview",
-   "county": "Sangamon",
-   "zip": null,
-   "lat": 39.79,
-   "lon": -89.62,
-   "person": false,
-   "label": "Rain 1.30 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.30 in",
-     "note": null,
-     "at": "2026-12-07T09:50+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold",
-    "Reported to the NWS by Broadcast Media"
-   ],
-   "status": "official",
-   "at": "2026-12-07T09:50+00:00",
-   "url": null,
-   "spark": null,
-   "event": {
-    "title": "Rainfall 1.30 in \u2014 Sangamon County",
-    "verified": true,
-    "score": 0.95
-   },
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p18",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "2 mi NE of Carlock",
-   "county": "McLean",
-   "zip": null,
-   "lat": 40.6,
-   "lon": -89.1,
-   "person": false,
-   "label": "Rain 1.53 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.53 in",
-     "note": null,
-     "at": "2026-12-07T11:47+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold",
-    "Reported to the NWS by Mesonet"
-   ],
-   "status": "official",
-   "at": "2026-12-07T11:47+00:00",
-   "url": null,
-   "spark": null,
-   "event": {
-    "title": "Rainfall 1.53 in \u2014 McLean County",
-    "verified": true,
-    "score": 0.95
-   },
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p19",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "Wataga",
-   "county": "Knox",
-   "zip": null,
-   "lat": 41.03,
-   "lon": -90.28,
-   "person": false,
-   "label": "Rain 1.16 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.16 in",
-     "note": null,
-     "at": "2026-12-07T11:59+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold",
-    "Reported to the NWS by Mesonet"
-   ],
-   "status": "official",
-   "at": "2026-12-07T11:59+00:00",
-   "url": null,
-   "spark": null,
-   "event": {
-    "title": "Rainfall 1.16 in \u2014 Knox County",
-    "verified": true,
-    "score": 0.95
-   },
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p20",
+   "id": "p12",
    "topic": "weather",
    "source": "CoCoRaHS observer",
-   "name": "1.3 mi NW of Ottawa",
-   "county": "LaSalle",
+   "name": "1.6 mi W of Gurnee",
+   "county": "Lake",
    "zip": null,
-   "lat": 41.3633,
-   "lon": -88.8566,
+   "lat": 42.3778,
+   "lon": -87.9674,
    "person": false,
-   "label": "Rain 1.14 in",
+   "label": "Rain 0.02 in",
    "lines": [
     {
      "metric": "rain_mm",
      "name": "Rainfall",
-     "value": "1.14 in",
+     "value": "0.02 in",
      "note": null,
-     "at": "2026-12-07T10:44+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T10:44+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p21",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.3 mi E of Oswego",
-   "county": "Kendall",
-   "zip": null,
-   "lat": 41.6972,
-   "lon": -88.326,
-   "person": false,
-   "label": "Rain 1.01 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.01 in",
-     "note": null,
-     "at": "2026-12-07T11:29+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T11:29+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p22",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "1.6 mi SW of Chebanse",
-   "county": "Iroquois",
-   "zip": null,
-   "lat": 40.9893,
-   "lon": -87.9393,
-   "person": false,
-   "label": "Rain 1.02 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.02 in",
-     "note": null,
-     "at": "2026-12-07T12:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T12:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p23",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.5 mi WNW of Clifton",
-   "county": "Iroquois",
-   "zip": null,
-   "lat": 40.9374,
-   "lon": -87.9428,
-   "person": false,
-   "label": "Rain 1.05 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.05 in",
-     "note": null,
-     "at": "2026-12-07T12:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T12:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p24",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.8 mi E of Joliet",
-   "county": "Will",
-   "zip": null,
-   "lat": 41.5289,
-   "lon": -88.1076,
-   "person": false,
-   "label": "Rain 1.07 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.07 in",
-     "note": null,
-     "at": "2026-12-07T12:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T12:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p25",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "3.9 mi ESE of Bloomington",
-   "county": "McLean",
-   "zip": null,
-   "lat": 40.4535,
-   "lon": -88.9081,
-   "person": false,
-   "label": "Rain 1.14 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.14 in",
-     "note": null,
-     "at": "2026-12-07T12:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T12:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p26",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.7 mi NNE of Homer Glen",
-   "county": "Will",
-   "zip": null,
-   "lat": 41.6084,
-   "lon": -87.9327,
-   "person": false,
-   "label": "Rain 0.99 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "0.99 in",
-     "note": null,
-     "at": "2026-12-07T12:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T12:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p27",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "1.2 mi ESE of Bloomingdale",
-   "county": "DuPage",
-   "zip": null,
-   "lat": 41.9397,
-   "lon": -88.0666,
-   "person": false,
-   "label": "Rain 1.05 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.05 in",
-     "note": null,
-     "at": "2026-12-07T12:30+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T12:30+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p28",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "2.9 mi NNW of Plainfield",
-   "county": "Will",
-   "zip": null,
-   "lat": 41.6556,
-   "lon": -88.2222,
-   "person": false,
-   "label": "Rain 1.00 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.00 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p29",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "2.4 mi SSE of Plainfield",
-   "county": "Will",
-   "zip": null,
-   "lat": 41.5819,
-   "lon": -88.1937,
-   "person": false,
-   "label": "Rain 0.99 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "0.99 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p30",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "2.6 mi E of Crete",
-   "county": "Will",
-   "zip": null,
-   "lat": 41.4468,
-   "lon": -87.5657,
-   "person": false,
-   "label": "Rain 1.04 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.04 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p31",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.8 mi ENE of Homer Glen",
-   "county": "Will",
-   "zip": null,
-   "lat": 41.6274,
-   "lon": -87.9281,
-   "person": false,
-   "label": "Rain 1.12 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.12 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p32",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "2.4 mi SE of Mazon",
-   "county": "Grundy",
-   "zip": null,
-   "lat": 41.2111,
-   "lon": -88.3969,
-   "person": false,
-   "label": "Rain 1.04 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.04 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p33",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "5.5 mi NNW of Chicago",
-   "county": "Cook",
-   "zip": null,
-   "lat": 41.9502,
-   "lon": -87.6815,
-   "person": false,
-   "label": "Rain 1.00 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.00 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p34",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.1 mi SSE of Midlothian",
-   "county": "Cook",
-   "zip": null,
-   "lat": 41.625,
-   "lon": -87.7234,
-   "person": false,
-   "label": "Rain 1.03 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.03 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p35",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.3 mi S of Hometown",
-   "county": "Cook",
-   "zip": null,
-   "lat": 41.728,
-   "lon": -87.7315,
-   "person": false,
-   "label": "Rain 1.06 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.06 in",
-     "note": null,
-     "at": "2026-12-07T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Rainfall past the network's event threshold"
-   ],
-   "status": "official",
-   "at": "2026-12-07T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p36",
-   "topic": "weather",
-   "source": "Airport station",
-   "name": "Mount Vernon (MVN)",
-   "county": "Jefferson",
-   "zip": null,
-   "lat": 38.3233,
-   "lon": -88.8583,
-   "person": false,
-   "label": "Low 24 \u00b0F",
-   "lines": [
-    {
-     "metric": "temp_c",
-     "name": "Temperature",
-     "value": "24 \u00b0F",
-     "note": "the day's low",
-     "at": "2026-12-08T06:56+00:00",
+     "at": "2026-12-08T13:00+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Lowest temperature in Illinois in the last 24 hours"
+    "In the news: \u201cTuesday forecast: Southwest winds to deliver yet another warm-up to Chicagoland, with no snow on the horizon\u201d"
    ],
    "status": "official",
-   "at": "2026-12-08T06:56+00:00",
-   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=MVN&network=IL_ASOS",
-   "spark": {
-    "name": "Temperature",
-    "unit": "\u00b0F",
-    "t": [
-     -1320,
-     -1260,
-     -1200,
-     -1140,
-     -1080,
-     -1020,
-     -960,
-     -900,
-     -840,
-     -780,
-     -720,
-     -660,
-     -600,
-     -540,
-     -480,
-     -420,
-     -360,
-     -300,
-     -240,
-     -180,
-     -120,
-     -60,
-     0
-    ],
-    "v": [
-     39.0,
-     37.0,
-     36.0,
-     34.0,
-     33.0,
-     34.0,
-     37.0,
-     40.0,
-     41.0,
-     42.0,
-     44.0,
-     45.0,
-     46.0,
-     45.0,
-     41.0,
-     37.0,
-     32.0,
-     28.0,
-     27.0,
-     27.0,
-     26.0,
-     25.0,
-     24.0
-    ]
-   },
+   "at": "2026-12-08T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [
+    "n1"
+   ],
+   "tier": 2
+  },
+  {
+   "id": "p13",
+   "topic": "weather",
+   "source": "CoCoRaHS observer",
+   "name": "0.2 mi NE of Murphysboro",
+   "county": "Jackson",
+   "zip": null,
+   "lat": 37.7703,
+   "lon": -89.3348,
+   "person": false,
+   "label": "Rain 0.03 in",
+   "lines": [
+    {
+     "metric": "rain_mm",
+     "name": "Rainfall",
+     "value": "0.03 in",
+     "note": null,
+     "at": "2026-12-08T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Highest rainfall total in Illinois in the last 24 hours"
+   ],
+   "status": "official",
+   "at": "2026-12-08T13:00+00:00",
+   "url": null,
+   "spark": null,
    "event": null,
    "news": [],
    "tier": 2
   },
   {
-   "id": "p37",
+   "id": "p14",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "La Moine River at Ripley",
-   "county": "Brown",
+   "name": "Mississippi River at Thebes",
+   "county": "Alexander",
    "zip": null,
-   "lat": 40.0251,
-   "lon": -90.6311,
+   "lat": 37.2203,
+   "lon": -89.4632,
    "person": false,
-   "label": "\u25b2 3.13 ft",
+   "label": "\u25b2 1.48 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "12.3 ft",
-     "note": "up 3.13 ft in 24 hours",
-     "at": "2026-12-08T06:45+00:00",
+     "value": "14.2 ft",
+     "note": "up 1.48 ft in 24 hours",
+     "at": "2026-12-09T07:00+00:00",
      "sev": 0.0
     },
     {
      "metric": "discharge_cms",
      "name": "Streamflow",
-     "value": "2,020 cfs",
-     "note": "up 1,070 cfs in 24 hours",
-     "at": "2026-12-08T06:45+00:00",
+     "value": "161,000 cfs",
+     "note": "up 17,000 cfs in 24 hours",
+     "at": "2026-12-09T07:00+00:00",
      "sev": 0.0
     }
    ],
@@ -1521,8 +693,8 @@
     "Second-biggest rise in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-08T06:45+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/05585000/",
+   "at": "2026-12-09T07:00+00:00",
+   "url": "https://waterdata.usgs.gov/monitoring-location/07022000/",
    "spark": {
     "name": "Stage (gauge height)",
     "unit": "ft",
@@ -1552,29 +724,29 @@
      0
     ],
     "v": [
-     9.19,
-     9.27,
-     9.34,
-     9.41,
-     9.48,
-     9.57,
-     9.67,
-     9.8,
-     9.93,
-     10.09,
-     10.26,
-     10.43,
-     10.62,
-     10.81,
-     11.0,
-     11.19,
-     11.37,
-     11.56,
-     11.71,
-     11.88,
-     12.04,
-     12.18,
-     12.32
+     12.68,
+     12.72,
+     12.74,
+     12.79,
+     12.87,
+     12.89,
+     12.97,
+     12.88,
+     13.1,
+     13.15,
+     13.22,
+     13.29,
+     13.35,
+     13.43,
+     13.49,
+     13.58,
+     13.64,
+     13.73,
+     13.82,
+     13.89,
+     13.99,
+     14.06,
+     14.16
     ]
    },
    "event": null,
@@ -1582,31 +754,31 @@
    "tier": 2
   },
   {
-   "id": "p38",
+   "id": "p15",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "Illinois River at Kingston Mines",
-   "county": "Peoria",
+   "name": "Kaskaskia River at Cooks Mills",
+   "county": "Coles",
    "zip": null,
-   "lat": 40.5534,
-   "lon": -89.7773,
+   "lat": 39.5835,
+   "lon": -88.4138,
    "person": false,
-   "label": "\u25b2 2.42 ft",
+   "label": "\u25b2 0.9 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "10.1 ft",
-     "note": "up 2.42 ft in 24 hours",
-     "at": "2026-12-08T06:45+00:00",
+     "value": "3.53 ft",
+     "note": "up 0.9 ft in 24 hours",
+     "at": "2026-12-09T07:00+00:00",
      "sev": 0.0
     },
     {
      "metric": "discharge_cms",
      "name": "Streamflow",
-     "value": "24,500 cfs",
-     "note": null,
-     "at": "2026-12-08T06:45+00:00",
+     "value": "193 cfs",
+     "note": "up 113 cfs in 24 hours",
+     "at": "2026-12-09T07:00+00:00",
      "sev": 0.0
     }
    ],
@@ -1614,8 +786,8 @@
     "Third-biggest rise in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-08T06:45+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/05568500/",
+   "at": "2026-12-09T07:00+00:00",
+   "url": "https://waterdata.usgs.gov/monitoring-location/05591200/",
    "spark": {
     "name": "Stage (gauge height)",
     "unit": "ft",
@@ -1645,29 +817,29 @@
      0
     ],
     "v": [
-     7.7,
-     7.8,
-     7.82,
-     7.87,
-     7.93,
-     7.97,
-     8.0,
-     8.03,
-     8.67,
-     8.95,
-     9.18,
-     9.34,
-     9.45,
-     9.59,
-     9.67,
-     9.75,
-     9.75,
-     9.87,
-     9.91,
-     9.99,
-     10.04,
-     10.08,
-     10.12
+     2.63,
+     2.68,
+     2.73,
+     2.79,
+     2.86,
+     2.91,
+     2.95,
+     3.02,
+     3.05,
+     3.09,
+     3.17,
+     3.19,
+     3.25,
+     3.27,
+     3.31,
+     3.36,
+     3.4,
+     3.43,
+     3.44,
+     3.47,
+     3.47,
+     3.5,
+     3.53
     ]
    },
    "event": null,
@@ -1675,7 +847,7 @@
    "tier": 2
   },
   {
-   "id": "p39",
+   "id": "p16",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "Herrin",
@@ -1712,12 +884,17 @@
    "id": "n1",
    "n": 1,
    "topic": "weather",
-   "place": "Chicago",
+   "place": "Chicagoland",
    "statewide": false,
    "lat": 41.837,
    "lon": -87.6849,
    "counties": [
-    "17031"
+    "17031",
+    "17043",
+    "17089",
+    "17097",
+    "17111",
+    "17197"
    ],
    "stories": [
     {
@@ -1727,30 +904,30 @@
      "at": "2026-12-07T18:46:34"
     },
     {
-     "title": "Chicago breaks 27-year record for no snow as 'Super El Ni\u00f1o' shows its strength",
+     "title": "Where is the snow? Chicago could break record for city's latest first snowfall",
      "source": "Chicago Sun-Times",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0c3dDVwVFFOLXNCTGJSdnN6Ny1Kak5kdFlWdWJqSG5fd2dpX3lvaW9MNXdkX05lcEtnRUsxVzdlOXVhSHAwc1JtS0g0VUlYTEp6VkpFbUxzRXFMWTQ0UjVkUTI4V1kwMTdqSHUyWm9QTWhlUTNwZ21OWGRxMzNEVEtNS1JZX1pvaFEwODZDc1U0V2E5LXBJ?oc=5",
-     "at": "2026-12-06T22:26:00"
+     "url": "https://chicago.suntimes.com/weather/2026/12/05/chicago-is-set-to-break-record-for-latest-first-snowfall",
+     "at": "2026-12-06T01:15:27"
     },
     {
-     "title": "As Chicago sets new record for latest first snow, when could the streak end?",
-     "source": "NBC 5 Chicago",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZHFvM011YXozc1hhLUtyczZ2SURieWxFbEZVTXZxZExjQVZrOGF3YzAtSDFhRzQwczJXWnFIb1FfTGhCRmo0M3lucGtJRVZGanEyRWFoV1M1SzQ2elNXRXhEWjc3UzA3WEY1TTY0RzZxamhtaG1weGJZanNQZ29HNmtsSGk5TGJyTzFrM3RmVERFZGhxNC14aHZrOFI0SVdQdXN4OWJVV2lWWVBsaWcyVnBZMmpjWE5TWV9HN3d5dVnSAcgBQVVfeXFMT0ZUaUlLaW5hRjlXNGdJS1UzVjNjZjVVQllranF1Z3dNQWsySmZ0M0p3LUZhVk5nc1FkRlJLeTZ4aUlQYXRfOWQyQVpzQWlHRG5RQWpIc3lMUFZOdklXTUQ5TDYtZ3JsLUhhSHlOMjFiZHJGbm1LUzFicWZ1Mnplb3Z3dzJnN1Y5YVBzdDhfVE9zZ19jTUptQkktWjd6U1R4aHlDMTNIanZQczdVakE4TjNjNkFuUTdicnV5WThSOEdTSkxTWEt1X0c?oc=5",
-     "at": "2026-12-08T01:53:15"
+     "title": "Derecho Brings 90-Mph Winds in Parts of Kane County",
+     "source": "Kane County Connects",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbVNSbktZMmY0RU5sNEIxcm1yLTRYeXRQR3BJU2J2cEtESk5Fd0ZoSURKdGZlZmo4b1hlYmNISGZnYlZWelJLTGtxZmZOZTYzNk52U2prSVhWMEZCNklVbzF2cnZibDk4S3FSUjE2OXFXdWwyN0w4bklid05nLTN2MFJFcFNtZVZJdUtRVW1mNWtGRGRjeTByVFBR?oc=5",
+     "at": "2026-12-09T01:19:15"
     }
    ],
    "more": [
-    "No Flakes Yet: Chicago Sets Record For Latest First Trace Of Snow",
-    "Chicago weather: Sunny, mild week ahead as city waits for first snow",
-    "Record-breaking snow-free start to December in Chicago | WGN Weekly Climate Report | 6 December",
-    "Chicago weather has already resulted in flooded sidelines before Bears-Jaguars game",
-    "No snow in sight for Chicago forecast, though plenty of rain is expected Sunday",
-    "FEMA approves funding for MWRD flood mitigation projects throughout Cook County - Metropolitan Water Reclamation District of Greater Chicago"
+    "Tuesday forecast: Southwest winds to deliver yet another warm-up to Chicagoland, with no snow on the horizon",
+    "Chicago weather: Is snow finally in the forecast?",
+    "Chicago forecast: Rain, snow possible later this week?",
+    "December brings no snow to Chicago and no freeze to New York",
+    "Watch Chicago sets record for latest snowfall with no snow in forecast - Wake Up Barstool",
+    "Chicago weather: Sunshine today, possible snowflakes Thursday",
+    "Still no snow? Chicago, Minneapolis and other cities are breaking records for it",
+    "As Chicago sets new record for latest first snow, when could the streak end?",
+    "No Flakes Yet: Chicago Sets Record For Latest First Trace Of Snow"
    ],
    "links": [
-    "p11",
-    "p9",
-    "p10",
     "p12"
    ],
    "alerts": []
@@ -1758,54 +935,6 @@
   {
    "id": "n2",
    "n": 2,
-   "topic": "weather",
-   "place": "Perry",
-   "statewide": false,
-   "lat": 39.7822,
-   "lon": -90.7473,
-   "counties": [
-    "17009",
-    "17067",
-    "17145"
-   ],
-   "stories": [
-    {
-     "title": "Tornado warnings expire in Perry and Hancock counties",
-     "source": "Eyewitness News (WEHT/WTVW)",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc05JRDc5Z1VKVUNJZ1JqMlMtNGtoWU15MDRpNkdWb1R3SDBqUW5Za1Q5dzRrdlQ3TzduVzhLSkVBbmQzSExTVGpWejF4VFM4REo1OXE2WFRnTkdORjZqd3E4bVNUUUZYQXo3Q3YtSm5yUHdwT3JCenl0NmpqMElHVXl1enJFYXp1QnhN0gGQAUFVX3lxTE9MaUxhYzFPZ0szWkM4OFNyR3BjM0Nhdm93WVM3Tk9MZlphUkdKZWtoalkyUzA5RW83TlZ2RmdYamZ2WXBNS0dDN0ZGTTllWFUyaUNqVFFfOXA3Z0toVk9tVVJtYW1vcWE0RUZDUG5MQ1FLN29ncElPaGFxcmZrQ0dfNFNoZHl2Qi0yMDRReXdqeQ?oc=5",
-     "at": "2026-12-06T23:51:55"
-    }
-   ],
-   "more": [],
-   "links": [],
-   "alerts": []
-  },
-  {
-   "id": "n3",
-   "n": 3,
-   "topic": "weather",
-   "place": "Lawrence County",
-   "statewide": false,
-   "lat": 38.7189,
-   "lon": -87.7302,
-   "counties": [
-    "17101"
-   ],
-   "stories": [
-    {
-     "title": "Flash flood warning issued in Lawrence County",
-     "source": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFFCQmRxT3FZeFRuWUk0eEZDbmVRUlVTOXEtYmVmcHhPbFJKTG9fZlJUZjBJV2lQd0EydDlyY0JwMzRFRWR3MzdIY1Fpbmx4emJfc2pKWERVR0ZvZ3UwQXlRTkFTcU52R0NZWjlWSWNlQ3VXZm01RWlKQjVOT3h2ZDA2VHVTY193YjBGc1VvSDdmMl83eWU3cTcxODVGeUhES054LWtMQ0U?oc=5",
-     "at": "2026-12-06T16:16:08"
-    }
-   ],
-   "more": [],
-   "links": [],
-   "alerts": []
-  },
-  {
-   "id": "n4",
-   "n": 4,
    "topic": "weather",
    "place": "Lincoln",
    "statewide": false,
@@ -1820,6 +949,12 @@
      "source": "NWS Lincoln statements",
      "url": "https://mesonet.agron.iastate.edu/p.php?pid=202612071817-KILX-NOUS43-PNSILX",
      "at": "2026-12-07T18:17:00+00:00"
+    },
+    {
+     "title": "SHELBYVILLE NOAA WEATHER RADIO OFF THE AIR (NWS Lincoln)",
+     "source": "NWS Lincoln statements",
+     "url": "https://mesonet.agron.iastate.edu/p.php?pid=202612081345-KILX-NOUS43-PNSILX",
+     "at": "2026-12-08T13:45:00+00:00"
     }
    ],
    "more": [],
@@ -1827,22 +962,24 @@
    "alerts": []
   },
   {
-   "id": "n5",
-   "n": 5,
-   "topic": "air",
-   "place": "Altamont",
+   "id": "n3",
+   "n": 3,
+   "topic": "weather",
+   "place": "Quad Cities",
    "statewide": false,
-   "lat": 39.0561,
-   "lon": -88.7469,
+   "lat": 41.4684,
+   "lon": -90.5721,
    "counties": [
-    "17049"
+    "17073",
+    "17131",
+    "17161"
    ],
    "stories": [
     {
-     "title": "Air quality in Altamont",
-     "source": "IQAir",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zUjlRWEFrdVhUXzJvTFNLMHZGQTdJX0lRSFpUYV9US25VcE9kMk5rS0E0bGllV25yZThiTTZmdnJvcDdZYzNPS1ZBMUpMc3ZHODFGLS1IY1pUWDhhc0N4bU5CZDdnVmVTbDVHWWZB?oc=5",
-     "at": "2026-12-05T05:48:33"
+     "title": "Amazing stretch of above average highs continues in the Quad Cities",
+     "source": "OurQuadCities",
+     "url": "https://www.ourquadcities.com/news/local-news/amazing-stretch-of-above-average-highs-continues-in-the-quad-cities/",
+     "at": "2026-12-09T04:22:08"
     }
    ],
    "more": [],
@@ -1850,8 +987,8 @@
    "alerts": []
   },
   {
-   "id": "n6",
-   "n": 6,
+   "id": "n4",
+   "n": 4,
    "topic": "landuse",
    "place": "Jersey County",
    "statewide": false,
@@ -1873,8 +1010,29 @@
    "alerts": []
   },
   {
-   "id": "n7",
-   "n": 7,
+   "id": "n5",
+   "n": 5,
+   "topic": "weather",
+   "place": null,
+   "statewide": true,
+   "lat": null,
+   "lon": null,
+   "counties": [],
+   "stories": [
+    {
+     "title": "NWS: two EF-0 tornadoes in southern Illinois during Sunday's severe storms",
+     "source": "West Kentucky Star",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnF1VDNDclI3QTlqYzhqRy1OOXBQekdOSW5Xb1dCRVJVWmE5Zk1ZSVdBTE4yVElrQXV5U0EtRGY5YXZwYmV5akdXQm9HTlEwZ29jbWJfME9OY1RBamU4RDJNc0lwWG5jVzVpX0hxZGtuekRNVEdUbndPVXJSd2NqSXVESDJrMElNY3Y3Q25sTGkzVm55eldESGVWOHN4b3hx?oc=5",
+     "at": "2026-12-08T14:45:00"
+    }
+   ],
+   "more": [],
+   "links": [],
+   "alerts": []
+  },
+  {
+   "id": "n6",
+   "n": 6,
    "topic": "emergency",
    "place": null,
    "statewide": true,
@@ -1894,31 +1052,8 @@
    "alerts": []
   },
   {
-   "id": "n8",
-   "n": 8,
-   "topic": "weather",
-   "place": null,
-   "statewide": true,
-   "lat": null,
-   "lon": null,
-   "counties": [],
-   "stories": [
-    {
-     "title": "Rain and gusty winds to end the weekend",
-     "source": "WEEK | 25 News Now",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WZHVpZ1hRNDg4T1NwaDdUcFRKMnZ4Tm1WSUVGeFNTUU9yNk5OQVlQMjVWYmp6R0NDQ2RwaGQzSGJha0NJSW5fdFJPb0EyOEFGaHlIcUpuMG1qSEJKSmVCdUJMSXdVYjhiRDFzX01DTnktNFJD0gGIAUFVX3lxTFB4SmZYZmtaTi14RUVYazRqNmN0MXdHU0N0Rmlra2hNaDh3aTBzUGNYY043MVBJTDZIWGgtZXlqX1VpYkZWTXBINDd5V0ktLXc1WXdFUVU5bHRVWjZHcWx2VEcxcFRkNDR0MVJXMmREWXQwWXNmZDMxMXU0ZFVkR3Y5aFdkelJlQTM?oc=5",
-     "at": "2026-12-06T23:51:00"
-    }
-   ],
-   "more": [],
-   "links": [
-    "p1"
-   ],
-   "alerts": []
-  },
-  {
-   "id": "n9",
-   "n": 9,
+   "id": "n7",
+   "n": 7,
    "topic": "markets",
    "place": null,
    "statewide": true,
@@ -1935,8 +1070,8 @@
    ],
    "more": [],
    "links": [
-    "p3",
-    "p4"
+    "p2",
+    "p3"
    ],
    "alerts": []
   }
