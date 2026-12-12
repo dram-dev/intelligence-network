@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "id": 157,
+  "topic": "weather",
+  "title": "Visibility down to 1/8 mi \u2014 Peoria County",
+  "severity": 0.4,
+  "status": "closed",
+  "counties": [
+   "Peoria"
+  ],
+  "fips": [
+   "17143"
+  ],
+  "opened_at": "2026-12-11T13:10:00+00:00",
+  "updated_at": "2026-12-11T13:10:00+00:00",
+  "lat": 40.667,
+  "lon": -89.684,
+  "brief": "Visibility dropped to 1/8 mile in Peoria County [1]. This observation comes from one official source [1]. The report has been verified [1].",
+  "facts": [
+   "Visibility peak 1/8 mi in Peoria County, from 1 official source, verified"
+  ]
+ }
+]
