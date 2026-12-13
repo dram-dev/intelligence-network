@@ -160,26 +160,6 @@
   "verified": true
  },
  {
-  "id": 271,
-  "topic": "air",
-  "metric": "pm25_ugm3",
-  "metric_label": "PM2.5",
-  "title": "PM2.5 86.8 \u00b5g/m\u00b3 (AQI 173, unhealthy) \u2014 Madison County",
-  "county_fips": "17119",
-  "county_label": "Madison County",
-  "peak_display": "86.8 \u00b5g/m\u00b3 (AQI 173, unhealthy)",
-  "n_signals": 3,
-  "n_sensors": 1,
-  "n_reference": 3,
-  "severity": 0.7,
-  "score": 1.662,
-  "status": "closed",
-  "opened_at": "2026-11-29T04:00:00+00:00",
-  "updated_at": "2026-11-29T06:00:00+00:00",
-  "source_url": null,
-  "verified": true
- },
- {
   "id": 326,
   "topic": "weather",
   "metric": "wind_damage",
@@ -1196,6 +1176,26 @@
   "status": "closed",
   "opened_at": "2026-11-30T14:28:00+00:00",
   "updated_at": "2026-11-30T14:28:00+00:00",
+  "source_url": "https://mesonet.agron.iastate.edu/lsr/#ILX",
+  "verified": true
+ },
+ {
+  "id": 276,
+  "topic": "weather",
+  "metric": "rain_mm",
+  "metric_label": "Rainfall",
+  "title": "Rainfall 1.21 in \u2014 Clark County",
+  "county_fips": "17023",
+  "county_label": "Clark County",
+  "peak_display": "1.21 in",
+  "n_signals": 2,
+  "n_sensors": 1,
+  "n_reference": 2,
+  "severity": 0.4,
+  "score": 0.95,
+  "status": "closed",
+  "opened_at": "2026-11-30T13:30:00+00:00",
+  "updated_at": "2026-11-30T14:25:00+00:00",
   "source_url": "https://mesonet.agron.iastate.edu/lsr/#ILX",
   "verified": true
  }

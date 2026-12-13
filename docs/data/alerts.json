@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "event": "Winter Weather Advisory",
+  "severity": "Moderate",
+  "counties": [
+   "Macoupin",
+   "Montgomery",
+   "Bond",
+   "Fayette",
+   "Clinton",
+   "Marion",
+   "Washington",
+   "Randolph",
+   "Jersey",
+   "Madison",
+   "St. Clair",
+   "Monroe"
+  ],
+  "sender": "NWS St Louis MO",
+  "headline": "WINTER WEATHER ADVISORY IN EFFECT FROM MIDNIGHT SUNDAY NIGHT TO 6 PM CST MONDAY",
+  "expires": "2026-12-15T00:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1550fb3ddba36b0cb3ef54c618f608db53ec9ec7.001.1"
+ }
+]
