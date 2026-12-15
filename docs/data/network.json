@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:29:22+00:00",
+ "generated_at": "2026-12-15T07:34:11+00:00",
  "sample": false,
  "days": 14,
  "network_name": "Intelligence Network",
@@ -13,41 +13,41 @@
  "links": {
   "folder": "https://drive.google.com/drive/folders/10LXhVLmbA6xekUOXLUgVO_JFM9BjCw6d",
   "latest": "https://docs.google.com/document/d/1pU_qedEUjRd5C6kZpRF3w-_njpS6_zsmQIqwBUvN0kw/edit",
-  "digest": "https://docs.google.com/document/d/1l2aS3vidU1bRP6nPMIjAAeBSU9GKgEHU2mlkPytj8-s/edit"
+  "digest": "https://docs.google.com/document/d/1zOVSk7oJbap2CJwHsx0dH_EtnWnlr8E-cWDQq8k2Sno/edit"
  },
  "vitals": {
   "sensors_total": 2,
   "sensors_active_24h": 0,
   "sensors_active_7d": 0,
   "signals_24h_human": 0,
-  "signals_24h_reference": 20808,
+  "signals_24h_reference": 20564,
   "corroborated_7d": 0,
   "flagged_7d": 0,
   "human_7d": 0,
   "events_open": 0,
   "events_24h": 0,
-  "alerts_active": 4,
+  "alerts_active": 2,
   "subscriptions": 3,
   "subscribers": 2,
   "counties_total": 102,
   "counties_covered_7d": 0,
-  "counties_reference_7d": 102,
+  "counties_reference_7d": 99,
   "corroboration_rate_7d": 0.0
  },
  "feeds": {
-  "airnow": "2026-12-14T06:58:55+00:00",
-  "ams_grain": "2026-12-14T04:53:26+00:00",
-  "cocorahs": "2026-12-14T01:07:34+00:00",
-  "iem_asos": "2026-12-14T07:14:01+00:00",
-  "iem_lsr": "2026-12-14T07:29:03+00:00",
-  "news": "2026-12-14T07:26:53+00:00",
-  "nrcs_scan": "2026-12-13T20:06:06+00:00",
-  "nws_alerts": "2026-12-14T07:28:54+00:00",
-  "nws_statements": "2026-12-14T07:26:54+00:00",
-  "pipeline": "2026-12-13T07:23:52+00:00",
-  "usdm": "2026-12-13T22:26:40+00:00",
-  "usgs_quake": "2026-12-14T07:19:02+00:00",
-  "usgs_water": "2026-12-14T06:58:57+00:00"
+  "airnow": "2026-12-15T07:14:03+00:00",
+  "ams_grain": "2026-12-15T04:57:25+00:00",
+  "cocorahs": "2026-12-15T01:08:47+00:00",
+  "iem_asos": "2026-12-15T07:29:25+00:00",
+  "iem_lsr": "2026-12-15T07:30:05+00:00",
+  "news": "2026-12-15T07:30:52+00:00",
+  "nrcs_scan": "2026-12-14T16:06:07+00:00",
+  "nws_alerts": "2026-12-15T07:34:03+00:00",
+  "nws_statements": "2026-12-15T07:30:54+00:00",
+  "pipeline": "2026-12-14T07:30:31+00:00",
+  "usdm": "2026-12-14T18:26:57+00:00",
+  "usgs_quake": "2026-12-15T07:19:22+00:00",
+  "usgs_water": "2026-12-15T07:14:05+00:00"
  },
  "reference_sizes": {
   "airnow": 40,
@@ -58,7 +58,7 @@
   "nws": 6,
   "quake": 1,
   "scan": 1,
-  "station": 57,
+  "station": 58,
   "usdm": 1
  },
  "subscriptions": {
