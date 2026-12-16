@@ -1,43 +1,27 @@
 [
  {
-  "event": "Winter Weather Advisory",
+  "event": "Dense Fog Advisory",
   "severity": "Moderate",
   "counties": [
-   "Iroquois",
-   "Ford"
+   "Piatt",
+   "Champaign",
+   "Vermilion",
+   "Christian",
+   "Macon",
+   "Moultrie",
+   "Douglas",
+   "Coles",
+   "Edgar",
+   "Shelby",
+   "Cumberland",
+   "Clark",
+   "Effingham",
+   "Jasper",
+   "Clay"
   ],
-  "sender": "NWS Chicago IL",
-  "headline": "WINTER WEATHER ADVISORY IN EFFECT UNTIL 2 AM CST TUESDAY",
-  "expires": "2026-12-15T08:00:00+00:00",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fd10abacc28c8f7674b5ce23eec88334aaa9d53.002.1"
- },
- {
-  "event": "Special Weather Statement",
-  "severity": "Moderate",
-  "counties": [
-   "Jefferson",
-   "Wayne",
-   "Edwards",
-   "Wabash",
-   "Perry",
-   "Franklin",
-   "Hamilton",
-   "White",
-   "Jackson",
-   "Williamson",
-   "Saline",
-   "Gallatin",
-   "Union",
-   "Johnson",
-   "Pope",
-   "Hardin",
-   "Alexander",
-   "Pulaski",
-   "Massac"
-  ],
-  "sender": "NWS Paducah KY",
-  "headline": "Black Ice Development Possible",
-  "expires": "2026-12-15T15:00:00+00:00",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a4308728669f5adb2eb3d0dc3f9d82e5389cbfe.001.1"
+  "sender": "NWS Lincoln IL",
+  "headline": "DENSE FOG ADVISORY IN EFFECT UNTIL 11 AM CST THIS MORNING",
+  "expires": "2026-12-16T17:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09f90513b0e863c992b0a00e9ecd128c13468c81.001.1"
  }
 ]
