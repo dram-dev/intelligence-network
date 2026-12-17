@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T07:43:46+00:00",
+ "as_of": "2026-12-17T08:10:49+00:00",
  "hours": 24,
  "places": [
   {
@@ -24,100 +24,44 @@
     }
    ],
    "why": [
-    "Highest snowfall total in Illinois in the last 24 hours",
-    "In the news: \u201cWinter weather advisory issued for parts of area as snow continues to fall\u201d"
+    "Highest snowfall total in Illinois in the latest reports (Dec 15)"
    ],
    "status": "official",
    "at": "2026-12-15T12:45+00:00",
    "url": null,
    "spark": null,
    "event": null,
-   "news": [
-    "n8"
-   ],
+   "news": [],
    "tier": 1
   },
   {
    "id": "p2",
    "topic": "weather",
-   "source": "Airport station",
-   "name": "Paris (PRG)",
-   "county": "Edgar",
+   "source": "CoCoRaHS observer",
+   "name": "0.2 mi NE of Murphysboro",
+   "county": "Jackson",
    "zip": null,
-   "lat": 39.7,
-   "lon": -87.67,
+   "lat": 37.7703,
+   "lon": -89.3348,
    "person": false,
-   "label": "Low 12.6 \u00b0F",
+   "label": "Rain 0.04 in",
    "lines": [
     {
-     "metric": "temp_c",
-     "name": "Temperature",
-     "value": "12.6 \u00b0F",
-     "note": "the day's low",
-     "at": "2026-12-16T05:35+00:00",
+     "metric": "rain_mm",
+     "name": "Rainfall",
+     "value": "0.04 in",
+     "note": null,
+     "at": "2026-12-16T13:00+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Lowest temperature in Illinois in the last 24 hours"
+    "Highest rainfall total in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-16T06:35+00:00",
-   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=PRG&network=IL_ASOS",
-   "spark": {
-    "name": "Temperature",
-    "unit": "\u00b0F",
-    "t": [
-     -1340,
-     -1280,
-     -1220,
-     -1160,
-     -1100,
-     -1040,
-     -980,
-     -920,
-     -860,
-     -800,
-     -740,
-     -680,
-     -620,
-     -560,
-     -500,
-     -420,
-     -380,
-     -300,
-     -240,
-     -180,
-     -120,
-     -60,
-     0
-    ],
-    "v": [
-     30.0,
-     28.0,
-     28.4,
-     21.6,
-     20.3,
-     18.0,
-     18.7,
-     24.3,
-     28.0,
-     29.0,
-     30.0,
-     31.6,
-     30.6,
-     29.3,
-     28.4,
-     28.0,
-     27.5,
-     23.5,
-     21.4,
-     15.6,
-     15.8,
-     12.6,
-     12.6
-    ]
-   },
+   "at": "2026-12-16T13:00+00:00",
+   "url": null,
+   "spark": null,
    "event": null,
    "news": [],
    "tier": 1
@@ -132,14 +76,14 @@
    "lat": 37.0647,
    "lon": -89.2196,
    "person": false,
-   "label": "High 41 \u00b0F",
+   "label": "High 48.6 \u00b0F",
    "lines": [
     {
      "metric": "temp_c",
      "name": "Temperature",
-     "value": "41 \u00b0F",
+     "value": "48.6 \u00b0F",
      "note": "the day's high",
-     "at": "2026-12-15T19:15+00:00",
+     "at": "2026-12-16T21:35+00:00",
      "sev": 0.0
     }
    ],
@@ -147,29 +91,27 @@
     "Highest temperature in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-16T06:35+00:00",
+   "at": "2026-12-17T07:35+00:00",
    "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=CIR&network=IL_ASOS",
    "spark": {
     "name": "Temperature",
     "unit": "\u00b0F",
     "t": [
-     -1340,
-     -1280,
-     -1220,
-     -1160,
-     -1100,
-     -1040,
-     -980,
-     -920,
-     -860,
-     -800,
-     -740,
-     -680,
-     -620,
-     -560,
-     -480,
-     -420,
-     -360,
+     -1380,
+     -1320,
+     -1260,
+     -1200,
+     -1140,
+     -1080,
+     -1020,
+     -960,
+     -900,
+     -840,
+     -780,
+     -720,
+     -660,
+     -600,
+     -580,
      -300,
      -240,
      -180,
@@ -178,29 +120,27 @@
      0
     ],
     "v": [
-     32.5,
-     33.0,
-     32.0,
-     32.0,
-     31.0,
-     31.3,
-     32.4,
+     27.3,
+     29.5,
+     30.6,
+     28.2,
+     29.7,
+     28.6,
      33.4,
-     35.6,
-     37.0,
-     38.3,
-     41.0,
-     39.0,
-     37.2,
-     35.6,
-     34.3,
-     33.4,
-     32.0,
-     30.7,
-     29.0,
-     29.3,
-     29.0,
-     29.0
+     36.5,
+     40.3,
+     43.5,
+     45.5,
+     47.3,
+     48.4,
+     48.6,
+     48.0,
+     42.0,
+     44.6,
+     44.8,
+     45.0,
+     44.6,
+     42.0
     ]
    },
    "event": null,
@@ -211,28 +151,28 @@
    "id": "p4",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "Little Wabash River below Clay City",
-   "county": "Clay",
+   "name": "Kaskaskia River near Cowden",
+   "county": "Shelby",
    "zip": null,
-   "lat": 38.6347,
-   "lon": -88.2972,
+   "lat": 39.2299,
+   "lon": -88.8418,
    "person": false,
-   "label": "\u25b2 1.02 ft",
+   "label": "\u25b2 2.92 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "6.77 ft",
-     "note": "up 1.02 ft in 24 hours",
-     "at": "2026-12-16T06:30+00:00",
+     "value": "5.38 ft",
+     "note": "up 2.92 ft in 24 hours",
+     "at": "2026-12-17T07:00+00:00",
      "sev": 0.0
     },
     {
      "metric": "discharge_cms",
      "name": "Streamflow",
-     "value": "248 cfs",
-     "note": "up 104 cfs in 24 hours",
-     "at": "2026-12-16T06:30+00:00",
+     "value": "768 cfs",
+     "note": "up 690 cfs in 24 hours",
+     "at": "2026-12-17T07:00+00:00",
      "sev": 0.0
     }
    ],
@@ -240,8 +180,8 @@
     "Biggest rise in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-16T06:30+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/03379500/",
+   "at": "2026-12-17T07:00+00:00",
+   "url": "https://waterdata.usgs.gov/monitoring-location/05592100/",
    "spark": {
     "name": "Stage (gauge height)",
     "unit": "ft",
@@ -255,7 +195,7 @@
      -960,
      -900,
      -840,
-     -780,
+     -810,
      -720,
      -660,
      -600,
@@ -271,29 +211,29 @@
      0
     ],
     "v": [
-     5.76,
-     5.75,
-     5.76,
-     5.78,
-     5.81,
-     5.85,
-     5.89,
-     5.93,
-     5.99,
-     6.04,
-     6.09,
-     6.16,
-     6.22,
-     6.27,
-     6.32,
-     6.37,
-     6.43,
-     6.48,
-     6.54,
-     6.6,
-     6.65,
-     6.71,
-     6.77
+     2.46,
+     2.78,
+     3.34,
+     3.78,
+     4.08,
+     4.29,
+     4.44,
+     4.55,
+     4.64,
+     4.67,
+     4.75,
+     4.78,
+     4.82,
+     4.85,
+     4.87,
+     4.89,
+     4.92,
+     4.96,
+     5.03,
+     5.1,
+     5.2,
+     5.29,
+     5.38
     ]
    },
    "event": null,
@@ -317,7 +257,7 @@
      "name": "Corn basis",
      "value": "-23 \u00a2",
      "note": "country elevators",
-     "at": "2026-12-15T19:10+00:00",
+     "at": "2026-12-16T19:02+00:00",
      "sev": 0.0
     }
    ],
@@ -325,7 +265,7 @@
     "Lowest corn basis in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-15T19:10+00:00",
+   "at": "2026-12-16T19:02+00:00",
    "url": null,
    "spark": null,
    "event": null,
@@ -349,7 +289,7 @@
      "name": "Soybean basis",
      "value": "-24 \u00a2",
      "note": "country elevators",
-     "at": "2026-12-15T19:10+00:00",
+     "at": "2026-12-16T19:02+00:00",
      "sev": 0.0
     }
    ],
@@ -357,7 +297,7 @@
     "Lowest soybean basis in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-15T19:10+00:00",
+   "at": "2026-12-16T19:02+00:00",
    "url": null,
    "spark": null,
    "event": null,
@@ -374,22 +314,22 @@
    "lat": 38.3983,
    "lon": -87.7564,
    "person": false,
-   "label": "Near flood 9.75 ft",
+   "label": "Near flood 9.61 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "9.75 ft",
+     "value": "9.61 ft",
      "note": null,
-     "at": "2026-12-16T06:45+00:00",
+     "at": "2026-12-17T06:45+00:00",
      "sev": 0.0
     },
     {
      "metric": "discharge_cms",
      "name": "Streamflow",
-     "value": "31,500 cfs",
-     "note": null,
-     "at": "2026-12-16T06:45+00:00",
+     "value": "30,900 cfs",
+     "note": "up 400 cfs in 24 hours",
+     "at": "2026-12-17T06:45+00:00",
      "sev": 0.0
     }
    ],
@@ -397,13 +337,12 @@
     "Forecast near flood stage (flood stage 19 ft)"
    ],
    "status": "official",
-   "at": "2026-12-16T06:45+00:00",
+   "at": "2026-12-17T06:45+00:00",
    "url": "https://waterdata.usgs.gov/monitoring-location/03377500/",
    "spark": {
     "name": "Stage (gauge height)",
     "unit": "ft",
     "t": [
-     -1380,
      -1320,
      -1260,
      -1200,
@@ -429,30 +368,29 @@
      0
     ],
     "v": [
-     10.19,
-     10.18,
-     10.18,
-     10.17,
-     10.16,
-     10.16,
-     10.16,
-     10.14,
-     10.13,
-     10.12,
-     10.1,
-     10.09,
-     10.06,
-     10.05,
-     10.03,
-     10.0,
-     9.97,
-     9.94,
-     9.91,
-     9.88,
-     9.84,
-     9.83,
-     9.78,
-     9.75
+     9.7,
+     9.67,
+     9.65,
+     9.62,
+     9.61,
+     9.59,
+     9.58,
+     9.57,
+     9.55,
+     9.52,
+     9.54,
+     9.54,
+     9.53,
+     9.53,
+     9.52,
+     9.53,
+     9.53,
+     9.55,
+     9.56,
+     9.57,
+     9.58,
+     9.61,
+     9.61
     ]
    },
    "event": null,
@@ -461,40 +399,6 @@
   },
   {
    "id": "p8",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "1.4 mi ENE of Maryville",
-   "county": "Madison",
-   "zip": null,
-   "lat": 38.7322,
-   "lon": -89.9402,
-   "person": false,
-   "label": "Snow 2.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "In the news: \u201cWinter storm drops snow in Alton as area schools adjust plans\u201d"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [
-    "n2"
-   ],
-   "tier": 2
-  },
-  {
-   "id": "p9",
    "topic": "weather",
    "source": "CoCoRaHS observer",
    "name": "2.4 mi NNW of Chicago Heights",
@@ -515,7 +419,7 @@
     }
    ],
    "why": [
-    "In the news: \u201cChicago-area snow totals from Monday, with more snow possible this week\u201d"
+    "In the news: \u201cSnow could impact Thursday commute in Chicago area, and here's when it'll arrive\u201d"
    ],
    "status": "official",
    "at": "2026-12-15T14:00+00:00",
@@ -528,75 +432,35 @@
    "tier": 2
   },
   {
-   "id": "p10",
+   "id": "p9",
    "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "0.7 mi SSW of Percy",
-   "county": "Randolph",
+   "source": "Airport station",
+   "name": "Decatur (DEC)",
+   "county": "Macon",
    "zip": null,
-   "lat": 38.0074,
-   "lon": -89.6221,
+   "lat": 39.8346,
+   "lon": -88.8657,
    "person": false,
-   "label": "Rain 0.76 in",
+   "label": "Low 7 \u00b0F",
    "lines": [
     {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "0.76 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
+     "metric": "temp_c",
+     "name": "Temperature",
+     "value": "7 \u00b0F",
+     "note": "the day's low",
+     "at": "2026-12-16T12:54+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Highest rainfall total in Illinois in the last 24 hours"
+    "Lowest temperature in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p11",
-   "topic": "water",
-   "source": "USGS stream gauge",
-   "name": "Little Wabash River at Carmi",
-   "county": "White",
-   "zip": null,
-   "lat": 38.0606,
-   "lon": -88.1572,
-   "person": false,
-   "label": "\u25b2 0.97 ft",
-   "lines": [
-    {
-     "metric": "stage_m",
-     "name": "Stage (gauge height)",
-     "value": "9.75 ft",
-     "note": "up 0.97 ft in 24 hours",
-     "at": "2026-12-16T06:45+00:00",
-     "sev": 0.0
-    },
-    {
-     "metric": "discharge_cms",
-     "name": "Streamflow",
-     "value": "2,440 cfs",
-     "note": null,
-     "at": "2026-12-16T06:30+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Second-biggest rise in Illinois in the last 24 hours"
-   ],
-   "status": "official",
-   "at": "2026-12-16T06:45+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/03381500/",
+   "at": "2026-12-17T07:54+00:00",
+   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=DEC&network=IL_ASOS",
    "spark": {
-    "name": "Stage (gauge height)",
-    "unit": "ft",
+    "name": "Temperature",
+    "unit": "\u00b0F",
     "t": [
      -1380,
      -1320,
@@ -612,42 +476,34 @@
      -720,
      -660,
      -600,
-     -540,
-     -480,
-     -420,
      -360,
      -300,
      -240,
-     -180,
      -120,
      -60,
      0
     ],
     "v": [
-     8.78,
-     8.95,
-     9.12,
-     9.26,
-     9.39,
-     9.51,
-     9.61,
-     9.7,
-     9.78,
-     9.84,
-     9.89,
-     9.93,
-     9.95,
-     9.95,
-     9.95,
-     9.94,
-     9.93,
-     9.95,
-     9.93,
-     9.9,
-     9.87,
-     9.83,
-     9.8,
-     9.75
+     11.0,
+     9.0,
+     10.0,
+     9.0,
+     7.0,
+     8.0,
+     17.0,
+     26.0,
+     28.0,
+     30.0,
+     32.0,
+     33.0,
+     31.0,
+     31.0,
+     23.0,
+     28.0,
+     31.0,
+     34.0,
+     35.0,
+     35.0
     ]
    },
    "event": null,
@@ -655,32 +511,32 @@
    "tier": 2
   },
   {
-   "id": "p12",
+   "id": "p10",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "Little Wabash River near Golden Gate",
-   "county": "Wayne",
+   "name": "Chicago Sanitary and Ship Canal at Lemont",
+   "county": "Cook",
    "zip": null,
-   "lat": 38.3719,
-   "lon": -88.2331,
+   "lat": 41.6789,
+   "lon": -88.001,
    "person": false,
-   "label": "\u25b2 0.92 ft",
+   "label": "\u25b2 1.89 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "10.9 ft",
-     "note": "up 0.92 ft in 24 hours",
-     "at": "2026-12-16T06:30+00:00",
+     "value": "25.1 ft",
+     "note": "up 1.89 ft in 24 hours",
+     "at": "2026-12-17T07:00+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Third-biggest rise in Illinois in the last 24 hours"
+    "Second-biggest rise in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-16T06:30+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/03380000/",
+   "at": "2026-12-17T07:00+00:00",
+   "url": "https://waterdata.usgs.gov/monitoring-location/05536900/",
    "spark": {
     "name": "Stage (gauge height)",
     "unit": "ft",
@@ -706,35 +562,99 @@
      -240,
      -180,
      -120,
-     -60,
+     -40,
      0
     ],
     "v": [
-     9.96,
-     10.1,
-     10.23,
-     10.34,
-     10.43,
-     10.52,
-     10.6,
-     10.67,
-     10.72,
-     10.78,
-     10.82,
-     10.85,
-     10.87,
-     10.89,
-     10.91,
-     10.92,
-     10.92,
-     10.92,
-     10.91,
-     10.91,
-     10.9,
-     10.89,
-     10.88
+     25.33,
+     24.97,
+     25.3,
+     25.33,
+     25.24,
+     25.2,
+     24.46,
+     23.25,
+     24.01,
+     24.34,
+     25.17,
+     25.21,
+     25.2,
+     25.2,
+     25.22,
+     25.2,
+     25.23,
+     25.25,
+     25.11,
+     25.23,
+     25.21,
+     25.32,
+     25.14
     ]
    },
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p11",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Chicago Ohare Airport",
+   "county": "Cook",
+   "zip": null,
+   "lat": 41.98,
+   "lon": -87.9,
+   "person": false,
+   "label": "Snow 0.2 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "0.2 in",
+     "note": null,
+     "at": "2026-12-14T18:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Official NWS Obs"
+   ],
+   "status": "official",
+   "at": "2026-12-14T18:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p12",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi SW of Burbank",
+   "county": "Cook",
+   "zip": null,
+   "lat": 41.74,
+   "lon": -87.78,
+   "person": false,
+   "label": "Snow 0.3 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "0.3 in",
+     "note": null,
+     "at": "2026-12-14T18:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a co-op observer"
+   ],
+   "status": "official",
+   "at": "2026-12-14T18:00+00:00",
+   "url": null,
+   "spark": null,
    "event": null,
    "news": [],
    "tier": 2
@@ -743,28 +663,28 @@
    "id": "p13",
    "topic": "weather",
    "source": "NWS storm report",
-   "name": "1 mi N of Danville",
-   "county": "Vermilion",
+   "name": "NWS Chicago-Romeoville",
+   "county": "Will",
    "zip": null,
-   "lat": 40.15,
-   "lon": -87.63,
+   "lat": 41.6,
+   "lon": -88.08,
    "person": false,
-   "label": "Snow 3.0 in",
+   "label": "Snow 0.5 in",
    "lines": [
     {
      "metric": "snow_cm",
      "name": "Snowfall",
-     "value": "3.0 in",
+     "value": "0.5 in",
      "note": null,
-     "at": "2026-12-15T11:59+00:00",
+     "at": "2026-12-14T18:00+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
+    "Reported to the NWS by Official NWS Obs"
    ],
    "status": "official",
-   "at": "2026-12-15T11:59+00:00",
+   "at": "2026-12-14T18:00+00:00",
    "url": null,
    "spark": null,
    "event": null,
@@ -775,28 +695,28 @@
    "id": "p14",
    "topic": "weather",
    "source": "NWS storm report",
-   "name": "1 mi S of Pana",
-   "county": "Christian",
+   "name": "1 mi N of Springfield",
+   "county": "Sangamon",
    "zip": null,
-   "lat": 39.37,
-   "lon": -89.09,
+   "lat": 39.82,
+   "lon": -89.66,
    "person": false,
-   "label": "Snow 2.0 in",
+   "label": "Snow 1.3 in",
    "lines": [
     {
      "metric": "snow_cm",
      "name": "Snowfall",
-     "value": "2.0 in",
+     "value": "1.3 in",
      "note": null,
-     "at": "2026-12-15T12:00+00:00",
+     "at": "2026-12-15T00:00+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Reported to the NWS by a co-op observer"
+    "Reported to the NWS by Official NWS Obs"
    ],
    "status": "official",
-   "at": "2026-12-15T12:00+00:00",
+   "at": "2026-12-15T00:00+00:00",
    "url": null,
    "spark": null,
    "event": null,
@@ -807,28 +727,28 @@
    "id": "p15",
    "topic": "weather",
    "source": "NWS storm report",
-   "name": "Newman",
-   "county": "Douglas",
+   "name": "1 mi E of Danville",
+   "county": "Vermilion",
    "zip": null,
-   "lat": 39.79,
-   "lon": -87.98,
+   "lat": 40.14,
+   "lon": -87.61,
    "person": false,
-   "label": "Snow 3.4 in",
+   "label": "Snow 1.0 in",
    "lines": [
     {
      "metric": "snow_cm",
      "name": "Snowfall",
-     "value": "3.4 in",
+     "value": "1.0 in",
      "note": null,
-     "at": "2026-12-15T12:00+00:00",
+     "at": "2026-12-14T20:07+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
+    "Reported to the NWS by an emergency manager"
    ],
    "status": "official",
-   "at": "2026-12-15T12:00+00:00",
+   "at": "2026-12-14T20:07+00:00",
    "url": null,
    "spark": null,
    "event": null,
@@ -837,6 +757,550 @@
   },
   {
    "id": "p16",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Mahomet",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.19,
+   "lon": -88.4,
+   "person": false,
+   "label": "Snow 1.7 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.7 in",
+     "note": null,
+     "at": "2026-12-14T20:08+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Broadcast Media"
+   ],
+   "status": "official",
+   "at": "2026-12-14T20:08+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p17",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi SW of Hillsboro",
+   "county": "Montgomery",
+   "zip": null,
+   "lat": 39.16,
+   "lon": -89.49,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-14T20:30+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-14T20:30+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p18",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Greenup",
+   "county": "Cumberland",
+   "zip": null,
+   "lat": 39.25,
+   "lon": -88.16,
+   "person": false,
+   "label": "Snow 5.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "5.0 in",
+     "note": null,
+     "at": "2026-12-15T02:30+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a trained spotter"
+   ],
+   "status": "official",
+   "at": "2026-12-15T02:30+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p19",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi NW of Decatur",
+   "county": "Macon",
+   "zip": null,
+   "lat": 39.86,
+   "lon": -88.99,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-14T22:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Mesonet"
+   ],
+   "status": "official",
+   "at": "2026-12-14T22:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p20",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Le Roy",
+   "county": "McLean",
+   "zip": null,
+   "lat": 40.35,
+   "lon": -88.76,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-14T22:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-14T22:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p21",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Carlinville",
+   "county": "Macoupin",
+   "zip": null,
+   "lat": 39.28,
+   "lon": -89.88,
+   "person": false,
+   "label": "Snow 1.2 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.2 in",
+     "note": null,
+     "at": "2026-12-14T22:15+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a trained spotter"
+   ],
+   "status": "official",
+   "at": "2026-12-14T22:15+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p22",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi W of Danville",
+   "county": "Vermilion",
+   "zip": null,
+   "lat": 40.14,
+   "lon": -87.65,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-14T23:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a co-op observer"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p23",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi NW of Mahomet",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.2,
+   "lon": -88.42,
+   "person": false,
+   "label": "Snow 4.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "4.0 in",
+     "note": null,
+     "at": "2026-12-14T23:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a trained spotter"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p24",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Bement",
+   "county": "Piatt",
+   "zip": null,
+   "lat": 39.92,
+   "lon": -88.57,
+   "person": false,
+   "label": "Snow 2.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.5 in",
+     "note": null,
+     "at": "2026-12-14T23:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p25",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Brighton",
+   "county": "Macoupin",
+   "zip": null,
+   "lat": 39.04,
+   "lon": -90.14,
+   "person": false,
+   "label": "Snow 1.1 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.1 in",
+     "note": null,
+     "at": "2026-12-14T23:05+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:05+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p26",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Waterloo",
+   "county": "Monroe",
+   "zip": null,
+   "lat": 38.33,
+   "lon": -90.15,
+   "person": false,
+   "label": "Snow 1.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.5 in",
+     "note": null,
+     "at": "2026-12-14T23:05+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:05+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p27",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi NW of Belleville",
+   "county": "St. Clair",
+   "zip": null,
+   "lat": 38.55,
+   "lon": -90.02,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-14T23:05+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:05+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p28",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi W of Creal Springs",
+   "county": "Williamson",
+   "zip": null,
+   "lat": 37.62,
+   "lon": -88.87,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-14T23:05+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a trained spotter"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:05+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p29",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi NE of O'Fallon",
+   "county": "St. Clair",
+   "zip": null,
+   "lat": 38.62,
+   "lon": -89.89,
+   "person": false,
+   "label": "Snow 2.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.5 in",
+     "note": null,
+     "at": "2026-12-14T23:09+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:09+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p30",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Marion",
+   "county": "Williamson",
+   "zip": null,
+   "lat": 37.73,
+   "lon": -88.94,
+   "person": false,
+   "label": "Snow 1.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.0 in",
+     "note": null,
+     "at": "2026-12-14T23:46+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Broadcast Media"
+   ],
+   "status": "official",
+   "at": "2026-12-14T23:46+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p31",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Maroa",
+   "county": "Macon",
+   "zip": null,
+   "lat": 40.04,
+   "lon": -88.95,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T00:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-15T00:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p32",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi N of Fisher",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.32,
+   "lon": -88.35,
+   "person": false,
+   "label": "Snow 1.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.5 in",
+     "note": null,
+     "at": "2026-12-15T00:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a co-op observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T00:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p33",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "Ogden",
@@ -868,78 +1332,14 @@
    "tier": 2
   },
   {
-   "id": "p17",
+   "id": "p34",
    "topic": "weather",
    "source": "NWS storm report",
-   "name": "Cisco",
-   "county": "Piatt",
+   "name": "Effingham",
+   "county": "Effingham",
    "zip": null,
-   "lat": 40.01,
-   "lon": -88.73,
-   "person": false,
-   "label": "Snow 2.8 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.8 in",
-     "note": null,
-     "at": "2026-12-15T12:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by Mesonet"
-   ],
-   "status": "official",
-   "at": "2026-12-15T12:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p18",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "3 mi S of Moweaqua",
-   "county": "Shelby",
-   "zip": null,
-   "lat": 39.59,
-   "lon": -89.02,
-   "person": false,
-   "label": "Snow 1.5 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "1.5 in",
-     "note": null,
-     "at": "2026-12-15T12:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by Mesonet"
-   ],
-   "status": "official",
-   "at": "2026-12-15T12:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p19",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi N of Champaign",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 40.12,
-   "lon": -88.26,
+   "lat": 39.12,
+   "lon": -88.54,
    "person": false,
    "label": "Snow 3.0 in",
    "lines": [
@@ -948,15 +1348,15 @@
      "name": "Snowfall",
      "value": "3.0 in",
      "note": null,
-     "at": "2026-12-15T14:00+00:00",
+     "at": "2026-12-15T00:50+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
+    "Reported to the NWS by a trained spotter"
    ],
    "status": "official",
-   "at": "2026-12-15T14:00+00:00",
+   "at": "2026-12-15T00:50+00:00",
    "url": null,
    "spark": null,
    "event": null,
@@ -964,7 +1364,487 @@
    "tier": 2
   },
   {
-   "id": "p20",
+   "id": "p35",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "5 mi NE of Mount Vernon",
+   "county": "Jefferson",
+   "zip": null,
+   "lat": 38.37,
+   "lon": -88.84,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T01:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-15T01:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p36",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi N of Homer",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.06,
+   "lon": -87.96,
+   "person": false,
+   "label": "Snow 2.3 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.3 in",
+     "note": null,
+     "at": "2026-12-15T04:30+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p37",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Vergennes",
+   "county": "Jackson",
+   "zip": null,
+   "lat": 37.9,
+   "lon": -89.34,
+   "person": false,
+   "label": "Snow 1.8 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.8 in",
+     "note": null,
+     "at": "2026-12-15T01:15+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-15T01:15+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p38",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Mahomet",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.2,
+   "lon": -88.41,
+   "person": false,
+   "label": "Snow 5.6 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "5.6 in",
+     "note": null,
+     "at": "2026-12-15T01:15+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by the public"
+   ],
+   "status": "official",
+   "at": "2026-12-15T01:15+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p39",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi S of Effingham",
+   "county": "Effingham",
+   "zip": null,
+   "lat": 39.1,
+   "lon": -88.54,
+   "person": false,
+   "label": "Snow 3.6 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.6 in",
+     "note": null,
+     "at": "2026-12-15T01:30+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Mesonet"
+   ],
+   "status": "official",
+   "at": "2026-12-15T01:30+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p40",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi N of Danville",
+   "county": "Vermilion",
+   "zip": null,
+   "lat": 40.15,
+   "lon": -87.63,
+   "person": false,
+   "label": "Snow 3.6 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.6 in",
+     "note": null,
+     "at": "2026-12-15T03:50+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T11:59+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p41",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi N of Effingham County Ai",
+   "county": "Effingham",
+   "zip": null,
+   "lat": 39.09,
+   "lon": -88.54,
+   "person": false,
+   "label": "Snow 4.1 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "4.1 in",
+     "note": null,
+     "at": "2026-12-15T02:30+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Mesonet"
+   ],
+   "status": "official",
+   "at": "2026-12-15T02:30+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p42",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi NE of Rantoul",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.31,
+   "lon": -88.15,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T02:45+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Mesonet"
+   ],
+   "status": "official",
+   "at": "2026-12-15T02:45+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p43",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Paxton",
+   "county": "Ford",
+   "zip": null,
+   "lat": 40.46,
+   "lon": -88.1,
+   "person": false,
+   "label": "Snow 2.8 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.8 in",
+     "note": null,
+     "at": "2026-12-15T02:55+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by an emergency manager"
+   ],
+   "status": "official",
+   "at": "2026-12-15T02:55+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p44",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi W of Tinley Park",
+   "county": "Cook",
+   "zip": null,
+   "lat": 41.6,
+   "lon": -87.79,
+   "person": false,
+   "label": "Snow 1.8 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.8 in",
+     "note": null,
+     "at": "2026-12-15T03:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a trained spotter"
+   ],
+   "status": "official",
+   "at": "2026-12-15T03:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p45",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "3 mi SE of Urbana",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.08,
+   "lon": -88.17,
+   "person": false,
+   "label": "Snow 2.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.5 in",
+     "note": null,
+     "at": "2026-12-15T03:30+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a trained spotter"
+   ],
+   "status": "official",
+   "at": "2026-12-15T03:30+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p46",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi E of Bethany",
+   "county": "Moultrie",
+   "zip": null,
+   "lat": 39.64,
+   "lon": -88.72,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T03:30+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T03:30+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p47",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "3 mi SW of Orland Park",
+   "county": "Cook",
+   "zip": null,
+   "lat": 41.57,
+   "lon": -87.89,
+   "person": false,
+   "label": "Snow 2.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.5 in",
+     "note": null,
+     "at": "2026-12-15T04:15+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by an emergency manager"
+   ],
+   "status": "official",
+   "at": "2026-12-15T04:15+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p48",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Oak Lawn",
+   "county": "Cook",
+   "zip": null,
+   "lat": 41.72,
+   "lon": -87.75,
+   "person": false,
+   "label": "Snow 0.7 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "0.7 in",
+     "note": null,
+     "at": "2026-12-15T04:20+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a trained spotter"
+   ],
+   "status": "official",
+   "at": "2026-12-15T04:20+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p49",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi SW of Lincoln Park - Chi",
+   "county": "Cook",
+   "zip": null,
+   "lat": 41.89,
+   "lon": -87.67,
+   "person": false,
+   "label": "Snow 2.3 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.3 in",
+     "note": null,
+     "at": "2026-12-15T05:10+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a trained spotter"
+   ],
+   "status": "official",
+   "at": "2026-12-15T05:10+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p50",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "Mount Pulaski",
@@ -996,7 +1876,167 @@
    "tier": 2
   },
   {
-   "id": "p21",
+   "id": "p51",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi N of Champaign",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.12,
+   "lon": -88.26,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T14:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T14:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p52",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "3 mi S of Moweaqua",
+   "county": "Shelby",
+   "zip": null,
+   "lat": 39.59,
+   "lon": -89.02,
+   "person": false,
+   "label": "Snow 1.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.5 in",
+     "note": null,
+     "at": "2026-12-15T12:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Mesonet"
+   ],
+   "status": "official",
+   "at": "2026-12-15T12:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p53",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Cisco",
+   "county": "Piatt",
+   "zip": null,
+   "lat": 40.01,
+   "lon": -88.73,
+   "person": false,
+   "label": "Snow 2.8 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.8 in",
+     "note": null,
+     "at": "2026-12-15T12:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by Mesonet"
+   ],
+   "status": "official",
+   "at": "2026-12-15T12:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p54",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Newman",
+   "county": "Douglas",
+   "zip": null,
+   "lat": 39.79,
+   "lon": -87.98,
+   "person": false,
+   "label": "Snow 3.4 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.4 in",
+     "note": null,
+     "at": "2026-12-15T12:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T12:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p55",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi S of Pana",
+   "county": "Christian",
+   "zip": null,
+   "lat": 39.37,
+   "lon": -89.09,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-15T12:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a co-op observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T12:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p56",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "1 mi NE of Flora",
@@ -1028,679 +2068,7 @@
    "tier": 2
   },
   {
-   "id": "p22",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "Yale",
-   "county": "Jasper",
-   "zip": null,
-   "lat": 39.12,
-   "lon": -88.03,
-   "person": false,
-   "label": "Snow 4.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "4.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p23",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi E of Warrensburg",
-   "county": "Macon",
-   "zip": null,
-   "lat": 39.93,
-   "lon": -89.05,
-   "person": false,
-   "label": "Snow 3.5 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "3.5 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p24",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "Watson",
-   "county": "Effingham",
-   "zip": null,
-   "lat": 39.03,
-   "lon": -88.57,
-   "person": false,
-   "label": "Snow 3.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "3.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p25",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi SW of Tuscola",
-   "county": "Douglas",
-   "zip": null,
-   "lat": 39.79,
-   "lon": -88.29,
-   "person": false,
-   "label": "Snow 3.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "3.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p26",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi SE of Effingham",
-   "county": "Effingham",
-   "zip": null,
-   "lat": 39.11,
-   "lon": -88.53,
-   "person": false,
-   "label": "Snow 3.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "3.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a co-op observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p27",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi NW of Georgetown",
-   "county": "Vermilion",
-   "zip": null,
-   "lat": 39.98,
-   "lon": -87.64,
-   "person": false,
-   "label": "Snow 3.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "3.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p28",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "Hutsonville",
-   "county": "Crawford",
-   "zip": null,
-   "lat": 39.11,
-   "lon": -87.67,
-   "person": false,
-   "label": "Snow 2.7 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.7 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p29",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi S of Savoy",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 40.06,
-   "lon": -88.25,
-   "person": false,
-   "label": "Snow 2.7 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.7 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p30",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "3 mi SE of Henning",
-   "county": "Vermilion",
-   "zip": null,
-   "lat": 40.26,
-   "lon": -87.67,
-   "person": false,
-   "label": "Snow 2.5 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.5 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p31",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi S of Urbana",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 40.1,
-   "lon": -88.2,
-   "person": false,
-   "label": "Snow 2.5 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.5 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p32",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "3 mi W of Champaign",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 40.12,
-   "lon": -88.31,
-   "person": false,
-   "label": "Snow 2.4 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.4 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p33",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi NW of Savoy",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 40.08,
-   "lon": -88.27,
-   "person": false,
-   "label": "Snow 2.4 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.4 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p34",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "2 mi N of Homer",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 40.06,
-   "lon": -87.96,
-   "person": false,
-   "label": "Snow 2.3 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.3 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p35",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "4 mi NW of Danville",
-   "county": "Vermilion",
-   "zip": null,
-   "lat": 40.19,
-   "lon": -87.67,
-   "person": false,
-   "label": "Snow 2.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p36",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "3 mi W of Leland Grove",
-   "county": "Sangamon",
-   "zip": null,
-   "lat": 39.78,
-   "lon": -89.73,
-   "person": false,
-   "label": "Snow 2.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p37",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "2 mi SE of Urbana",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 40.09,
-   "lon": -88.17,
-   "person": false,
-   "label": "Snow 2.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p38",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi NW of Fithian",
-   "county": "Vermilion",
-   "zip": null,
-   "lat": 40.12,
-   "lon": -87.88,
-   "person": false,
-   "label": "Snow 2.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p39",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi NW of Buffalo",
-   "county": "Sangamon",
-   "zip": null,
-   "lat": 39.86,
-   "lon": -89.42,
-   "person": false,
-   "label": "Snow 2.0 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "2.0 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a co-op observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p40",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi N of Sidney",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 40.04,
-   "lon": -88.07,
-   "person": false,
-   "label": "Snow 1.8 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "1.8 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p41",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "1 mi E of Paris",
-   "county": "Edgar",
-   "zip": null,
-   "lat": 39.62,
-   "lon": -87.67,
-   "person": false,
-   "label": "Snow 1.8 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "1.8 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a co-op observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p42",
-   "topic": "weather",
-   "source": "NWS storm report",
-   "name": "Sadorus",
-   "county": "Champaign",
-   "zip": null,
-   "lat": 39.97,
-   "lon": -88.35,
-   "person": false,
-   "label": "Snow 1.5 in",
-   "lines": [
-    {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "1.5 in",
-     "note": null,
-     "at": "2026-12-15T13:00+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Reported to the NWS by a CoCoRaHS observer"
-   ],
-   "status": "official",
-   "at": "2026-12-15T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p43",
+   "id": "p57",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "4 mi N of Illiopolis",
@@ -1732,7 +2100,295 @@
    "tier": 2
   },
   {
-   "id": "p44",
+   "id": "p58",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Sadorus",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 39.97,
+   "lon": -88.35,
+   "person": false,
+   "label": "Snow 1.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.5 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p59",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "2 mi SE of Urbana",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.09,
+   "lon": -88.17,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p60",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "3 mi W of Leland Grove",
+   "county": "Sangamon",
+   "zip": null,
+   "lat": 39.78,
+   "lon": -89.73,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p61",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "4 mi NW of Danville",
+   "county": "Vermilion",
+   "zip": null,
+   "lat": 40.19,
+   "lon": -87.67,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p62",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi S of Urbana",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.1,
+   "lon": -88.2,
+   "person": false,
+   "label": "Snow 2.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.5 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p63",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "3 mi SE of Henning",
+   "county": "Vermilion",
+   "zip": null,
+   "lat": 40.26,
+   "lon": -87.67,
+   "person": false,
+   "label": "Snow 2.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.5 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p64",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Hutsonville",
+   "county": "Crawford",
+   "zip": null,
+   "lat": 39.11,
+   "lon": -87.67,
+   "person": false,
+   "label": "Snow 2.7 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.7 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p65",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi SW of Tuscola",
+   "county": "Douglas",
+   "zip": null,
+   "lat": 39.79,
+   "lon": -88.29,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p66",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Yale",
+   "county": "Jasper",
+   "zip": null,
+   "lat": 39.12,
+   "lon": -88.03,
+   "person": false,
+   "label": "Snow 4.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "4.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p67",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "2 mi W of Robinson",
@@ -1764,7 +2420,39 @@
    "tier": 2
   },
   {
-   "id": "p45",
+   "id": "p68",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi E of Paris",
+   "county": "Edgar",
+   "zip": null,
+   "lat": 39.62,
+   "lon": -87.67,
+   "person": false,
+   "label": "Snow 1.8 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.8 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a co-op observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p69",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "3 mi NE of Bellflower",
@@ -1796,7 +2484,327 @@
    "tier": 2
   },
   {
-   "id": "p46",
+   "id": "p70",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi N of Sidney",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.04,
+   "lon": -88.07,
+   "person": false,
+   "label": "Snow 1.8 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "1.8 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p71",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi NW of Buffalo",
+   "county": "Sangamon",
+   "zip": null,
+   "lat": 39.86,
+   "lon": -89.42,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a co-op observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p72",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi NW of Fithian",
+   "county": "Vermilion",
+   "zip": null,
+   "lat": 40.12,
+   "lon": -87.88,
+   "person": false,
+   "label": "Snow 2.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p73",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi NW of Savoy",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.08,
+   "lon": -88.27,
+   "person": false,
+   "label": "Snow 2.4 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.4 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p74",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi S of Savoy",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.06,
+   "lon": -88.25,
+   "person": false,
+   "label": "Snow 2.7 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.7 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p75",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi NW of Georgetown",
+   "county": "Vermilion",
+   "zip": null,
+   "lat": 39.98,
+   "lon": -87.64,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p76",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "Watson",
+   "county": "Effingham",
+   "zip": null,
+   "lat": 39.03,
+   "lon": -88.57,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p77",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi E of Warrensburg",
+   "county": "Macon",
+   "zip": null,
+   "lat": 39.93,
+   "lon": -89.05,
+   "person": false,
+   "label": "Snow 3.5 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.5 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p78",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "3 mi W of Champaign",
+   "county": "Champaign",
+   "zip": null,
+   "lat": 40.12,
+   "lon": -88.31,
+   "person": false,
+   "label": "Snow 2.4 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "2.4 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a CoCoRaHS observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p79",
+   "topic": "weather",
+   "source": "NWS storm report",
+   "name": "1 mi SE of Effingham",
+   "county": "Effingham",
+   "zip": null,
+   "lat": 39.11,
+   "lon": -88.53,
+   "person": false,
+   "label": "Snow 3.0 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "3.0 in",
+     "note": null,
+     "at": "2026-12-15T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Reported to the NWS by a co-op observer"
+   ],
+   "status": "official",
+   "at": "2026-12-15T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 2
+  },
+  {
+   "id": "p80",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "3 mi N of Oliver",
@@ -1828,7 +2836,7 @@
    "tier": 2
   },
   {
-   "id": "p47",
+   "id": "p81",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "1 mi SE of Morrisonville",
@@ -1860,7 +2868,7 @@
    "tier": 2
   },
   {
-   "id": "p48",
+   "id": "p82",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "2 mi SW of Jamaica",
@@ -1892,7 +2900,7 @@
    "tier": 2
   },
   {
-   "id": "p49",
+   "id": "p83",
    "topic": "weather",
    "source": "NWS storm report",
    "name": "1 mi NE of Savoy",
@@ -1943,69 +2951,45 @@
    ],
    "stories": [
     {
+     "title": "Snow could impact Thursday commute in Chicago area, and here's when it'll arrive",
+     "source": "NBC 5 Chicago",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWXZvbEZsT1ZhT0J0UlZRdHY1TXBGLUtKNVJWdjVQOFJmdUtMTW1SVFJWdXd0ZHZxQ2UyaFF3Mmk3VHdZeElPdHdLWGJ0N2dYOGIzci1vVUZucWhLTU9WRW5HeFJibTdZODBnZGNfcmdMQjc0bDdrNTZJR0Z0WnE5UGVWVGd4SXp0LXFGUkVNbEhoaERQNGQ3NU5XV1ZmNF9JVWdNVVdWSEx0RUdTOW9LMkMyY3N1Q05IWHlpVVNuMjFZZ9IBygFBVV95cUxPNUVpMFdZaEIycWlKNFkzY3hKNWttOEY1b01nZmhWWjM4MFllQTJxd1M4RlB5MTNJbXRJdV9FMndjVkp5V1kyTHlUZGxqcjYzOEdGWktLTThLX3Y4NmtSNHBEbXU2ZUVBVzh3ZnFYR3JZYjN4WmI4MlBjRndkSWZUZHg5OGN2UVNhWGE5V3Q3dFlxTW9ua1JRY21zY1hlNzlDSnZmdG9FeG5JbDB1aTBYVTdWc2NiaGhkRzQ3dFo5eXc2QU1uaVBEOGpB?oc=5",
+     "at": "2026-12-17T00:02:42"
+    },
+    {
+     "title": "Another round of snow could bring accumulations to Chicago area. How much and where",
+     "source": "NBC 5 Chicago",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTVREaWNSUGNWMW01NVMxSko3cDVJdlU4OTV4V0N4bU84ZnR3MVcwRldNSXdWOEdZRDZ5aUlEQlV0UTJmQmlaT1JvM3FCS1pyT1NKZVppelhzR1NWLXVodUJkWTBWaWhPZmFXcFA1WmJ5MTFlYlJhODhWNF9hN09EMUJ2TzFONFpDRGQ0SGN3WGZjT0Q5UUdQeHZkZVZBNTFJcnNDY0NQLWQ3TDZMZVpFajlTRWptdjMycVpEcnNKc2xENS120gHMAUFVX3lxTE1PS0J2WkZNaXQ5cEx0dG1jS0JRT3JveDBzSkJtNzIyRmpZckFjazhRSlk3TmNqdEFaYVYtdlJHb2tmaHJ3dmhvN3JQcS1yekhTX09kcjEzbG1Wa0d3Wi1aSDFXX2ZVWS1xNi1Ob2tfS1p1RnVoOHd0YnhXdmR3cVVGU1hjWElFU0NjdUFtX3JIZThFNkg1VmxJZUxzWXpxelRWOXlNM19LclFvOXgtbWQ2N2FNc3J4M2JHbG80SThITEZqMEhhWGhNLWZJYQ?oc=5",
+     "at": "2026-12-16T11:59:58"
+    },
+    {
      "title": "Chicago-area snow totals from Monday, with more snow possible this week",
      "source": "FOX 32 Chicago",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTRUVpaWhlMzFLYUVaUDY0cWpZRVlWLXJPbURVUXBvb2dqQU1VR21LTHoyUmF5ZTJob2RYRXZsTy1Fb0RYRkcwSGNGNFZVUUlvSFh6YTdqSTNaUS1hNWRkR2tyQ05xRjdjNEdBNjJlMXRuZ0JqYk9NTk4zVdIBgAFBVV95cUxQcGFQT2pqQm1LRmxGc1VrNk01cmhCMG8yaVloQ1MwYkNYQTg2Y19aWWlIdXJISEw3c2tWX0I4aEhoMklWdjg0bkJCaHp0Q3B0bmpyT2xJdGptLWtiZmRzVkJZc01mNEt5QjRiLUxxcTdVNWZGZmdBa2JjWVpNZk54WA?oc=5",
      "at": "2026-12-15T20:19:10"
-    },
-    {
-     "title": "Chicago weather: Another round of snow looms before weekend warmup",
-     "source": "FOX 32 Chicago",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNak91RWRNQTFsSld1UU9KUk5ZeHlIblp0YTU5ZWdKM01JTnhqZ2FrdEtMdFlQNE1uSEZOMlZxS0NpOTZlQ1dGYmNBeHJDLU0xSHkwSDFKT3UwbDEtOS1MOTRWXzJUQ1A5bk45M01wdnFlZ2ZISUhycU15U18yVVhmNHZHYUwwSGN2cG9leXhMTEQ2WlFtdG1MVUFhcXdqaExN0gGmAUFVX3lxTFB5TGhEM2ZOREZDY2NvQmdXUjFLUWpLSnJiM0RnRFVLWVZrWlpjMjZkVkh2Xy1WOXpqM0xKVG1maUxSSEI1UWRFWHNJLVFIaS1TWnltVnJKNjF4TENPS01mMmdUUm43VzdTMzg4MVppdmNRMHljUXhXcklBeGtPamV4dXRlUmZ5Xzk3SjFEZmc3T2E3WFFDeTFraUpVcUpNYXdUVTJMcHc?oc=5",
-     "at": "2026-12-16T01:49:20"
-    },
-    {
-     "title": "Chicago weather: Snow creates slick conditions on area roads, with pileup crash on I-294",
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0JyemFQbGhsX0VGdFZMWVk1T2dlNUREVU0xUE5WQTVPeVJjdVlvSExKV2JGc2tjVjdmUE9naDFOT0dGbmxSOWRWNElMZFUzYmlnOU9ubG11UmZhZzdEdks4UDlodGxiMldJVXlzNGF4Z0NWUjRqWTR1dGtfSGNBLV8xdERiYlhTZjNiMmVQWi1jZ3k4V05ZUWpDT0FsQzA?oc=5",
-     "at": "2026-12-15T11:48:53"
     }
    ],
    "more": [
-    "There's more snow in store for Chicago",
-    "With First Flakes This Winter, Chicago Sets New Record for Latest First Snowfall",
-    "First snow of season hits Chicago, setting record",
-    "Record Hail and Hometown Tornadoes | Chattin' Weather",
-    "Chicago snow forecast: How much will stick and when will it stop?",
-    "Chicago weather: Monday marks latest first snowfall on record. See the totals",
-    "Snow swipes through the Midwest as Chicago breaks snowless streak",
-    "Another chance for snow? What to expect in the forecast for the Chicago area",
-    "Chicago finally sees its first snow amid record-warm start to winter. When others will see their first flakes",
-    "More snow for Chicago, Minneapolis, Green Bay Thursday"
+    "Chicago weather: AccuWeather Alert for more snow moving into area overnight",
+    "Quiet Chill Before Dawn Snow Threatens to Snarl Thursday Chicago Commute",
+    "Chicago weather forecast: AccuWeather Alert for more snow moving into area overnight Wednesday into Thursday, slick roads",
+    "Chicago weather: Coldest morning since March, light snow arrives Thursday",
+    "Chicago weather: Another round of snow looms before weekend warmup",
+    "Chicago weather: When snow arrives, how much to expect and when it ends",
+    "Overnight snow in Chicago could impact Thursday morning commute. Here's what to know.",
+    "More Snow To Hit Chicago Area, Slippery Morning Commute Expected",
+    "Chicago finally sees its first snow amid record-warm start to winter. When others will see their first flakes"
    ],
    "links": [
-    "p9"
+    "p8"
    ],
-   "alerts": []
+   "alerts": [
+    "Special Weather Statement"
+   ]
   },
   {
    "id": "n2",
    "n": 2,
-   "topic": "weather",
-   "place": "Alton",
-   "statewide": false,
-   "lat": 38.9039,
-   "lon": -90.1512,
-   "counties": [
-    "17119"
-   ],
-   "stories": [
-    {
-     "title": "Winter storm drops snow in Alton as area schools adjust plans",
-     "source": "Alton Telegraph",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON0EyRGtYR2NTcTlONlpacUQyaWJrYTlfNjE4WGFId3k1MHpwWGVzLXNHTm5zalhjNEFTS0RQTmNIT0szSThFMzYzWFVxalE4bG0za19uWGwzMmFFbGYyVHRmbDluOF9CTVl2LWV4c1N5NGo4MkdxZFhUTW5iaDRZZDgtTlFLTkE1SHd5TG1jNUFmMUZBSm9vMUNNSTJkWWZ3Ml9tSw?oc=5",
-     "at": "2026-12-14T18:36:59"
-    }
-   ],
-   "more": [],
-   "links": [
-    "p8"
-   ],
-   "alerts": []
-  },
-  {
-   "id": "n3",
-   "n": 3,
    "topic": "emergency",
    "place": "Central Illinois",
    "statewide": false,
@@ -2036,7 +3020,33 @@
    "more": [],
    "links": [],
    "alerts": [
-    "Dense Fog Advisory"
+    "Special Weather Statement",
+    "Winter Weather Advisory"
+   ]
+  },
+  {
+   "id": "n3",
+   "n": 3,
+   "topic": "air",
+   "place": "Campton Hills",
+   "statewide": false,
+   "lat": 41.9502,
+   "lon": -88.417,
+   "counties": [
+    "17089"
+   ],
+   "stories": [
+    {
+     "title": "Air quality in Campton Hills",
+     "source": "IQAir",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTYVFFVnk3bjBUNzRmOEp1ZU1acXByT01lYjdFQXRiZ2hVYjFnaE5UODMwZl93MzBPUndJLVN3OENxdWpvWkV0Q3Frd0w2NEc0eVpjX2t6RlBmTjR3MkRaV3VoQmhqa3RzS1FfVDhoZG8?oc=5",
+     "at": "2026-12-15T12:29:51"
+    }
+   ],
+   "more": [],
+   "links": [],
+   "alerts": [
+    "Special Weather Statement"
    ]
   },
   {
@@ -2065,71 +3075,80 @@
    ],
    "more": [],
    "links": [],
-   "alerts": []
+   "alerts": [
+    "Special Weather Statement",
+    "Winter Weather Advisory"
+   ]
   },
   {
    "id": "n5",
    "n": 5,
-   "topic": "air",
-   "place": "La Grange",
+   "topic": "weather",
+   "place": "Quad Cities",
    "statewide": false,
-   "lat": 41.8072,
-   "lon": -87.8741,
+   "lat": 41.4684,
+   "lon": -90.5721,
    "counties": [
-    "17043"
+    "17073",
+    "17131",
+    "17161"
    ],
    "stories": [
     {
-     "title": "Air quality in La Grange",
-     "source": "IQAir",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92TDJsYlNYNU1ReUxKTHZ6S1lRUHk3MExhSFRzdGlIRmhIeFZoT1RBY0NTS2JkTF9iSTZ4YjRUZFJ0NHdORmxBNXNsUEpSZVhpWEd4NkhNTjRyaWViRmNvV1ZtOHBHcnJCclc0?oc=5",
-     "at": "2026-12-15T13:37:07"
+     "title": "Winter Weather Advisory - light snow heading toward the Quad Cities",
+     "source": "OurQuadCities",
+     "url": "https://www.ourquadcities.com/news/local-news/winter-weather-advisory-light-snow-heading-toward-the-quad-cities/",
+     "at": "2026-12-16T23:31:50"
     }
    ],
    "more": [],
    "links": [],
-   "alerts": []
+   "alerts": [
+    "Winter Weather Advisory"
+   ]
   },
   {
    "id": "n6",
    "n": 6,
-   "topic": "landuse",
-   "place": "Jacksonville",
+   "topic": "air",
+   "place": "DeKalb County",
    "statewide": false,
-   "lat": 39.7292,
-   "lon": -90.2322,
+   "lat": 41.8946,
+   "lon": -88.769,
    "counties": [
-    "17137"
+    "17037"
    ],
    "stories": [
     {
-     "title": "Jacksonville city council receives recommendation for data center moratorium",
-     "source": "NPR Illinois",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZTF6dFVpZEtGd1hQbTh6ZHJ5Y3ZXd3RoWFBqTXhFVUVraWNpUDVrSXNBcktRMFRwSE5ibXlXZ1dpU212QThPWlUxZ3kzeUkwZWs4TjNNM0pXcmNxYy1GcE9jd0FPb04xQVJrWnRQWkhjMDJOWGI3R1NYLWxNQWJxU1p5UHJ3OW9jNlVUeXRWaXFROWRxS3B0V081MWEwLTNtMENYYkh2NVBZZW5tWGFoOVJYd2J6eTRLZ2o1N1pKMGZJbWQxMVU4cw?oc=5",
-     "at": "2026-12-14T16:16:05"
+     "title": "DeKalb County Air Quality Index (AQI) and USA Air Pollution",
+     "source": "IQAir",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zRk9wR28tMDlBY0VYcnp5Mi1vZFRjRlhIS19sYkxzQjhaNTlfdEtIcTBEemh0cEFTSkh4cnNtS1pHUDVSd0o0UVFBQXFrRWpYLW5KT2N1RXBRNDhTSkRuVnYzWUVHV2FIQ2tpUHQzNUpGeWs4?oc=5",
+     "at": "2026-12-14T16:47:05"
     }
    ],
    "more": [],
    "links": [],
-   "alerts": []
+   "alerts": [
+    "Special Weather Statement"
+   ]
   },
   {
    "id": "n7",
    "n": 7,
-   "topic": "landuse",
-   "place": "Joliet",
+   "topic": "air",
+   "place": "Jonesboro",
    "statewide": false,
-   "lat": 41.5169,
-   "lon": -88.148,
+   "lat": 37.451,
+   "lon": -89.2666,
    "counties": [
-    "17197"
+    "17181"
    ],
    "stories": [
     {
-     "title": "State Sen. Ventura pushes for Illinois data center moratorium amid plans for huge Joliet project",
-     "source": "FOX 32 Chicago",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnUzR0XzhOZ2F2T2RXc25uMFlzdHNZQ3FQMkh5NFpad3hHT01MbmVsRE90V3Axb0lHY21DTHc3SDUzcUtEWFQyNmVjTlBtNi0zRFN1NlJEUnpqRnpXU0pNdkljY0Z2d9IBa0FVX3lxTFB0QnFqTWZvblpTemp6TTFoQktOclJ5bERHaWZMNWxrWEt5R2ZwTUdUQWxncWs1Z2JSUXVTdnBjS2Vwai1LS1E2RkVxWHB2NENzejVwTTRmS2NVR2UwX0N3TUxnM19iT3RiZGtv?oc=5",
-     "at": "2026-12-16T01:26:53"
+     "title": "Air quality in Jonesboro",
+     "source": "IQAir",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aNG80UC1DQ2hpLUpuanhPeVh4dTFFUzBSTnI5R05OTFNoOG1WbXVSUHdZTW9ydEhIeDg4V2V6TE9COGJyVV95dFZ6UGJOQzVOZjBoUWpIa0p5ZlBTc1dtOUZxTzJjQWo2LUdB?oc=5",
+     "at": "2026-12-15T07:54:24"
     }
    ],
    "more": [],
@@ -2147,16 +3166,14 @@
    "counties": [],
    "stories": [
     {
-     "title": "Winter weather advisory issued for parts of area as snow continues to fall",
-     "source": "NBC 5 Chicago",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ0JfWTNEUDY5ZUE4SXlZMWI5VGRGZ3UzY2ZVUU0ta3E1Zk9qX3l5YVpjQnZQSTFvOE82djZJMmJnMUEtdUZFcml0ZEtyRFFXaDhhNzdmNC1ocU5JNnpBYkVfU3hIQ2N3eUtEaU5NSFh0dXVJUVhrRWQ0U1FEaXJ5X3BHbTZrdDJYQmZKNmlYNWlpUmc4cDF0dVN4Z3I1YzNMaEEwdU4wemRHUm1EUnppM0tzOTRNempzXzRyZ2JiUVhmeWFUbi0tZEdpONIB0wFBVV95cUxPVDNUNHdoWHRUTlhncFM4SnVIa0pKTlZyMlhHSzZFV25JYzcwY1BLdm5BeTlTWm9Pc2cxR0NGRFMzMFgwRTk4UG42eXJ6WlB6THBRZjlLc3JMdUZVc184ZlJLMXVuSUJSWEZGRzRvNE5kNmtNcHJodmd4Zm1ZbmgyVThybnlUSGMwaXAxZ0hnTXh5aGxxQlVISEI5VnVkUFlNblJGUE5XOEhQT1JFSzBoWF9uTDFuZFU4S2U2T0RCcFpEOWRQVC1sbVpDeXlueDZGZW9n?oc=5",
-     "at": "2026-12-14T23:40:13"
+     "title": "Illinois had twice as many tornadoes as any other state in 2026",
+     "source": "AccuWeather",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOExHS3RqOTRMUE1oS2JFNHBLYXJXTXVfVE1zYllBNm1EVjRCc0ZYUFJ3cDhwSkM0U2dWRUdUbmNBb2ZlRmpsMDdLb1ZvdnVZWGRZSDJjdFA0eXBhWEhWTExqbGFnTEdRSUphUmNzWGhZRURSOHJITk9mQThvdlRGcWJsVFRZUzE3VGVqLWpTSjhqY3NBUFZUMWRHSVpyZUVuc0stVFRFelZOOWhFcGFrVDI4cHV2QQ?oc=5",
+     "at": "2026-12-16T19:00:18"
     }
    ],
    "more": [],
-   "links": [
-    "p1"
-   ],
+   "links": [],
    "alerts": []
   },
   {
@@ -2191,10 +3208,10 @@
    "counties": [],
    "stories": [
     {
-     "title": "Illinois Proposes Data Center Moratorium as Negotiations Continue on POWER Act Regulations",
-     "source": "The Daily Yonder",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnpnODRQaktjZEM2M3phZlhieF92VWtLTjJ5MFJuOEtEeWN1VUhxb2hnTlczcXpfSEFlWkVRaUlOVm1EZ0kySHpnOVhSNjVFNVp3QWJNTDdIRkc3TnctS3Z5eWpEc0JBVm9KLTg5aUR5b1VKQjhaU3hMQjlRR0NmcUNsQjNnRVU5U1NHQmJieTZsdG55Z1d6R1B0OFIxclFfOFhRSUJseXhpTTRWaFVfNVlud1lkLWQtZVJqck8zam1vdFJ5?oc=5",
-     "at": "2026-12-15T11:00:00"
+     "title": "Illinois\u2019 POWER Act stalls again. What\u2019s next for data center regulations?",
+     "source": "Investigate Midwest",
+     "url": "https://www.investigatemidwest.org/illinois-power-act-stalls-again-whats-next-for-data-center-regulations/",
+     "at": "2026-12-16T18:53:04"
     }
    ],
    "more": [],

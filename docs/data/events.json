@@ -20,26 +20,6 @@
   "verified": true
  },
  {
-  "id": 284,
-  "topic": "air",
-  "metric": "pm25_ugm3",
-  "metric_label": "PM2.5",
-  "title": "PM2.5 58.9 \u00b5g/m\u00b3 (AQI 153, unhealthy) \u2014 DuPage County",
-  "county_fips": "17043",
-  "county_label": "DuPage County",
-  "peak_display": "58.9 \u00b5g/m\u00b3 (AQI 153, unhealthy)",
-  "n_signals": 1,
-  "n_sensors": 1,
-  "n_reference": 1,
-  "severity": 0.7,
-  "score": 1.662,
-  "status": "closed",
-  "opened_at": "2026-12-02T18:00:00+00:00",
-  "updated_at": "2026-12-02T18:00:00+00:00",
-  "source_url": null,
-  "verified": true
- },
- {
   "id": 326,
   "topic": "weather",
   "metric": "wind_damage",
