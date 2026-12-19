@@ -11,7 +11,7 @@
   "zip5": null,
   "lat": 41.8943,
   "lon": -87.6454,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
@@ -25,12 +25,12 @@
   "zip5": null,
   "lat": 39.7569,
   "lon": -89.6624,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
   "label": "Corn basis",
-  "value": "-17 \u00a2",
+  "value": "-13 \u00a2",
   "who": "NWS storm report",
   "official": true,
   "quality": "reference",
@@ -39,7 +39,7 @@
   "zip5": null,
   "lat": 40.931,
   "lon": -90.2138,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
@@ -53,7 +53,21 @@
   "zip5": null,
   "lat": 38.4458,
   "lon": -87.8392,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
+ },
+ {
+  "metric": "corn_basis",
+  "label": "Corn basis",
+  "value": "-11 \u00a2",
+  "who": "NWS storm report",
+  "official": true,
+  "quality": "reference",
+  "agree": "none",
+  "grid": null,
+  "zip5": null,
+  "lat": 38.8271,
+  "lon": -89.9002,
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
@@ -65,23 +79,9 @@
   "agree": "none",
   "grid": null,
   "zip5": null,
-  "lat": 38.8271,
-  "lon": -89.9002,
-  "at": "2026-12-17T18:58+00:00"
- },
- {
-  "metric": "corn_basis",
-  "label": "Corn basis",
-  "value": "-14 \u00a2",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": null,
   "lat": 39.0479,
   "lon": -88.5928,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
@@ -95,7 +95,7 @@
   "zip5": null,
   "lat": 40.4946,
   "lon": -88.8445,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
@@ -109,7 +109,7 @@
   "zip5": null,
   "lat": 41.8946,
   "lon": -88.769,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
@@ -123,12 +123,12 @@
   "zip5": null,
   "lat": 37.7304,
   "lon": -88.93,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
   "label": "Corn basis",
-  "value": "-9 \u00a2",
+  "value": "-11 \u00a2",
   "who": "NWS storm report",
   "official": true,
   "quality": "reference",
@@ -137,7 +137,7 @@
   "zip5": null,
   "lat": 39.9692,
   "lon": -90.2457,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
@@ -151,7 +151,7 @@
   "zip5": null,
   "lat": 40.786,
   "lon": -89.767,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "corn_basis",
@@ -165,7 +165,7 @@
   "zip5": null,
   "lat": 39.986,
   "lon": -91.195,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "wheat_basis",
@@ -179,7 +179,7 @@
   "zip5": null,
   "lat": 41.8943,
   "lon": -87.6454,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -193,7 +193,7 @@
   "zip5": null,
   "lat": 41.8943,
   "lon": -87.6454,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -207,7 +207,7 @@
   "zip5": null,
   "lat": 39.7569,
   "lon": -89.6624,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -221,7 +221,7 @@
   "zip5": null,
   "lat": 40.931,
   "lon": -90.2138,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -235,7 +235,7 @@
   "zip5": null,
   "lat": 38.4458,
   "lon": -87.8392,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -249,7 +249,7 @@
   "zip5": null,
   "lat": 38.8271,
   "lon": -89.9002,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -263,7 +263,7 @@
   "zip5": null,
   "lat": 39.0479,
   "lon": -88.5928,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -277,7 +277,7 @@
   "zip5": null,
   "lat": 40.4946,
   "lon": -88.8445,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -291,7 +291,7 @@
   "zip5": null,
   "lat": 41.8946,
   "lon": -88.769,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -305,7 +305,7 @@
   "zip5": null,
   "lat": 37.7304,
   "lon": -88.93,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -319,7 +319,7 @@
   "zip5": null,
   "lat": 39.9692,
   "lon": -90.2457,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -333,7 +333,7 @@
   "zip5": null,
   "lat": 40.786,
   "lon": -89.767,
-  "at": "2026-12-17T18:58+00:00"
+  "at": "2026-12-18T18:51+00:00"
  },
  {
   "metric": "soy_basis",
@@ -347,216 +347,6 @@
   "zip5": null,
   "lat": 39.986,
   "lon": -91.195,
-  "at": "2026-12-17T18:58+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.2 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61264",
-  "lat": 41.4,
-  "lon": -90.55,
-  "at": "2026-12-17T18:05+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.0 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61615",
-  "lat": 40.77,
-  "lon": -89.67,
-  "at": "2026-12-17T16:00+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.3 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61529",
-  "lat": 40.8,
-  "lon": -89.97,
-  "at": "2026-12-17T15:05+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.0 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61615",
-  "lat": 40.76,
-  "lon": -89.64,
-  "at": "2026-12-17T15:00+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.3 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61230",
-  "lat": 41.79,
-  "lon": -90.22,
-  "at": "2026-12-17T14:49+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.3 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61230",
-  "lat": 41.79,
-  "lon": -90.22,
-  "at": "2026-12-17T14:49+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.5 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61465",
-  "lat": 41.23,
-  "lon": -90.44,
-  "at": "2026-12-17T14:00+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.5 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61242",
-  "lat": 41.67,
-  "lon": -90.33,
-  "at": "2026-12-17T14:00+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.5 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61465",
-  "lat": 41.23,
-  "lon": -90.44,
-  "at": "2026-12-17T14:00+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.5 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61036",
-  "lat": 42.42,
-  "lon": -90.44,
-  "at": "2026-12-17T13:37+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.5 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61036",
-  "lat": 42.42,
-  "lon": -90.44,
-  "at": "2026-12-17T13:37+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.8 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61085",
-  "lat": 42.4,
-  "lon": -90.0,
-  "at": "2026-12-17T13:00+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "2.7 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61028",
-  "lat": 42.32,
-  "lon": -90.23,
-  "at": "2026-12-17T12:30+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "1.1 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61264",
-  "lat": 41.4,
-  "lon": -90.55,
-  "at": "2026-12-17T12:15+00:00"
- },
- {
-  "metric": "snow_cm",
-  "label": "Snowfall",
-  "value": "2.0 in",
-  "who": "NWS storm report",
-  "official": true,
-  "quality": "reference",
-  "agree": "none",
-  "grid": null,
-  "zip5": "61041",
-  "lat": 42.26,
-  "lon": -90.42,
-  "at": "2026-12-17T12:01+00:00"
+  "at": "2026-12-18T18:51+00:00"
  }
 ]
