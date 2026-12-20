@@ -20,6 +20,26 @@
   "verified": true
  },
  {
+  "id": 351,
+  "topic": "weather",
+  "metric": "wind_ms",
+  "metric_label": "Sustained wind",
+  "title": "Sustained wind 63.3 mph \u2014 Will County",
+  "county_fips": "17197",
+  "county_label": "Will County",
+  "peak_display": "63.3 mph",
+  "n_signals": 1,
+  "n_sensors": 1,
+  "n_reference": 1,
+  "severity": 0.7,
+  "score": 1.575,
+  "status": "closed",
+  "opened_at": "2026-12-19T15:45:00+00:00",
+  "updated_at": "2026-12-19T15:45:00+00:00",
+  "source_url": "https://mesonet.agron.iastate.edu/sites/site.php?station=LOT&network=IL_ASOS",
+  "verified": true
+ },
+ {
   "id": 326,
   "topic": "weather",
   "metric": "wind_damage",
