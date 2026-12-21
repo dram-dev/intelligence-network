@@ -124,14 +124,14 @@
    "kind": "topic",
    "label": "Air",
    "topic": "air",
-   "n": 100
+   "n": 144
   },
   {
    "id": "metric:pm25_ugm3",
    "kind": "metric",
    "label": "PM2.5",
    "topic": "air",
-   "n": 92,
+   "n": 138,
    "flag": false
   },
   {
@@ -147,7 +147,7 @@
    "kind": "metric",
    "label": "Ozone",
    "topic": "air",
-   "n": 8,
+   "n": 6,
    "flag": false
   },
   {
@@ -455,14 +455,14 @@
    "kind": "topic",
    "label": "Water",
    "topic": "water",
-   "n": 9850
+   "n": 10118
   },
   {
    "id": "metric:stage_m",
    "kind": "metric",
    "label": "Stage (gauge height)",
    "topic": "water",
-   "n": 5183,
+   "n": 5327,
    "flag": false
   },
   {
@@ -470,7 +470,7 @@
    "kind": "metric",
    "label": "Streamflow",
    "topic": "water",
-   "n": 4296,
+   "n": 4408,
    "flag": false
   },
   {
@@ -478,7 +478,7 @@
    "kind": "metric",
    "label": "Water temperature",
    "topic": "water",
-   "n": 371,
+   "n": 383,
    "flag": false
   },
   {
@@ -574,14 +574,14 @@
    "kind": "topic",
    "label": "Weather",
    "topic": "weather",
-   "n": 10050
+   "n": 9738
   },
   {
    "id": "metric:temp_c",
    "kind": "metric",
    "label": "Temperature",
    "topic": "weather",
-   "n": 1409,
+   "n": 1374,
    "flag": false
   },
   {
@@ -589,7 +589,7 @@
    "kind": "metric",
    "label": "Dew point",
    "topic": "weather",
-   "n": 1406,
+   "n": 1374,
    "flag": false
   },
   {
@@ -597,7 +597,7 @@
    "kind": "metric",
    "label": "Relative humidity",
    "topic": "weather",
-   "n": 1405,
+   "n": 1374,
    "flag": false
   },
   {
@@ -605,7 +605,7 @@
    "kind": "metric",
    "label": "Pressure",
    "topic": "weather",
-   "n": 1409,
+   "n": 1374,
    "flag": false
   },
   {
@@ -613,7 +613,7 @@
    "kind": "metric",
    "label": "Sustained wind",
    "topic": "weather",
-   "n": 1385,
+   "n": 1350,
    "flag": false
   },
   {
@@ -621,7 +621,7 @@
    "kind": "metric",
    "label": "Wind gust",
    "topic": "weather",
-   "n": 217,
+   "n": 143,
    "flag": false
   },
   {
@@ -629,7 +629,7 @@
    "kind": "metric",
    "label": "Rainfall",
    "topic": "weather",
-   "n": 1410,
+   "n": 1377,
    "flag": false
   },
   {
@@ -653,7 +653,7 @@
    "kind": "metric",
    "label": "Visibility",
    "topic": "weather",
-   "n": 1409,
+   "n": 1372,
    "flag": false
   },
   {
@@ -713,42 +713,28 @@
    "flag": true
   },
   {
-   "id": "feed:iem_asos",
-   "kind": "feed",
-   "label": "iem_asos",
-   "n": 10049
-  },
-  {
    "id": "feed:usgs_water",
    "kind": "feed",
    "label": "usgs_water",
-   "n": 9850
+   "n": 10118
   },
   {
-   "id": "feed:cocorahs",
+   "id": "feed:iem_asos",
    "kind": "feed",
-   "label": "cocorahs",
-   "n": 1
+   "label": "iem_asos",
+   "n": 9735
   },
   {
    "id": "feed:airnow",
    "kind": "feed",
    "label": "airnow",
-   "n": 100
+   "n": 144
   },
   {
-   "id": "event:319",
-   "kind": "event",
-   "label": "Rainfall 3.00 in \u2014 Adams County",
-   "topic": "weather",
-   "n": 1,
-   "score": 1.662,
-   "verified": true
-  },
-  {
-   "id": "county:17001",
-   "kind": "county",
-   "label": "Adams"
+   "id": "feed:cocorahs",
+   "kind": "feed",
+   "label": "cocorahs",
+   "n": 3
   },
   {
    "id": "event:351",
@@ -763,66 +749,6 @@
    "id": "county:17197",
    "kind": "county",
    "label": "Will"
-  },
-  {
-   "id": "event:326",
-   "kind": "event",
-   "label": "Wind damage \u2014 Johnson County",
-   "topic": "weather",
-   "n": 1,
-   "score": 1.425,
-   "verified": true
-  },
-  {
-   "id": "county:17087",
-   "kind": "county",
-   "label": "Johnson"
-  },
-  {
-   "id": "event:325",
-   "kind": "event",
-   "label": "Wind damage \u2014 Williamson County",
-   "topic": "weather",
-   "n": 1,
-   "score": 1.425,
-   "verified": true
-  },
-  {
-   "id": "county:17199",
-   "kind": "county",
-   "label": "Williamson"
-  },
-  {
-   "id": "event:322",
-   "kind": "event",
-   "label": "Wind damage \u2014 Jackson County",
-   "topic": "weather",
-   "n": 1,
-   "score": 1.425,
-   "verified": true
-  },
-  {
-   "id": "county:17077",
-   "kind": "county",
-   "label": "Jackson"
-  },
-  {
-   "id": "event:323",
-   "kind": "event",
-   "label": "Hail size 1.00 in \u2014 Williamson County",
-   "topic": "weather",
-   "n": 1,
-   "score": 1.188,
-   "verified": true
-  },
-  {
-   "id": "event:321",
-   "kind": "event",
-   "label": "Hail size 1.00 in \u2014 Jackson County",
-   "topic": "weather",
-   "n": 1,
-   "score": 1.188,
-   "verified": true
   },
   {
    "id": "event:341",
@@ -1107,201 +1033,6 @@
    "label": "Sangamon"
   },
   {
-   "id": "event:324",
-   "kind": "event",
-   "label": "Rainfall 1.50 in \u2014 Hancock County",
-   "topic": "weather",
-   "n": 1,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17067",
-   "kind": "county",
-   "label": "Hancock"
-  },
-  {
-   "id": "event:312",
-   "kind": "event",
-   "label": "Rainfall 1.53 in \u2014 Schuyler County",
-   "topic": "weather",
-   "n": 5,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17169",
-   "kind": "county",
-   "label": "Schuyler"
-  },
-  {
-   "id": "event:320",
-   "kind": "event",
-   "label": "Rainfall 1.00 in \u2014 St. Clair County",
-   "topic": "weather",
-   "n": 1,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "event:315",
-   "kind": "event",
-   "label": "Rainfall 1.80 in \u2014 Fulton County",
-   "topic": "weather",
-   "n": 2,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17057",
-   "kind": "county",
-   "label": "Fulton"
-  },
-  {
-   "id": "event:307",
-   "kind": "event",
-   "label": "Rainfall 1.17 in \u2014 Sangamon County",
-   "topic": "weather",
-   "n": 5,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "event:306",
-   "kind": "event",
-   "label": "Rainfall 1.61 in \u2014 Morgan County",
-   "topic": "weather",
-   "n": 4,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17137",
-   "kind": "county",
-   "label": "Morgan"
-  },
-  {
-   "id": "event:308",
-   "kind": "event",
-   "label": "Rainfall 1.17 in \u2014 McLean County",
-   "topic": "weather",
-   "n": 5,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "event:318",
-   "kind": "event",
-   "label": "Rainfall 1.36 in \u2014 Peoria County",
-   "topic": "weather",
-   "n": 2,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17143",
-   "kind": "county",
-   "label": "Peoria"
-  },
-  {
-   "id": "event:310",
-   "kind": "event",
-   "label": "Rainfall 1.84 in \u2014 Tazewell County",
-   "topic": "weather",
-   "n": 5,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17179",
-   "kind": "county",
-   "label": "Tazewell"
-  },
-  {
-   "id": "event:311",
-   "kind": "event",
-   "label": "Rainfall 1.29 in \u2014 Logan County",
-   "topic": "weather",
-   "n": 3,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17107",
-   "kind": "county",
-   "label": "Logan"
-  },
-  {
-   "id": "event:313",
-   "kind": "event",
-   "label": "Rainfall 1.40 in \u2014 Woodford County",
-   "topic": "weather",
-   "n": 1,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17203",
-   "kind": "county",
-   "label": "Woodford"
-  },
-  {
-   "id": "event:309",
-   "kind": "event",
-   "label": "Rainfall 1.02 in \u2014 Lawrence County",
-   "topic": "weather",
-   "n": 1,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17101",
-   "kind": "county",
-   "label": "Lawrence"
-  },
-  {
-   "id": "event:314",
-   "kind": "event",
-   "label": "Rainfall 1.61 in \u2014 Menard County",
-   "topic": "weather",
-   "n": 2,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17129",
-   "kind": "county",
-   "label": "Menard"
-  },
-  {
-   "id": "event:316",
-   "kind": "event",
-   "label": "Rainfall 1.88 in \u2014 Scott County",
-   "topic": "weather",
-   "n": 1,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17171",
-   "kind": "county",
-   "label": "Scott"
-  },
-  {
-   "id": "event:317",
-   "kind": "event",
-   "label": "Rainfall 1.89 in \u2014 Cass County",
-   "topic": "weather",
-   "n": 1,
-   "score": 0.95,
-   "verified": true
-  },
-  {
-   "id": "county:17017",
-   "kind": "county",
-   "label": "Cass"
-  },
-  {
    "id": "event:340",
    "kind": "event",
    "label": "Visibility down to 1/8 mi \u2014 Peoria County",
@@ -1309,6 +1040,11 @@
    "n": 1,
    "score": 0.9,
    "verified": true
+  },
+  {
+   "id": "county:17143",
+   "kind": "county",
+   "label": "Peoria"
   }
  ],
  "links": [
@@ -1805,100 +1541,88 @@
    "weight": 1
   },
   {
-   "source": "feed:iem_asos",
-   "target": "metric:temp_c",
+   "source": "feed:usgs_water",
+   "target": "metric:discharge_cms",
    "kind": "reports",
-   "weight": 1409
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:dewpoint_c",
-   "kind": "reports",
-   "weight": 1406
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:humidity_pct",
-   "kind": "reports",
-   "weight": 1405
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:wind_ms",
-   "kind": "reports",
-   "weight": 1385
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:rain_mm",
-   "kind": "reports",
-   "weight": 1409
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:pressure_hpa",
-   "kind": "reports",
-   "weight": 1409
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:visibility_km",
-   "kind": "reports",
-   "weight": 1409
+   "weight": 4408
   },
   {
    "source": "feed:usgs_water",
    "target": "metric:stage_m",
    "kind": "reports",
-   "weight": 5183
-  },
-  {
-   "source": "feed:usgs_water",
-   "target": "metric:discharge_cms",
-   "kind": "reports",
-   "weight": 4296
+   "weight": 5327
   },
   {
    "source": "feed:usgs_water",
    "target": "metric:water_temp_c",
    "kind": "reports",
-   "weight": 371
+   "weight": 383
   },
   {
    "source": "feed:iem_asos",
-   "target": "metric:wind_gust_ms",
+   "target": "metric:temp_c",
    "kind": "reports",
-   "weight": 217
+   "weight": 1374
   },
   {
-   "source": "feed:cocorahs",
+   "source": "feed:iem_asos",
+   "target": "metric:dewpoint_c",
+   "kind": "reports",
+   "weight": 1374
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:humidity_pct",
+   "kind": "reports",
+   "weight": 1374
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:wind_ms",
+   "kind": "reports",
+   "weight": 1350
+  },
+  {
+   "source": "feed:iem_asos",
    "target": "metric:rain_mm",
    "kind": "reports",
-   "weight": 1
+   "weight": 1374
   },
   {
-   "source": "feed:airnow",
-   "target": "metric:ozone_ppb",
+   "source": "feed:iem_asos",
+   "target": "metric:pressure_hpa",
    "kind": "reports",
-   "weight": 8
+   "weight": 1374
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:visibility_km",
+   "kind": "reports",
+   "weight": 1372
   },
   {
    "source": "feed:airnow",
    "target": "metric:pm25_ugm3",
    "kind": "reports",
-   "weight": 92
+   "weight": 138
   },
   {
-   "source": "event:319",
+   "source": "feed:airnow",
+   "target": "metric:ozone_ppb",
+   "kind": "reports",
+   "weight": 6
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:wind_gust_ms",
+   "kind": "reports",
+   "weight": 143
+  },
+  {
+   "source": "feed:cocorahs",
    "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:319",
-   "target": "county:17001",
-   "kind": "in",
-   "weight": 1
+   "kind": "reports",
+   "weight": 3
   },
   {
    "source": "event:351",
@@ -1909,66 +1633,6 @@
   {
    "source": "event:351",
    "target": "county:17197",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:326",
-   "target": "metric:wind_damage",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:326",
-   "target": "county:17087",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:325",
-   "target": "metric:wind_damage",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:325",
-   "target": "county:17199",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:322",
-   "target": "metric:wind_damage",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:322",
-   "target": "county:17077",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:323",
-   "target": "metric:hail_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:323",
-   "target": "county:17199",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:321",
-   "target": "metric:hail_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:321",
-   "target": "county:17077",
    "kind": "in",
    "weight": 1
   },
@@ -2245,186 +1909,6 @@
   {
    "source": "event:327",
    "target": "county:17167",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:324",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:324",
-   "target": "county:17067",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:312",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:312",
-   "target": "county:17169",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:320",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:320",
-   "target": "county:17163",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:315",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:315",
-   "target": "county:17057",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:307",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:307",
-   "target": "county:17167",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:306",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:306",
-   "target": "county:17137",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:308",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:308",
-   "target": "county:17113",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:318",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:318",
-   "target": "county:17143",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:310",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:310",
-   "target": "county:17179",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:311",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:311",
-   "target": "county:17107",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:313",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:313",
-   "target": "county:17203",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:309",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:309",
-   "target": "county:17101",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:314",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:314",
-   "target": "county:17129",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:316",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:316",
-   "target": "county:17171",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:317",
-   "target": "metric:rain_mm",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:317",
-   "target": "county:17017",
    "kind": "in",
    "weight": 1
   },

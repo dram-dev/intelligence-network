@@ -1,18 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "agriculture": 0,
-  "air": 0,
-  "markets": 0,
-  "nature": 0,
-  "quake": 0,
-  "soil": 0,
-  "water": 0,
-  "weather": 0,
-  "reference": 21150,
-  "alerts": 8
- },
- {
   "date": "2026-12-08",
   "agriculture": 0,
   "air": 0,
@@ -165,7 +152,7 @@
   "soil": 0,
   "water": 0,
   "weather": 0,
-  "reference": 19861,
+  "reference": 19863,
   "alerts": 0
  },
  {
@@ -178,7 +165,20 @@
   "soil": 0,
   "water": 0,
   "weather": 0,
-  "reference": 6073,
+  "reference": 19750,
+  "alerts": 0
+ },
+ {
+  "date": "2026-12-21",
+  "agriculture": 0,
+  "air": 0,
+  "markets": 0,
+  "nature": 0,
+  "quake": 0,
+  "soil": 0,
+  "water": 0,
+  "weather": 0,
+  "reference": 5966,
   "alerts": 0
  }
 ]
