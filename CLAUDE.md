@@ -511,7 +511,13 @@ a feed failing ≥ 50% of its runs in a day (≥ 4), a feed past its cadence (`S
 feed never run isn't named), a news feed heard in 90 days but not in 21. News: the
 `news_feeds.yaml` `block` list (title patterns: location forecast pages, auto "% chance of"
 posts, IndexBox, …) and `title_key` dedup at ingest (3 days) and at read
-(`db.kept_items_since`). Tests are hermetic: conftest makes `fetch.get_json` raise and stubs
+(`db.kept_items_since`). Feeds are fetched under `NWS_USER_AGENT` (FarmWeekNow's BLOX origin
+answers feedparser's own User-Agent 429, which feedparser reads as "2:0 syntax error"); the
+nightly line says what a dead feed answered ("Brownfield … (HTTP 404)", `news.why_empty`, asked
+only on the run that makes it count). Brownfield dropped its tag pages (Oct 2026): its feed is
+now a site search with market wrap-ups excluded by title. `iem_lsr` reaches back past its last
+good run (≤ 24 h; IEM was unreachable 11 h on 21 Dec), and a reading older than its event's
+window builds the event but isn't pushed (the push carries no time). Tests are hermetic: conftest makes `fetch.get_json` raise and stubs
 CoCoRaHS, AirNow and the USGS site list; a test fakes the source it reads.
 
 ## Round 2 (2026-10-07): checks on what the first night showed, and the rest of the list

@@ -140,7 +140,7 @@ feeds:
     url: "https://farmdoc.illinois.edu/field-crop-production/feed"
     topic_hint: agriculture
     limit: 6
-  - name: FarmWeekNow
+  - name: FarmWeekNow           # answers feedparser's own User-Agent 429 (news.py sends ours)
     url: "https://www.farmweeknow.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc"
     topic_hint: agriculture
     limit: 10
@@ -148,10 +148,14 @@ feeds:
     url: "https://www.agrinews-pubs.com/arc/outboundfeeds/rss/?outputType=xml"
     topic_hint: agriculture
     limit: 10
+  # The tag feed (/tag/illinois/feed/) went 404 in Oct 2026 when the site dropped tags, and the
+  # site-wide /feed/ is frozen in 2024: a search for Illinois is what's left. It also matches the
+  # market wrap-ups that quote Illinois cash prices, so those go by title (`^` = the title's start).
   - name: Brownfield Ag News · Illinois
-    url: "https://www.brownfieldagnews.com/tag/illinois/feed/"
+    url: "https://www.brownfieldagnews.com/?s=illinois&feed=rss2"
     topic_hint: agriculture
-    limit: 6
+    limit: 12
+    exclude: '^(?:.*\b(?:futures|cash livestock|live cattle|lean hogs?)\b|Agriculture Today:|Temps\b|.*\bweather across\b)'
   - name: Illinois Department of Agriculture   # fair notices dominate; keep the regulatory work
     url: "https://webservices.illinois.gov/iisnewsrss/getfeed.aspx?AgencyID=2"
     topic_hint: agriculture

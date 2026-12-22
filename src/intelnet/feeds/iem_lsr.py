@@ -76,6 +76,21 @@ def parse_lsr(payload: dict[str, Any], topic_name: str = "weather") -> list[Sign
     return out
 
 
+CATCH_UP_MAX_HOURS = 24
+
+
+def lookback_hours() -> float:
+    """The usual window, widened to reach back past the last good run: when IEM was unreachable
+    for 11 hours (21 Dec 2026) a fixed three-hour window never asked for the reports filed while it
+    was down. Capped at a day; re-fetched reports are dedup'd by source id."""
+    base = float(settings.lsr_lookback_hours)
+    last = parse_iso(db.feed_freshness().get(IEMLSRFeed.name))
+    if last is None:
+        return base
+    gap = (utcnow() - last).total_seconds() / 3600
+    return min(max(base, base + gap), max(base, CATCH_UP_MAX_HOURS))
+
+
 def fetch(hours: float | None = None, state: str | None = None) -> dict[str, Any]:
     end = utcnow()
     start = end - timedelta(hours=hours or settings.lsr_lookback_hours)
@@ -98,7 +113,7 @@ class IEMLSRFeed(ReferenceFeed):
     doc = "NWS Local Storm Reports via IEM (spotter/public/EM reports with magnitude)"
 
     def fetch_signals(self) -> list[Signal]:
-        signals = parse_lsr(fetch(), self.topic)
+        signals = parse_lsr(fetch(lookback_hours()), self.topic)
         for sid in {s.sensor_id for s in signals}:
             db.ensure_reference_sensor(sid, self.sensor_kind, f"NWS {sid.split(':')[-1].upper()} storm reports",
                                        geo.Location(precision="state"), self.trust)

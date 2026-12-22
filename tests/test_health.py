@@ -45,8 +45,33 @@ def test_a_site_feed_empty_three_nights_is_named_and_a_quiet_agency_is_not(fresh
         news.note_empty(blocked, empty=True)
         news.note_empty(search, empty=True)              # a search can rightly come back empty
     assert health.broken_news_feeds() == ["Some Blog"]
+    news.note_empty(blocked, empty=True, why="HTTP 404")  # what the site answered, once it counts
+    assert health.broken_news_feeds() == ["Some Blog (HTTP 404)"]
     news.note_empty(blocked, empty=False)
     assert health.broken_news_feeds() == []
+    news.note_empty(blocked, empty=True)                  # a fresh run of empties starts with no reason
+    assert db.kv_get("news_empty_why:Some Blog") == ""
+
+
+def test_news_feeds_go_out_under_the_networks_user_agent(fresh_db, monkeypatch):
+    """FarmWeekNow answers feedparser's own User-Agent 429 (Dec 2026); the reason is noted on the
+    run that makes an empty feed count, not on every miss."""
+    import feedparser
+
+    from intelnet.ingest import news
+
+    feeds = [{"name": "FarmWeekNow", "url": "https://farm.test/rss"}]
+    agents, asked = [], []
+    monkeypatch.setattr(news, "feed_list", lambda: feeds)
+    monkeypatch.setattr(news, "RETRY_AFTER", 0)
+    monkeypatch.setattr(news, "fetch_feeds", lambda fs, *a, **k: agents.append(feedparser.USER_AGENT) or [])
+    monkeypatch.setattr(news, "why_empty", lambda f: asked.append(f["name"]) or "HTTP 429")
+    before = feedparser.USER_AGENT
+    for _ in range(3):
+        news.NewsIngestor().fetch()
+    assert set(agents) == {settings.nws_user_agent} and len(agents) == 6        # tried twice a run
+    assert feedparser.USER_AGENT == before
+    assert asked == ["FarmWeekNow"] and health.broken_news_feeds() == ["FarmWeekNow (HTTP 429)"]
 
 
 def test_the_night_is_reported_once_and_only_when_something_is_wrong(fresh_db, sent, monkeypatch):

@@ -6,10 +6,12 @@ import re
 import time
 from functools import lru_cache
 
+import feedparser
+import requests
 import yaml
 from digest_core.ingest.rss import fetch_feeds
 
-from intelnet.config import CONFIG_DIR
+from intelnet.config import CONFIG_DIR, settings
 from intelnet.ingest.base import IngestedItem, IngestorBase
 
 logger = logging.getLogger(__name__)
@@ -96,18 +98,24 @@ class NewsIngestor(IngestorBase):
 
         feeds = feed_list()
         items: list[IngestedItem] = []
-        for f in feeds:                                   # one at a time: an empty feed is tried again
-            got = fetch_feeds([f], self.name, default_limit=15)
-            if not got and not is_search(f):
-                time.sleep(RETRY_AFTER)
+        agent, feedparser.USER_AGENT = feedparser.USER_AGENT, settings.nws_user_agent
+        try:
+            for f in feeds:                               # one at a time: an empty feed is tried again
                 got = fetch_feeds([f], self.name, default_limit=15)
-            note_empty(f, empty=not got)
-            items += got
+                if not got and not is_search(f):
+                    time.sleep(RETRY_AFTER)
+                    got = fetch_feeds([f], self.name, default_limit=15)
+                empty = not got and not is_search(f)
+                note_empty(f, empty=not got, why=why_empty(f) if empty and empty_runs(f) + 1 >= EMPTY_RUNS else None)
+                items += got
+        finally:
+            feedparser.USER_AGENT = agent
         items = apply_filters(items, feeds)
         return fresh(items, {title_key(t) for t in db.recent_item_titles(days=3)})
 
 
-RETRY_AFTER = 5                # seconds before a second try: FarmWeekNow fails at 01:xx, then answers
+RETRY_AFTER = 5                # seconds before a second try
+EMPTY_RUNS = 3                 # empty runs in a row before the nightly check names a site feed
 
 
 def is_search(f: dict) -> bool:
@@ -115,20 +123,54 @@ def is_search(f: dict) -> bool:
     return "news.google.com/rss/search" in str(f.get("url") or "")
 
 
-def note_empty(f: dict, *, empty: bool) -> None:
-    """Count a feed's empty runs in a row (kv `news_empty:<name>`), for the nightly check."""
+def _key(f: dict) -> str:
+    return str(f.get("name") or f.get("url"))
+
+
+def empty_runs(f: dict) -> int:
     from intelnet import db
 
-    key = f"news_empty:{f.get('name') or f.get('url')}"
     try:
-        db.kv_set(key, str(int(db.kv_get(key) or 0) + 1 if empty else 0))
+        return int(db.kv_get(f"news_empty:{_key(f)}") or 0)
+    except Exception:  # noqa: BLE001
+        return 0
+
+
+def why_empty(f: dict) -> str:
+    """What the site answered, for the nightly check: 'HTTP 404' (moved), 'HTTP 429' (turned away),
+    'HTTP 200, text/html' (a page, not a feed), or the connection error. feedparser keeps none of it."""
+    try:
+        r = requests.get(str(f["url"]), headers={"User-Agent": settings.nws_user_agent}, timeout=20)
+    except Exception as exc:  # noqa: BLE001 — never log the text: some feed URLs carry keys
+        return type(exc).__name__
+    if r.status_code != 200:
+        return f"HTTP {r.status_code}"
+    kind = (r.headers.get("content-type") or "?").split(";")[0].strip()
+    return f"HTTP 200, {kind}" if "xml" not in kind and "rss" not in kind else "HTTP 200, no items"
+
+
+def note_empty(f: dict, *, empty: bool, why: str | None = None) -> None:
+    """Count a feed's empty runs in a row (kv `news_empty:<name>`), and what the site answered
+    (`news_empty_why:<name>`), for the nightly check."""
+    from intelnet import db
+
+    try:
+        db.kv_set(f"news_empty:{_key(f)}", str(empty_runs(f) + 1 if empty else 0))
+        if why or not empty:
+            db.kv_set(f"news_empty_why:{_key(f)}", why or "")
     except Exception:  # noqa: BLE001 — bookkeeping never stops the ingest
         pass
 
 
-def empty_feeds(runs: int = 3) -> list[str]:
-    """Site feeds that came back empty `runs` times in a row: blocked, moved or down."""
+def empty_feeds(runs: int = EMPTY_RUNS) -> list[str]:
+    """Site feeds that came back empty `runs` times in a row (blocked, moved or down), each with
+    what the site last answered: 'Some Blog (HTTP 404)'."""
     from intelnet import db
 
-    return [str(f.get("name")) for f in feed_list()
-            if not is_search(f) and int(db.kv_get(f"news_empty:{f.get('name') or f.get('url')}") or 0) >= runs]
+    out = []
+    for f in feed_list():
+        if is_search(f) or empty_runs(f) < runs:
+            continue
+        why = db.kv_get(f"news_empty_why:{_key(f)}")
+        out.append(f"{f.get('name')} ({why})" if why else str(f.get("name")))
+    return out

@@ -248,8 +248,11 @@ def _attach_to_event(a: Assessment) -> None:
     a.story = _story_for(metric, ev)
 
     verified = n_sensors >= 2 or n_reference >= 1 or mean_trust >= TRUSTED_SENSOR or a.reference == "agree"
+    # A reading from longer ago than the event's window (storm reports caught up after a feed
+    # outage) still builds the event, but isn't pushed: the push reads as now and carries no time.
+    current = signal.observed_at is None or utcnow() - signal.observed_at <= timedelta(hours=window_h)
     pushed_score = ev.get("pushed_score")
-    if score >= settings.event_push_min_score and verified:
+    if score >= settings.event_push_min_score and verified and current:
         if pushed_score is None:
             a.push_event, a.push_reason = True, "new"
         elif score >= float(pushed_score) * ESCALATION_FACTOR:

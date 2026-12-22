@@ -48,6 +48,23 @@ def test_lsr_parse_maps_types_units_and_counties():
     assert by_metric["tornado"][0].value == 1.0
 
 
+def test_lsr_reaches_back_past_an_outage_up_to_a_day(fresh_db):
+    """IEM was unreachable 11 hours on 21 Dec 2026; a fixed 3-hour window lost what was filed."""
+    def last_good(hours_ago):
+        with db.get_conn() as conn:
+            conn.execute("DELETE FROM run_log")
+            conn.execute("INSERT INTO run_log (run_at, run_type, source, status) "
+                         "VALUES (datetime('now', ?), 'watch', 'iem_lsr', 'ok')", (f"-{hours_ago} hours",))
+
+    assert iem_lsr.lookback_hours() == 3                                    # never run: the usual window
+    last_good(0.1)
+    assert iem_lsr.lookback_hours() == pytest.approx(3.1, abs=0.02)
+    last_good(11)
+    assert iem_lsr.lookback_hours() == pytest.approx(14, abs=0.02)          # reaches the last good run
+    last_good(40)
+    assert iem_lsr.lookback_hours() == iem_lsr.CATCH_UP_MAX_HOURS
+
+
 def test_asos_parse_one_signal_per_metric_per_station():
     sigs = iem_asos.parse_currents(load_fixture("iem_asos.json"))
     stations = {s.sensor_id for s in sigs}
@@ -64,7 +81,8 @@ def test_feed_run_stores_assesses_and_pushes(fresh_db, sent, monkeypatch):
     # re-dated so the two alerts are in force now (cards aren't sent for alerts already over)
     monkeypatch.setattr(nws_alerts, "fetch",
                         lambda *a, **k: (load_fixture("nws_alerts.json", fresh=True, anchor="oldest"), None))
-    monkeypatch.setattr(iem_lsr, "fetch", lambda *a, **k: load_fixture("iem_lsr.json"))
+    # re-dated too: a storm report from long ago builds its event but isn't pushed
+    monkeypatch.setattr(iem_lsr, "fetch", lambda *a, **k: load_fixture("iem_lsr.json", fresh=True))
     monkeypatch.setattr(iem_asos, "fetch", lambda *a, **k: load_fixture("iem_asos.json"))
     db.add_subscription("77", "weather.alerts", "il")
     db.add_subscription("78", "weather.events", "il")

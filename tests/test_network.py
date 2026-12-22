@@ -115,6 +115,16 @@ def test_official_report_alone_opens_and_pushes_an_event(fresh_db):
     assert a.event and a.push_event and a.event["n_reference"] == 1
 
 
+def test_a_storm_report_caught_up_hours_late_builds_the_event_but_is_not_pushed(fresh_db):
+    loc = geo.location_from_point(39.78, -89.65, online=False)
+    db.ensure_reference_sensor("lsr:ilx", KIND_OFFICIAL, "NWS ILX", geo.Location(), 0.95)
+    sig = Signal(source="iem_lsr", source_id="p1", sensor_id="lsr:ilx", sensor_kind=KIND_OFFICIAL,
+                 topic="weather", metric="tornado", value=1.0, location=loc, quality="reference",
+                 observed_at=utcnow() - timedelta(hours=9))        # filed while the feed was down
+    a = network.process(sig)
+    assert a.event and a.event["n_reference"] == 1 and not a.push_event
+
+
 def test_trusted_sensor_can_push_alone(make_sensor):
     pro = make_sensor("tg:9", name="Pro", zip_code="62704", trust=0.9)
     a = _contrib(pro, "gust 75mph", "m1").assessments[0]

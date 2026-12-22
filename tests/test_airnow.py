@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 
 from intelnet import db
 from intelnet.feeds import airnow
+from intelnet.models import utcnow
 
 SITES = "\n".join([
     "StationID|AQSID|FullAQSID|Parameter|MonitorType|SiteCode|SiteName|Status|AgencyID|AgencyName|EPARegion|"
@@ -48,11 +49,13 @@ def test_the_states_monitors_and_their_pm25_and_ozone():
 def test_an_unhealthy_hour_reaches_air_subscribers_and_a_sensitive_one_does_not(fresh_db, sent, monkeypatch):
     db.add_subscription("70", "air.events", "il.champaign")
     monkeypatch.setattr(airnow, "fetch_sites", lambda: SITES)
-    monkeypatch.setattr(airnow, "fetch", lambda: (HOUR, _hourly("40.2")))           # sensitive groups
+    # the last two hours: an hour from long ago builds its event but isn't pushed
+    hour = utcnow().replace(minute=0, second=0, microsecond=0) - timedelta(hours=2)
+    monkeypatch.setattr(airnow, "fetch", lambda: (hour, _hourly("40.2")))           # sensitive groups
     res = airnow.AirNowFeed().run()
     assert (res.status, res.new, res.events_pushed) == ("ok", 2, 0) and sent == []
     db.kv_set(airnow.KV_LAST_POLL, "")
-    later = datetime(2026, 10, 7, 15, tzinfo=timezone.utc)
+    later = hour + timedelta(hours=1)
     monkeypatch.setattr(airnow, "fetch", lambda: (later, _hourly("62.1").replace("14:00", "15:00")))
     res = airnow.AirNowFeed().run()
     assert res.events_pushed >= 1 and {c for c, _ in sent} == {"70"}                   # unhealthy: pushed
