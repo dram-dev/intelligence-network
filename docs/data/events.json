@@ -20,6 +20,26 @@
   "verified": true
  },
  {
+  "id": 352,
+  "topic": "weather",
+  "metric": "wind_gust_ms",
+  "metric_label": "Wind gust",
+  "title": "Wind gust 69 mph \u2014 Lake County",
+  "county_fips": "17097",
+  "county_label": "Lake County",
+  "peak_display": "69 mph",
+  "n_signals": 1,
+  "n_sensors": 1,
+  "n_reference": 1,
+  "severity": 0.5,
+  "score": 1.125,
+  "status": "closed",
+  "opened_at": "2026-12-24T00:15:00+00:00",
+  "updated_at": "2026-12-24T00:15:00+00:00",
+  "source_url": "https://mesonet.agron.iastate.edu/sites/site.php?station=IGQ&network=IL_ASOS",
+  "verified": true
+ },
+ {
   "id": 341,
   "topic": "agriculture",
   "metric": "drought_category",
