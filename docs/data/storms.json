@@ -1,44 +1,23 @@
 [
  {
-  "id": 163,
+  "id": 166,
   "topic": "weather",
-  "title": "Wind gust 69 mph \u2014 Lake County",
-  "severity": 0.5,
+  "title": "Flood Warning",
+  "severity": 0.75,
   "status": "closed",
   "counties": [
-   "Will"
+   "Clay"
   ],
   "fips": [
-   "17197"
+   "17025"
   ],
-  "opened_at": "2026-12-24T00:15:00+00:00",
-  "updated_at": "2026-12-24T00:15:00+00:00",
-  "lat": 41.535,
-  "lon": -87.53,
-  "brief": "A verified official source reported a peak wind gust of 69 mph in Lake County [1].",
+  "opened_at": "2026-12-25T00:47:00+00:00",
+  "updated_at": "2026-12-25T00:47:00+00:00",
+  "lat": 38.691,
+  "lon": -88.367,
+  "brief": "A NWS Flood Warning is currently in effect [1]. It was issued at 6:47 PM [1].",
   "facts": [
-   "Wind gust peak 69 mph in Lake County, from 1 official source, verified"
-  ]
- },
- {
-  "id": 162,
-  "topic": "weather",
-  "title": "Special Weather Statement",
-  "severity": 0.5,
-  "status": "closed",
-  "counties": [
-   "Alexander"
-  ],
-  "fips": [
-   "17003"
-  ],
-  "opened_at": "2026-12-23T11:43:00+00:00",
-  "updated_at": "2026-12-23T11:43:00+00:00",
-  "lat": 37.221,
-  "lon": -89.42,
-  "brief": "A NWS Special Weather Statement is in effect [1]. It was issued at 5:43 AM [1].",
-  "facts": [
-   "NWS Special Weather Statement, issued 5:43 AM, ended 6:15 AM"
+   "NWS Flood Warning, issued 6:47 PM, in effect"
   ]
  }
 ]
