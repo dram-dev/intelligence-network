@@ -398,25 +398,5 @@
   "updated_at": "2026-12-18T17:00:00+00:00",
   "source_url": null,
   "verified": true
- },
- {
-  "id": 340,
-  "topic": "weather",
-  "metric": "visibility_km",
-  "metric_label": "Visibility",
-  "title": "Visibility down to 1/8 mi \u2014 Peoria County",
-  "county_fips": "17143",
-  "county_label": "Peoria County",
-  "peak_display": "1/8 mi",
-  "n_signals": 1,
-  "n_sensors": 1,
-  "n_reference": 1,
-  "severity": 0.4,
-  "score": 0.9,
-  "status": "closed",
-  "opened_at": "2026-12-11T13:10:00+00:00",
-  "updated_at": "2026-12-11T13:10:00+00:00",
-  "source_url": "https://mesonet.agron.iastate.edu/sites/site.php?station=PIA&network=IL_ASOS",
-  "verified": true
  }
 ]

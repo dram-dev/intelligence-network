@@ -1,97 +1,62 @@
 {
- "as_of": "2026-12-25T08:04:13+00:00",
+ "as_of": "2026-12-26T07:38:56+00:00",
  "hours": 24,
  "places": [
   {
    "id": "p1",
-   "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "4.1 mi ENE of Herod",
-   "county": "Hardin",
-   "zip": null,
-   "lat": 37.5955,
-   "lon": -88.3655,
-   "person": false,
-   "label": "Rain 1.05 in",
-   "lines": [
-    {
-     "metric": "rain_mm",
-     "name": "Rainfall",
-     "value": "1.05 in",
-     "note": null,
-     "at": "2026-12-24T13:00+00:00",
-     "sev": 0.4
-    }
-   ],
-   "why": [
-    "Highest rainfall total in Illinois in the last 24 hours",
-    "Rainfall past the network's event threshold",
-    "In the news: \u201cRain likely, tornadoes 'possible' throughout Illinois Wednesday\u201d"
-   ],
-   "status": "official",
-   "at": "2026-12-24T13:00+00:00",
-   "url": null,
-   "spark": null,
-   "event": null,
-   "news": [
-    "n7"
-   ],
-   "tier": 1
-  },
-  {
-   "id": "p2",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "Little Wabash River below Clay City",
-   "county": "Clay",
+   "name": "Kaskaskia River near Venedy Station",
+   "county": "Washington",
    "zip": null,
-   "lat": 38.6347,
-   "lon": -88.2972,
+   "lat": 38.4506,
+   "lon": -89.6275,
    "person": false,
-   "label": "Flood 18 ft",
+   "label": "\u25b2 1.92 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "18 ft",
-     "note": "up 5 ft in 24 hours",
-     "at": "2026-12-25T06:30+00:00",
+     "value": "4.07 ft",
+     "note": "up 1.92 ft in 24 hours",
+     "at": "2026-12-26T06:15+00:00",
      "sev": 0.0
     },
     {
      "metric": "discharge_cms",
      "name": "Streamflow",
-     "value": "3,170 cfs",
-     "note": "up 1,790 cfs in 24 hours",
-     "at": "2026-12-25T06:30+00:00",
+     "value": "771 cfs",
+     "note": "up 446 cfs in 24 hours",
+     "at": "2026-12-26T06:15+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Minor flooding (flood stage 18 ft)",
-    "Biggest rise in Illinois in the last 24 hours"
+    "Biggest rise in Illinois in the last 24 hours",
+    "In the news: \u201cPowerful winter storm threatens Christmas travel with snow, flooding and arctic cold\u201d"
    ],
    "status": "official",
-   "at": "2026-12-25T06:30+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/03379500/",
+   "at": "2026-12-26T06:15+00:00",
+   "url": "https://waterdata.usgs.gov/monitoring-location/05594100/",
    "spark": {
     "name": "Stage (gauge height)",
     "unit": "ft",
     "t": [
-     -1320,
-     -1260,
-     -1200,
-     -1140,
-     -1080,
-     -1020,
-     -960,
-     -900,
-     -840,
-     -720,
-     -660,
-     -600,
-     -540,
-     -480,
+     -1350,
+     -1290,
+     -1230,
+     -1170,
+     -1110,
+     -1050,
+     -990,
+     -930,
+     -870,
+     -810,
+     -750,
+     -690,
+     -630,
+     -570,
+     -510,
      -420,
      -360,
      -300,
@@ -102,108 +67,29 @@
      0
     ],
     "v": [
-     13.01,
-     13.58,
-     14.11,
-     14.6,
-     15.04,
-     15.46,
-     15.83,
-     16.14,
-     16.42,
-     16.88,
-     17.07,
-     17.23,
-     17.38,
-     17.5,
-     17.61,
-     17.69,
-     17.76,
-     17.83,
-     17.88,
-     17.93,
-     17.97,
-     18.01
-    ]
-   },
-   "event": null,
-   "news": [],
-   "tier": 1
-  },
-  {
-   "id": "p3",
-   "topic": "weather",
-   "source": "Airport station",
-   "name": "Carbondale (MDH)",
-   "county": "Jackson",
-   "zip": null,
-   "lat": 37.78,
-   "lon": -89.25,
-   "person": false,
-   "label": "High 37 \u00b0F",
-   "lines": [
-    {
-     "metric": "temp_c",
-     "name": "Temperature",
-     "value": "37 \u00b0F",
-     "note": null,
-     "at": "2026-12-24T19:52+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Highest temperature in Illinois in the last 24 hours",
-    "In the news: \u201cSevere storm chances diminish as cold front moves across Illinois\u201d"
-   ],
-   "status": "official",
-   "at": "2026-12-25T06:52+00:00",
-   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=MDH&network=IL_ASOS",
-   "spark": {
-    "name": "Temperature",
-    "unit": "\u00b0F",
-    "t": [
-     -1320,
-     -1260,
-     -1200,
-     -1140,
-     -1080,
-     -1020,
-     -900,
-     -840,
-     -720,
-     -660,
-     -600,
-     -540,
-     -480,
-     -420,
-     -300,
-     -240,
-     -180,
-     -120,
-     -60,
-     0
-    ],
-    "v": [
-     30.0,
-     30.0,
-     30.0,
-     30.0,
-     30.0,
-     30.0,
-     30.0,
-     33.0,
-     35.0,
-     37.0,
-     35.0,
-     35.0,
-     35.0,
-     34.0,
-     29.0,
-     28.0,
-     29.0,
-     29.0,
-     28.0,
-     26.0
+     2.15,
+     2.18,
+     2.22,
+     2.26,
+     2.31,
+     2.38,
+     2.46,
+     2.55,
+     2.65,
+     2.76,
+     2.88,
+     3.0,
+     3.12,
+     3.24,
+     3.36,
+     3.52,
+     3.62,
+     3.72,
+     3.8,
+     3.88,
+     3.95,
+     4.02,
+     4.07
     ]
    },
    "event": null,
@@ -213,120 +99,165 @@
    "tier": 1
   },
   {
-   "id": "p4",
+   "id": "p2",
    "topic": "weather",
    "source": "Airport station",
-   "name": "Rochelle (RPJ)",
-   "county": "Lee",
+   "name": "Cahokia (CPS)",
+   "county": "St. Clair",
    "zip": null,
-   "lat": 41.893,
-   "lon": -89.0783,
+   "lat": 38.5707,
+   "lon": -90.1562,
    "person": false,
-   "label": "Low 18 \u00b0F",
+   "label": "High 49 \u00b0F",
    "lines": [
     {
      "metric": "temp_c",
      "name": "Temperature",
-     "value": "18 \u00b0F",
-     "note": "the day's low",
-     "at": "2026-12-25T06:35+00:00",
+     "value": "49 \u00b0F",
+     "note": null,
+     "at": "2026-12-25T20:53+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Lowest temperature in Illinois in the last 24 hours"
+    "Highest temperature in Illinois in the last 24 hours",
+    "In the news: \u201cPowerful winter storm threatens Christmas travel with snow, flooding and arctic cold\u201d"
    ],
    "status": "official",
-   "at": "2026-12-25T07:35+00:00",
-   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=RPJ&network=IL_ASOS",
+   "at": "2026-12-26T06:53+00:00",
+   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=CPS&network=IL_ASOS",
    "spark": {
     "name": "Temperature",
     "unit": "\u00b0F",
     "t": [
-     -1400,
-     -1340,
-     -1280,
-     -1220,
-     -1160,
+     -1380,
+     -1320,
+     -1260,
+     -1200,
+     -1140,
      -1080,
-     -1020,
-     -920,
+     -960,
+     -900,
      -840,
      -780,
-     -700,
-     -640,
-     -580,
-     -520,
-     -460,
+     -720,
+     -660,
+     -600,
+     -540,
+     -480,
+     -420,
      -360,
      -300,
-     -220,
-     -140,
+     -240,
+     -180,
+     -120,
      -60,
      0
     ],
     "v": [
-     20.7,
-     21.0,
-     20.0,
-     20.3,
-     20.3,
-     20.0,
-     20.3,
-     20.7,
-     21.2,
-     22.5,
-     22.0,
-     22.0,
-     21.6,
-     21.0,
-     20.0,
-     19.8,
-     20.0,
-     20.0,
-     18.5,
-     18.0,
-     18.3
+     27.0,
+     26.0,
+     26.0,
+     26.0,
+     25.0,
+     26.0,
+     30.0,
+     34.0,
+     38.0,
+     43.0,
+     46.0,
+     48.0,
+     49.0,
+     48.0,
+     45.0,
+     43.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     41.0,
+     37.0,
+     35.0
     ]
    },
    "event": null,
-   "news": [],
+   "news": [
+    "n9"
+   ],
    "tier": 1
   },
   {
-   "id": "p5",
-   "topic": "markets",
-   "source": "USDA grain bids",
-   "name": "North district",
-   "county": "DeKalb",
+   "id": "p3",
+   "topic": "weather",
+   "source": "CoCoRaHS observer",
+   "name": "1.6 mi WNW of Mundelein",
+   "county": "Lake",
    "zip": null,
-   "lat": 41.8946,
-   "lon": -88.769,
+   "lat": 42.2741,
+   "lon": -88.0326,
    "person": false,
-   "label": "Soybeans -22 \u00a2",
+   "label": "Rain 0.10 in",
    "lines": [
     {
-     "metric": "soy_basis",
-     "name": "Soybean basis",
-     "value": "-22 \u00a2",
-     "note": "country elevators",
-     "at": "2026-12-24T20:50+00:00",
+     "metric": "rain_mm",
+     "name": "Rainfall",
+     "value": "0.10 in",
+     "note": null,
+     "at": "2026-12-25T13:00+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Lowest soybean basis in Illinois in the last 24 hours"
+    "Highest rainfall total in Illinois in the last 24 hours",
+    "In the news: \u201cFIRST corn yields reflect spotty rain\u201d"
    ],
    "status": "official",
-   "at": "2026-12-24T20:50+00:00",
+   "at": "2026-12-25T13:00+00:00",
    "url": null,
    "spark": null,
    "event": null,
-   "news": [],
+   "news": [
+    "n8"
+   ],
    "tier": 1
   },
   {
-   "id": "p6",
+   "id": "p4",
+   "topic": "weather",
+   "source": "CoCoRaHS observer",
+   "name": "0.7 mi NNE of Marengo",
+   "county": "McHenry",
+   "zip": null,
+   "lat": 42.2584,
+   "lon": -88.6031,
+   "person": false,
+   "label": "Snow 0.4 in",
+   "lines": [
+    {
+     "metric": "snow_cm",
+     "name": "Snowfall",
+     "value": "0.4 in",
+     "note": null,
+     "at": "2026-12-25T13:00+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Highest snowfall total in Illinois in the last 24 hours",
+    "In the news: \u201cPowerful winter storm threatens Christmas travel with snow, flooding and arctic cold\u201d"
+   ],
+   "status": "official",
+   "at": "2026-12-25T13:00+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [
+    "n9"
+   ],
+   "tier": 1
+  },
+  {
+   "id": "p5",
    "topic": "markets",
    "source": "USDA grain bids",
    "name": "North Illinois River district",
@@ -347,7 +278,39 @@
     }
    ],
    "why": [
-    "Lowest corn basis in Illinois in the last 24 hours"
+    "Lowest corn basis in Illinois in the latest reports (Dec 24)"
+   ],
+   "status": "official",
+   "at": "2026-12-24T20:50+00:00",
+   "url": null,
+   "spark": null,
+   "event": null,
+   "news": [],
+   "tier": 1
+  },
+  {
+   "id": "p6",
+   "topic": "markets",
+   "source": "USDA grain bids",
+   "name": "North district",
+   "county": "DeKalb",
+   "zip": null,
+   "lat": 41.8946,
+   "lon": -88.769,
+   "person": false,
+   "label": "Soybeans -22 \u00a2",
+   "lines": [
+    {
+     "metric": "soy_basis",
+     "name": "Soybean basis",
+     "value": "-22 \u00a2",
+     "note": "country elevators",
+     "at": "2026-12-24T20:50+00:00",
+     "sev": 0.0
+    }
+   ],
+   "why": [
+    "Lowest soybean basis in Illinois in the latest reports (Dec 24)"
    ],
    "status": "official",
    "at": "2026-12-24T20:50+00:00",
@@ -361,40 +324,40 @@
    "id": "p7",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "Mazon River near Coal City",
-   "county": "Grundy",
+   "name": "Little Wabash River below Clay City",
+   "county": "Clay",
    "zip": null,
-   "lat": 41.2862,
-   "lon": -88.3599,
+   "lat": 38.6347,
+   "lon": -88.2972,
    "person": false,
-   "label": "\u25b2 53 cfs",
+   "label": "Flood 18.1 ft",
    "lines": [
-    {
-     "metric": "discharge_cms",
-     "name": "Streamflow",
-     "value": "233 cfs",
-     "note": "up 53 cfs in 24 hours",
-     "at": "2026-12-25T06:45+00:00",
-     "sev": 0.0
-    },
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "2.21 ft",
+     "value": "18.1 ft",
      "note": null,
-     "at": "2026-12-25T06:45+00:00",
+     "at": "2026-12-26T06:30+00:00",
+     "sev": 0.0
+    },
+    {
+     "metric": "discharge_cms",
+     "name": "Streamflow",
+     "value": "3,220 cfs",
+     "note": null,
+     "at": "2026-12-26T06:30+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "In the news: \u201cFlash Flood Warning Hits Wilmington as Sinkhole Swallows Gordon Road\u201d"
+    "Minor flooding (flood stage 18 ft)"
    ],
    "status": "official",
-   "at": "2026-12-25T06:45+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/05542000/",
+   "at": "2026-12-26T06:30+00:00",
+   "url": "https://waterdata.usgs.gov/monitoring-location/03379500/",
    "spark": {
-    "name": "Streamflow",
-    "unit": "cfs",
+    "name": "Stage (gauge height)",
+    "unit": "ft",
     "t": [
      -1320,
      -1260,
@@ -408,11 +371,11 @@
      -780,
      -720,
      -660,
+     -600,
      -540,
      -480,
      -420,
      -360,
-     -300,
      -240,
      -180,
      -120,
@@ -420,34 +383,32 @@
      0
     ],
     "v": [
-     180.0,
-     187.0,
-     187.0,
-     189.0,
-     189.0,
-     189.0,
-     189.0,
-     187.0,
-     182.0,
-     189.0,
-     185.0,
-     192.0,
-     192.0,
-     199.0,
-     202.0,
-     197.0,
-     207.0,
-     212.0,
-     222.0,
-     225.0,
-     231.0,
-     233.0
+     18.07,
+     18.09,
+     18.11,
+     18.12,
+     18.14,
+     18.15,
+     18.16,
+     18.16,
+     18.16,
+     18.15,
+     18.16,
+     18.15,
+     18.15,
+     18.15,
+     18.15,
+     18.15,
+     18.15,
+     18.13,
+     18.12,
+     18.11,
+     18.1,
+     18.09
     ]
    },
    "event": null,
-   "news": [
-    "n2"
-   ],
+   "news": [],
    "tier": 1
   },
   {
@@ -460,30 +421,31 @@
    "lat": 38.3983,
    "lon": -87.7564,
    "person": false,
-   "label": "Near flood 11.1 ft",
+   "label": "Near flood 12.2 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "11.1 ft",
-     "note": "up 0.95 ft in 24 hours",
-     "at": "2026-12-25T06:45+00:00",
+     "value": "12.2 ft",
+     "note": "up 1.07 ft in 24 hours",
+     "at": "2026-12-26T05:45+00:00",
      "sev": 0.0
     },
     {
      "metric": "discharge_cms",
      "name": "Streamflow",
-     "value": "37,100 cfs",
-     "note": "up 4,000 cfs in 24 hours",
-     "at": "2026-12-25T06:45+00:00",
+     "value": "41,800 cfs",
+     "note": "up 4,500 cfs in 24 hours",
+     "at": "2026-12-26T05:45+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Near flood stage (flood stage 19 ft)"
+    "Near flood stage (flood stage 19 ft)",
+    "Third-biggest rise in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-25T06:45+00:00",
+   "at": "2026-12-26T05:45+00:00",
    "url": "https://waterdata.usgs.gov/monitoring-location/03377500/",
    "spark": {
     "name": "Stage (gauge height)",
@@ -503,6 +465,7 @@
      -660,
      -600,
      -540,
+     -480,
      -420,
      -360,
      -300,
@@ -513,28 +476,29 @@
      0
     ],
     "v": [
-     10.15,
-     10.21,
-     10.25,
-     10.28,
-     10.34,
-     10.4,
-     10.44,
-     10.49,
-     10.53,
-     10.57,
-     10.62,
-     10.67,
-     10.72,
-     10.76,
-     10.85,
-     10.89,
-     10.93,
-     10.97,
-     11.0,
-     11.03,
-     11.07,
-     11.1
+     11.14,
+     11.17,
+     11.2,
+     11.24,
+     11.28,
+     11.31,
+     11.36,
+     11.39,
+     11.44,
+     11.48,
+     11.53,
+     11.59,
+     11.62,
+     11.7,
+     11.73,
+     11.78,
+     11.86,
+     11.9,
+     11.96,
+     12.03,
+     12.08,
+     12.15,
+     12.21
     ]
    },
    "event": null,
@@ -545,28 +509,28 @@
    "id": "p9",
    "topic": "weather",
    "source": "CoCoRaHS observer",
-   "name": "0.5 mi SSW of Cary",
-   "county": "McHenry",
+   "name": "2.6 mi E of Crete",
+   "county": "Will",
    "zip": null,
-   "lat": 42.2024,
-   "lon": -88.2522,
+   "lat": 41.4468,
+   "lon": -87.5657,
    "person": false,
-   "label": "Snow 0.5 in",
+   "label": "Snow 0.2 in",
    "lines": [
     {
      "metric": "snow_cm",
      "name": "Snowfall",
-     "value": "0.5 in",
+     "value": "0.2 in",
      "note": null,
-     "at": "2026-12-24T13:00+00:00",
+     "at": "2026-12-25T13:00+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "In the news: \u201cThe Rundown: Chicago-area weather chaos\u201d"
+    "In the news: \u201cWill it snow in Chicago this weekend? Maybe a wet mix Saturday night, then a mild week to New Year's Eve\u201d"
    ],
    "status": "official",
-   "at": "2026-12-24T13:00+00:00",
+   "at": "2026-12-25T13:00+00:00",
    "url": null,
    "spark": null,
    "event": null,
@@ -579,62 +543,117 @@
    "id": "p10",
    "topic": "weather",
    "source": "CoCoRaHS observer",
-   "name": "2.9 mi NNE of Metropolis",
-   "county": "Massac",
+   "name": "4.2 mi W of Hoffman Estates",
+   "county": "Cook",
    "zip": null,
-   "lat": 37.1908,
-   "lon": -88.6907,
+   "lat": 42.0548,
+   "lon": -88.2195,
    "person": false,
-   "label": "Rain 1.03 in",
+   "label": "Rain 0.06 in",
    "lines": [
     {
      "metric": "rain_mm",
      "name": "Rainfall",
-     "value": "1.03 in",
+     "value": "0.06 in",
      "note": null,
-     "at": "2026-12-24T14:00+00:00",
-     "sev": 0.4
+     "at": "2026-12-25T16:20+00:00",
+     "sev": 0.0
     }
    ],
    "why": [
-    "Rainfall past the network's event threshold"
+    "In the news: \u201cWill it snow in Chicago this weekend? Maybe a wet mix Saturday night, then a mild week to New Year's Eve\u201d"
    ],
    "status": "official",
-   "at": "2026-12-24T14:00+00:00",
+   "at": "2026-12-25T16:20+00:00",
    "url": null,
    "spark": null,
    "event": null,
-   "news": [],
+   "news": [
+    "n1"
+   ],
    "tier": 2
   },
   {
    "id": "p11",
    "topic": "weather",
-   "source": "CoCoRaHS observer",
-   "name": "4.5 mi WSW of Rockford",
-   "county": "Winnebago",
+   "source": "Airport station",
+   "name": "Rochelle (RPJ)",
+   "county": "Lee",
    "zip": null,
-   "lat": 42.2488,
-   "lon": -89.1456,
+   "lat": 41.893,
+   "lon": -89.0783,
    "person": false,
-   "label": "Snow 1.5 in",
+   "label": "Low 16.5 \u00b0F",
    "lines": [
     {
-     "metric": "snow_cm",
-     "name": "Snowfall",
-     "value": "1.5 in",
-     "note": null,
-     "at": "2026-12-24T13:00+00:00",
+     "metric": "temp_c",
+     "name": "Temperature",
+     "value": "16.5 \u00b0F",
+     "note": "the day's low",
+     "at": "2026-12-25T11:35+00:00",
      "sev": 0.0
     }
    ],
    "why": [
-    "Highest snowfall total in Illinois in the last 24 hours"
+    "Lowest temperature in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-24T13:00+00:00",
-   "url": null,
-   "spark": null,
+   "at": "2026-12-26T07:15+00:00",
+   "url": "https://mesonet.agron.iastate.edu/sites/site.php?station=RPJ&network=IL_ASOS",
+   "spark": {
+    "name": "Temperature",
+    "unit": "\u00b0F",
+    "t": [
+     -1360,
+     -1300,
+     -1240,
+     -1180,
+     -1120,
+     -1060,
+     -1000,
+     -940,
+     -880,
+     -820,
+     -740,
+     -680,
+     -620,
+     -560,
+     -500,
+     -440,
+     -380,
+     -300,
+     -240,
+     -180,
+     -160,
+     -60,
+     0
+    ],
+    "v": [
+     17.6,
+     17.6,
+     17.2,
+     16.5,
+     16.5,
+     16.5,
+     19.2,
+     22.0,
+     25.7,
+     29.0,
+     31.3,
+     33.0,
+     33.8,
+     33.3,
+     31.0,
+     31.3,
+     32.0,
+     32.4,
+     32.0,
+     30.7,
+     32.0,
+     33.8,
+     31.5
+    ]
+   },
    "event": null,
    "news": [],
    "tier": 2
@@ -643,28 +662,20 @@
    "id": "p12",
    "topic": "water",
    "source": "USGS stream gauge",
-   "name": "North Fork Embarras River near Oblong",
-   "county": "Crawford",
+   "name": "Little Wabash River near Golden Gate",
+   "county": "Wayne",
    "zip": null,
-   "lat": 39.0103,
-   "lon": -87.9456,
+   "lat": 38.3719,
+   "lon": -88.2331,
    "person": false,
-   "label": "\u25b2 2.91 ft",
+   "label": "\u25b2 1.26 ft",
    "lines": [
     {
      "metric": "stage_m",
      "name": "Stage (gauge height)",
-     "value": "7.65 ft",
-     "note": "up 2.91 ft in 24 hours",
-     "at": "2026-12-25T07:00+00:00",
-     "sev": 0.0
-    },
-    {
-     "metric": "discharge_cms",
-     "name": "Streamflow",
-     "value": "514 cfs",
-     "note": "up 362 cfs in 24 hours",
-     "at": "2026-12-25T07:00+00:00",
+     "value": "18.1 ft",
+     "note": "up 1.26 ft in 24 hours",
+     "at": "2026-12-26T06:30+00:00",
      "sev": 0.0
     }
    ],
@@ -672,8 +683,8 @@
     "Second-biggest rise in Illinois in the last 24 hours"
    ],
    "status": "official",
-   "at": "2026-12-25T07:00+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/03346000/",
+   "at": "2026-12-26T06:30+00:00",
+   "url": "https://waterdata.usgs.gov/monitoring-location/03380000/",
    "spark": {
     "name": "Stage (gauge height)",
     "unit": "ft",
@@ -690,100 +701,9 @@
      -780,
      -720,
      -660,
-     -600,
      -540,
      -480,
      -420,
-     -360,
-     -240,
-     -180,
-     -120,
-     -60,
-     0
-    ],
-    "v": [
-     4.74,
-     4.97,
-     5.32,
-     5.78,
-     6.29,
-     6.75,
-     7.18,
-     7.49,
-     7.78,
-     8.01,
-     8.19,
-     8.3,
-     8.39,
-     8.44,
-     8.45,
-     8.44,
-     8.4,
-     8.24,
-     8.12,
-     7.98,
-     7.82,
-     7.65
-    ]
-   },
-   "event": null,
-   "news": [],
-   "tier": 2
-  },
-  {
-   "id": "p13",
-   "topic": "water",
-   "source": "USGS stream gauge",
-   "name": "Little Wabash River at Carmi",
-   "county": "White",
-   "zip": null,
-   "lat": 38.0606,
-   "lon": -88.1572,
-   "person": false,
-   "label": "\u25b2 2.63 ft",
-   "lines": [
-    {
-     "metric": "stage_m",
-     "name": "Stage (gauge height)",
-     "value": "15.2 ft",
-     "note": "up 2.63 ft in 24 hours",
-     "at": "2026-12-25T06:45+00:00",
-     "sev": 0.0
-    },
-    {
-     "metric": "discharge_cms",
-     "name": "Streamflow",
-     "value": "5,030 cfs",
-     "note": "up 1,220 cfs in 24 hours",
-     "at": "2026-12-25T06:30+00:00",
-     "sev": 0.0
-    }
-   ],
-   "why": [
-    "Third-biggest rise in Illinois in the last 24 hours"
-   ],
-   "status": "official",
-   "at": "2026-12-25T06:45+00:00",
-   "url": "https://waterdata.usgs.gov/monitoring-location/03381500/",
-   "spark": {
-    "name": "Stage (gauge height)",
-    "unit": "ft",
-    "t": [
-     -1320,
-     -1260,
-     -1200,
-     -1140,
-     -1080,
-     -1020,
-     -960,
-     -900,
-     -840,
-     -780,
-     -720,
-     -660,
-     -600,
-     -540,
-     -480,
      -360,
      -300,
      -240,
@@ -793,28 +713,28 @@
      0
     ],
     "v": [
-     12.55,
-     12.81,
-     13.04,
-     13.26,
-     13.45,
-     13.63,
-     13.8,
-     13.97,
-     14.11,
-     14.21,
-     14.38,
-     14.48,
-     14.58,
-     14.69,
-     14.77,
-     14.92,
-     14.98,
-     15.03,
-     15.08,
-     15.12,
-     15.14,
-     15.18
+     16.83,
+     16.91,
+     16.98,
+     17.05,
+     17.13,
+     17.2,
+     17.27,
+     17.35,
+     17.42,
+     17.48,
+     17.55,
+     17.6,
+     17.68,
+     17.76,
+     17.81,
+     17.86,
+     17.9,
+     17.95,
+     17.97,
+     18.02,
+     18.06,
+     18.09
     ]
    },
    "event": null,
@@ -827,10 +747,81 @@
    "id": "n1",
    "n": 1,
    "topic": "weather",
-   "place": "Chicago area",
+   "place": "Chicago",
    "statewide": false,
    "lat": 41.837,
    "lon": -87.6849,
+   "counties": [
+    "17031",
+    "17197"
+   ],
+   "stories": [
+    {
+     "title": "Will it snow in Chicago this weekend? Maybe a wet mix Saturday night, then a mild week to New Year's Eve",
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMU8yLVU0UDhWWHBSdkxfMk56cmpNS0pQZFlDX0Y4Vklyc09YOThTcUNtVUpXanROd0QwNnRRUERVZGRBc3U2Y1NhR1haNG1EZlBHcGozZWI4YW91bkhnVWFlVldYZWJkUGdaOGs3bG8zVmhkSkZ5U18wUVZOTjhwWjZYM0ZuS1BDeFhTWDMwUHQ1RjlVbEluU2UzM0dOc21jcHplajF1aWd5b253a3B1QzVyZEtxN3V2cXN3WDY3QQ?oc=5",
+     "at": "2026-12-25T17:34:07"
+    },
+    {
+     "title": "What's the weather in Chicago today? A cold, windy Christmas, with gusts near 30 mph for Bears-Packers",
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0R0VG5RWEJ1TjlZTGRpVjc0ZVI3eDBQT0FETEoxR2htN2lVYWNERVNWaWI3eEU4QnU1UFZCcGNUbjV0aFJ0OWFTUDA0ajg4M21SQzgtRFByY21FZHJmMVJtWlZVTjMtZG5LZmYwWlZIWnQ4WjZ1ejJGZXNzUUsyMzJuNmJjdHNZY1JwLVVWOHhTbkYwMU84cHJaWi10MlFveEdPRlduRi1xekl4RFFWOTkxTUc?oc=5",
+     "at": "2026-12-25T16:26:29"
+    },
+    {
+     "title": "Chicago weather: Snow showers give way to cold Christmas Day forecast",
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMXB3b1pQNGZmREh0c3RUdV9Da3RRdEdHcEVNcEFPcEhpcTU0eHhVbkFYMlFUUkNPWl9IUE9odzFzUDRkVTZCRmVCNTloak90T2o0VlB6R3hQNnVySFFidUdGOEdkSHJOTVNycWZkX2lBb3VyVXVCRmJteVhORC1LTjZyX21ldHN2Rk9PVzA0alR1bmFBcmttREhhWUI?oc=5",
+     "at": "2026-12-25T00:33:00"
+    }
+   ],
+   "more": [
+    "Chicago Christmas Eve Weather Forecast Snow, Wind And Cold",
+    "Blustery Snow Hits Chicago Area On Christmas Eve"
+   ],
+   "links": [
+    "p9",
+    "p10"
+   ],
+   "alerts": []
+  },
+  {
+   "id": "n2",
+   "n": 2,
+   "topic": "weather",
+   "place": "Lincoln",
+   "statewide": false,
+   "lat": 40.1507,
+   "lon": -89.3703,
+   "counties": [
+    "17107"
+   ],
+   "stories": [
+    {
+     "title": "2 DAY PRECIPITATION TOTALS, ENDING 9:30 AM DECEMBER 24, 2026 (NWS Lincoln)",
+     "source": "NWS Lincoln statements",
+     "url": "https://mesonet.agron.iastate.edu/p.php?pid=202612241546-KILX-NOUS43-PNSILX",
+     "at": "2026-12-24T15:46:00+00:00"
+    },
+    {
+     "title": "Another try for Logan County data center developer",
+     "source": "Illinois Times",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDl4cjA4VmdsNzhOaTczZE9reGYzM3cxSDRDNUMwcXZGbUFtcHo2am1LaC1hWk1PZmE0cElWT19zalFlYVgwMnhPZk8zc0dHZTVSUkdWMThaUWkwU28zWTI1NmY2UTFkSkZhRTd6VC1iYVIzMW5FcnRtdW1GSFZqR05xLVdienQ4TUExY0duaw?oc=5",
+     "at": "2026-12-24T17:51:46"
+    }
+   ],
+   "more": [],
+   "links": [],
+   "alerts": []
+  },
+  {
+   "id": "n3",
+   "n": 3,
+   "topic": "weather",
+   "place": "Chicago area",
+   "statewide": false,
+   "lat": 41.8943,
+   "lon": -87.6454,
    "counties": [
     "17031",
     "17043",
@@ -845,40 +836,15 @@
      "source": "WBEZ Chicago",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQWVybTc2NnZLWEt3cmlfcm9fY181M2UxX0JQNzJwdjRoZ3oxcW5fSmxIVXU3S2gtUzdNQ1V3bEh3Mlg2ZWxLbGUwQ3pBOGE0a3RJVkdIVVVFSGFuYllfejBTUWkxR29CelpnRGRyUFlYOU5yazdzNmhQcUEzUTQ4VTZILWhLY0d4U0Z6UVdnRQ?oc=5",
      "at": "2026-12-23T21:51:56"
-    },
-    {
-     "title": "Storms, wind-whipped snow and cold: Timeline for potential severe weather in Chicago area",
-     "source": "NBC 5 Chicago",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVNtUVplMUlIbVktRWlWcVc4c3N1emZCLTl5WjQwSjNjdXV4bDlyVXVjTjM0OWJBQXZFWHJ4RUFwbXRWT0RfdUtKd0tUdjd3aEt5SUdQOWd5dlJ2bnVkSjZEdVR5ajdrenRfdVVIYmozVFhQVlY1cU1RTS15ZVBtWHd5MkR4aThldDktNVJvUExOYjZhdHlXeWpUblJvSDBVWFdERk1WRnBvcFI0WWI0UlRidHNxYmF4aHdXV0hib2xsbGlLRFMxeWdjb9IB0wFBVV95cUxNS0RibFBPR20tMlhqN2lZa1FmMUZtMTFFcjNuMXVSbDFIaUVzX0Z2bm5uSkxuUUlTNXNWcFVldzhLSzUxelJ6WGZad01aS1NXS2YzbU82RE1YMHBKQWNfMDFjM3QxeXdPSDhybTZCODNxaENsTWkwelJQQmN1VGt2MUV2c2p5ZVFNWW1qTUJMUks2NEN3cFhlVHlqRE1OMWVzdFM5WG5hS25HZVZiV0VFMV9IMjYzV0l0blJmVkJBNmNRNDcwY3JWVVRlZnJSdFZ5ZEVz?oc=5",
-     "at": "2026-12-23T20:05:11"
-    },
-    {
-     "title": "Chicago-area storm forecast: What to expect Wednesday",
-     "source": "NBC 5 Chicago",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlRjLWdjWV9jckR5UmozbnQ0UTl0b0lEdzFZd2FWRlpUUmxTU2lHdnBobzhZbzNHUzVIc0hmX3J5c1JHYWRNM1JJcF9BMUpOaURNVWVQeDNESEcyRW54OW5BajNHTDZ4YS1Ob2NzNmt1SU40MVV6d2hEOUZyMkc0WWplVW9jbDBsdlRGZ251SzJJQTVxSkRR0gGfAUFVX3lxTE5aLXRaYWpNcHZVLUJiMjdJWFZkXzBTN0NldzltR01pNnFncmdOMTc5OE12eGxvTXQ1cmkzeGxBZkVNTXhKQlZPTjhNMkJEcmxNNnI5MmEwSkdjYm0wRElqTHlNWmxaaXBDbmhqTFo1TFpqbE1TZUY1bGt0a0pNaFgwOXRhdnh2WUlPNnByTXZjX0NIb09uX3ZCZWRQRzAzVQ?oc=5",
-     "at": "2026-12-23T17:20:27"
     }
    ],
-   "more": [
-    "Severe storms, possible tornadoes threaten Chicago area before sharp cooldown",
-    "Will Chicago get severe storms today? Tornado risk from about 2 to 7 p.m., then a hard freeze",
-    "From 60 Degrees To Snow: Severe Storms, Then Plummeting Temps Headed For Chicago",
-    "Overflow Action Alert - Metropolitan Water Reclamation District of Greater Chicago",
-    "Christmas Eve forecast set to put Chicago area in deep freeze",
-    "Severe weather forecast for Chicago area Wednesday lessens; some storms still possible before overnight freeze",
-    "Chicago weather: Snow showers give way to cold Christmas Day forecast",
-    "Chicago Christmas Eve Weather Forecast Snow, Wind And Cold",
-    "Blustery Snow Hits Chicago Area On Christmas Eve",
-    "Chicago weather: Cold, gusty winds arrive Christmas Eve, with snow possible"
-   ],
-   "links": [
-    "p9"
-   ],
+   "more": [],
+   "links": [],
    "alerts": []
   },
   {
-   "id": "n2",
-   "n": 2,
+   "id": "n4",
+   "n": 4,
    "topic": "water",
    "place": "Wilmington",
    "statewide": false,
@@ -894,54 +860,6 @@
      "source": "Hoodline",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRmM0aTNfSTdTUE1NOTluOXpKcUlOX0N4TmV4ZHFfUmtiNzRYSUV6bWdsRUJDaGh1R3NmSnVJNzFNZU93RV8wR3poNVQ0Tm4zZXJtYVRwMjVfR3RIUFNPSGNBTmpVZkc5RXBrd29IMG5zamltaWNZLVpJYWE1clEybzhUUXVYWXp4elFHclItRkN4LWw2MERDWlBNR0Y1Vnc?oc=5",
      "at": "2026-12-24T22:21:16"
-    }
-   ],
-   "more": [],
-   "links": [
-    "p7"
-   ],
-   "alerts": []
-  },
-  {
-   "id": "n3",
-   "n": 3,
-   "topic": "weather",
-   "place": "Lincoln",
-   "statewide": false,
-   "lat": 40.1507,
-   "lon": -89.3703,
-   "counties": [
-    "17107"
-   ],
-   "stories": [
-    {
-     "title": "2 DAY PRECIPITATION TOTALS, ENDING 9:30 AM DECEMBER 24, 2026 (NWS Lincoln)",
-     "source": "NWS Lincoln statements",
-     "url": "https://mesonet.agron.iastate.edu/p.php?pid=202612241546-KILX-NOUS43-PNSILX",
-     "at": "2026-12-24T15:46:00+00:00"
-    }
-   ],
-   "more": [],
-   "links": [],
-   "alerts": []
-  },
-  {
-   "id": "n4",
-   "n": 4,
-   "topic": "landuse",
-   "place": "St. Joseph",
-   "statewide": false,
-   "lat": 40.1147,
-   "lon": -88.0356,
-   "counties": [
-    "17019"
-   ],
-   "stories": [
-    {
-     "title": "St. Joseph County leaders at odds over data center transparency",
-     "source": "WVPE",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUlfVXMxN3BPZVR3bHhHTEp0OUxxazFkVUtKcXRjSHVfYVdrT2NBRVVob0xoU2RkSkV2em41Z2VBR0NfN1lXaFY0OTVJakpIa3A1alQyNHQ5LUxLZnBKNlpLNnQ5cjF6VExObTRCVHBZOXhLRldaQnVnYWNFM3g3YkhKdldjZG9HeTV1Y3YtZWJiYkRDbmtnbURMWTEzZ0E1X0tzY1BLTQ?oc=5",
-     "at": "2026-12-23T21:51:00"
     }
    ],
    "more": [],
@@ -997,30 +915,30 @@
   {
    "id": "n7",
    "n": 7,
-   "topic": "weather",
-   "place": null,
-   "statewide": true,
-   "lat": null,
-   "lon": null,
-   "counties": [],
+   "topic": "quake",
+   "place": "Cairo",
+   "statewide": false,
+   "lat": 37.0063,
+   "lon": -89.1829,
+   "counties": [
+    "17153"
+   ],
    "stories": [
     {
-     "title": "Rain likely, tornadoes 'possible' throughout Illinois Wednesday",
-     "source": "The State Journal-Register",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNXzR0WEdOeWRNZ0liTlotbFRpa1dzOHU4QnkteXNnby1vU09IRGFvcEMwZ05IcXBBM1JvNUFLVlVCeTFfTE1HdkNabW02QTJ5NzA2VHpWZXlLNkRrZHR5Q0YteHR1VUppRWtEellTMldYSkRya3FFREl2b1JfeGZjNV9MZkl2elREcDQ4Q3d5bFVacjBDWl9zdjBBSElTS2hrVjJ4UzBMZWdzZ2RfaHJXZzZWQ3J6TExaXzF1OUpSMGU?oc=5",
-     "at": "2026-12-23T17:23:00"
+     "title": "Earthquake Hits Near Cairo, Illinois, and Almost No One Notices",
+     "source": "1070 KHMO-AM",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CZkh4MUhUM182Zi1Ga2ZhRENwcXFpb0MxQ2haY0xiQkFUNTUwanFSVmRMTlhCNklZbXBPMTJTODhRTkFGTmY5ZHlNMV94VUlmbnZHYXVDRjFCRFltZlBYbWYySlItUDZEU2c?oc=5",
+     "at": "2026-12-18T03:11:37"
     }
    ],
    "more": [],
-   "links": [
-    "p1"
-   ],
+   "links": [],
    "alerts": []
   },
   {
    "id": "n8",
    "n": 8,
-   "topic": "landuse",
+   "topic": "agriculture",
    "place": null,
    "statewide": true,
    "lat": null,
@@ -1028,14 +946,16 @@
    "counties": [],
    "stories": [
     {
-     "title": "Illinois lawmakers aim to pass sweeping data center regulations in January",
-     "source": "NBC 5 Chicago",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGZlVmZ6SU1iclEzYXlXNzBncUhrbUo5OXdYdlFDV0pnaS12NXpoT0NIVjg3V2JFaGhERVVJZllEeVB5RzVlWGtBR21LRjAxQ1NLc195dHNUY3A2QXVNUVJiWW1pazk1MjY3S1haQnNYMGxtMTZlZ1FickRDLUpfOGNZOEE0bUZIMDV5T1pNX0J6bTIwUkNGeWwxRTNGNG1iZnZ6OURqdzFXNHAzZmFqNVBCYVpaVFVEalJ2UUt30gHGAUFVX3lxTFBlSFBxQ1BYRUZLTzBzLXpzM1dzWG9GbFN5N2J0UUVMdVBwVWhCd0pKX05aeVRBMDZiQjk0TEJzZm5LWlk5YlJDUU1TeFYycXBhQloyazZaNjQwQmVFcm1pTk94RWpIcXBKMlV2N09DcjZEYVktX0tNQWV4QVNtZE01ZHNSVzU1eG5QU0ZPX2JxSWpKLU1Od0g5M2hkRHI2dHlaeW9FN0doVEdibmJ0QkdkT2VEM2JmcFFSVllyaW5HNXVMOWJfZw?oc=5",
-     "at": "2026-12-23T23:21:27"
+     "title": "FIRST corn yields reflect spotty rain",
+     "source": "AgUpdate",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFFkbzNqYUVyZW92bDR5YUZFLW9YQlRYS1ExaEZOc0p0bHVLWVlYVTJ3SmxOaFRubzdVNTk5MFdUeHpTWnFka3VJbG1MRm1VMmV1ZUgtQmpGTExXdlVXTldYUE5mQ0dDYk14ZmdCS1BQQ1FuTkZ3VVJhRnk1Z3VBMmwxQ0VoNXU0TkFnU0hFRklldXYtR1MzajQ0QUVVbXBZcnc?oc=5",
+     "at": "2026-12-25T12:55:00"
     }
    ],
    "more": [],
-   "links": [],
+   "links": [
+    "p3"
+   ],
    "alerts": []
   },
   {
@@ -1049,16 +969,39 @@
    "counties": [],
    "stories": [
     {
-     "title": "Severe storm chances diminish as cold front moves across Illinois",
-     "source": "WAND",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlR1MVdSXzZpSnB4cTlMMkxUeTJEODlOMEFVaV9HQUctVXJEUjdOVG9DTi03WGtsbDJjeXdDbllFbDdwdGZsYkV6OFZvNFowN0JNX3ZYMUF3bGNYMzhIc2lEUGxBeUc0TkhZNlZybG9mV0Jnc0xHOXE3Wm4wc05DRkw2U2k1Xy05T1JvQ0R4eWFaZG5Dc0VyQVVEY21sQdIBsgFBVV95cUxNSzYzeUhHUTJzLVZ0YURNNm8zZE9ZWHlyTGVsSzRXVWxGUTkyeG9qTjlnQkx3SHp4RjF5T0trUUxycEJQOHdLN0xHWkh2TDFLNE15SVN2VFRudDRJZjZmY2JOdkxESHBRMGtnSHE3TlNqeVc5WDBUSnk4SkFzMFhVbzV0dkdmRW96YlU3Z2xhNVFnTV9sUDVwYjlEY293aFhLSy1HZ2IyLUFOVFNpLTlJd0NR?oc=5",
-     "at": "2026-12-23T20:05:00"
+     "title": "Powerful winter storm threatens Christmas travel with snow, flooding and arctic cold",
+     "source": "voz.us",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNkZLbXVQeXBXOGxPdXJTSGdCeTVhYV9Rak8wNmxUbEp3S1ZCZXBxdGNZeHR5czVWMkdyTExXTGVDVmZTWjhFQVdKaERwNHEzekJWYzNmdndROUtMNFNieUhHYzB4RUZlNFFERUFQblFjOEVZNnk1MzkxVm1mNXFfSVZ0U3BNRUpaYjVfSkhaVUlQZzJWZFhncXM3VUZMV3llWHo3ZnAtVE51Z056RFhwWG1nZFBKUG53T3lCVkJHQXdSU1JkNi1YYnRaTQ?oc=5",
+     "at": "2026-12-24T10:34:00"
     }
    ],
    "more": [],
    "links": [
-    "p3"
+    "p4",
+    "p1",
+    "p2"
    ],
+   "alerts": []
+  },
+  {
+   "id": "n10",
+   "n": 10,
+   "topic": "landuse",
+   "place": null,
+   "statewide": true,
+   "lat": null,
+   "lon": null,
+   "counties": [],
+   "stories": [
+    {
+     "title": "Illinois Commerce Commission rejects utilities\u2019 speculative data center investments",
+     "source": "The Daily Line",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYzFjeG9TNlowQmtjRXM4bjVNM1lUMldSVlJWblI3U2ZPaUhLWGp4MDVaQTRWY3diRkh5LTFZWnBvckZ5TTV4M2pkdFo1ajBmODhGYnJLRkRwWktYdGVVMnphSzY0dWo5Yk9QNGY1Um1yd3VVcl9XNjhNY3F3MkcxWS1qRS03VVV2TlBiT1pnZ2ppTkVvNFBLeHRHVUhoLVBGYXFCQ3R0ZGJodzJhaDF0LTNVR044cmhEZHdxUGsyd3QyVUNVZGhacDdfMTVyWXNX?oc=5",
+     "at": "2026-12-21T13:10:55"
+    }
+   ],
+   "more": [],
+   "links": [],
    "alerts": []
   }
  ],

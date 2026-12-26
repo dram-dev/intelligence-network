@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:04:11+00:00",
+ "generated_at": "2026-12-26T07:38:55+00:00",
  "sample": false,
  "days": 14,
  "network_name": "Intelligence Network",
@@ -13,14 +13,14 @@
  "links": {
   "folder": "https://drive.google.com/drive/folders/10LXhVLmbA6xekUOXLUgVO_JFM9BjCw6d",
   "latest": "https://docs.google.com/document/d/1pU_qedEUjRd5C6kZpRF3w-_njpS6_zsmQIqwBUvN0kw/edit",
-  "digest": "https://docs.google.com/document/d/1N-ZaxbeI7iIk-_NA3MeJuVO4HH5ALFntxZNUrFz1OoA/edit"
+  "digest": "https://docs.google.com/document/d/1GrhVB_PBpcsHp1rdkpUR6hk90zRqkC-XLBjhkDa1O4Q/edit"
  },
  "vitals": {
   "sensors_total": 2,
   "sensors_active_24h": 0,
   "sensors_active_7d": 0,
   "signals_24h_human": 0,
-  "signals_24h_reference": 20373,
+  "signals_24h_reference": 20779,
   "corroborated_7d": 0,
   "flagged_7d": 0,
   "human_7d": 0,
@@ -35,19 +35,19 @@
   "corroboration_rate_7d": 0.0
  },
  "feeds": {
-  "airnow": "2026-12-25T07:19:04+00:00",
-  "ams_grain": "2026-12-25T06:41:57+00:00",
-  "cocorahs": "2026-12-25T01:43:04+00:00",
-  "iem_asos": "2026-12-25T07:50:04+00:00",
-  "iem_lsr": "2026-12-25T08:00:05+00:00",
-  "news": "2026-12-25T08:00:42+00:00",
-  "nrcs_scan": "2026-12-24T16:39:40+00:00",
-  "nws_alerts": "2026-12-25T08:03:52+00:00",
-  "nws_statements": "2026-12-25T08:00:52+00:00",
-  "pipeline": "2026-12-24T07:37:42+00:00",
-  "usdm": "2026-12-24T19:00:54+00:00",
-  "usgs_quake": "2026-12-25T07:50:02+00:00",
-  "usgs_water": "2026-12-25T07:19:06+00:00"
+  "airnow": "2026-12-26T06:54:58+00:00",
+  "ams_grain": "2026-12-26T06:55:02+00:00",
+  "cocorahs": "2026-12-26T01:25:54+00:00",
+  "iem_asos": "2026-12-26T07:30:48+00:00",
+  "iem_lsr": "2026-12-26T07:35:26+00:00",
+  "news": "2026-12-26T07:36:10+00:00",
+  "nrcs_scan": "2026-12-25T12:41:53+00:00",
+  "nws_alerts": "2026-12-26T07:38:35+00:00",
+  "nws_statements": "2026-12-26T07:36:12+00:00",
+  "pipeline": "2026-12-25T08:05:09+00:00",
+  "usdm": "2026-12-25T15:01:05+00:00",
+  "usgs_quake": "2026-12-26T07:25:47+00:00",
+  "usgs_water": "2026-12-26T06:55:00+00:00"
  },
  "reference_sizes": {
   "airnow": 40,

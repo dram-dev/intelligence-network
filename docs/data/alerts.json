@@ -7,8 +7,8 @@
    "Richland"
   ],
   "sender": "NWS Lincoln IL",
-  "headline": "FLOOD WARNING IN EFFECT FROM LATE TONIGHT TO SATURDAY MORNING",
-  "expires": "2026-12-26T15:00:00+00:00",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.12e40bef7b0af4b2ad23af5e703398f60a1d0cf5.001.1"
+  "headline": "FLOOD WARNING NOW IN EFFECT UNTIL SATURDAY AFTERNOON",
+  "expires": "2026-12-26T18:00:00+00:00",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.705fd234598578575821828ca018b50d687e8880.001.1"
  }
 ]
