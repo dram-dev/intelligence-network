@@ -1,23 +1,24 @@
 [
  {
-  "id": 167,
-  "topic": "weather",
-  "title": "Flood Warning",
-  "severity": 0.75,
+  "id": 168,
+  "topic": "quake",
+  "title": "Magnitude 3.73 M \u2014 Alexander County",
+  "severity": 0.4,
   "status": "closed",
   "counties": [
-   "Clay"
+   "Alexander"
   ],
   "fips": [
-   "17025"
+   "17003"
   ],
-  "opened_at": "2026-12-25T15:55:00+00:00",
-  "updated_at": "2026-12-25T15:55:00+00:00",
-  "lat": 38.691,
-  "lon": -88.367,
-  "brief": "A NWS Flood Warning is in effect [1]. It was issued at 9:55 AM [1].",
+  "opened_at": "2026-12-26T10:10:51+00:00",
+  "updated_at": "2026-12-26T10:10:51+00:00",
+  "lat": 36.246,
+  "lon": -89.478,
+  "brief": "The storm peaked at magnitude 3.73 M in Alexander County [1]. Verified official data confirms a felt intensity of 5.3 MMI in the same area [2].",
   "facts": [
-   "NWS Flood Warning, issued 9:55 AM, in effect"
+   "Magnitude peak 3.73 M in Alexander County, from 1 official source, verified",
+   "Felt intensity peak 5.3 MMI in Alexander County, from 1 official source, verified"
   ]
  }
 ]
