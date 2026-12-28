@@ -6,7 +6,7 @@
   "lat": 39.98605,
   "lon": -91.19496,
   "human": 0,
-  "reference": 2939,
+  "reference": 2924,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -18,7 +18,7 @@
   "lat": 37.18366,
   "lon": -89.34952,
   "human": 0,
-  "reference": 2874,
+  "reference": 2858,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -42,7 +42,7 @@
   "lat": 42.31898,
   "lon": -88.8243,
   "human": 0,
-  "reference": 676,
+  "reference": 672,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -54,7 +54,7 @@
   "lat": 39.96207,
   "lon": -90.75031,
   "human": 0,
-  "reference": 2899,
+  "reference": 2883,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -66,7 +66,7 @@
   "lat": 41.4013,
   "lon": -89.52838,
   "human": 0,
-  "reference": 666,
+  "reference": 663,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -78,7 +78,7 @@
   "lat": 39.16426,
   "lon": -90.6663,
   "human": 0,
-  "reference": 10,
+  "reference": 9,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -90,7 +90,7 @@
   "lat": 42.0709,
   "lon": -89.92419,
   "human": 0,
-  "reference": 2244,
+  "reference": 2228,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -114,8 +114,8 @@
   "lat": 40.13898,
   "lon": -88.19697,
   "human": 0,
-  "reference": 10138,
-  "alerts": 0,
+  "reference": 10238,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -127,7 +127,7 @@
   "lon": -89.27959,
   "human": 0,
   "reference": 22,
-  "alerts": 0,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -138,8 +138,8 @@
   "lat": 39.33233,
   "lon": -87.79168,
   "human": 0,
-  "reference": 4,
-  "alerts": 0,
+  "reference": 3,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -150,8 +150,8 @@
   "lat": 38.74682,
   "lon": -88.48233,
   "human": 0,
-  "reference": 2817,
-  "alerts": 0,
+  "reference": 2787,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -162,7 +162,7 @@
   "lat": 38.6063,
   "lon": -89.42623,
   "human": 0,
-  "reference": 1983,
+  "reference": 1978,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -174,8 +174,8 @@
   "lat": 39.51368,
   "lon": -88.22078,
   "human": 0,
-  "reference": 2970,
-  "alerts": 0,
+  "reference": 2952,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -186,7 +186,7 @@
   "lat": 41.89429,
   "lon": -87.64545,
   "human": 0,
-  "reference": 29332,
+  "reference": 29179,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -198,8 +198,8 @@
   "lat": 39.00279,
   "lon": -87.76062,
   "human": 0,
-  "reference": 2910,
-  "alerts": 0,
+  "reference": 2894,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -211,7 +211,7 @@
   "lon": -88.24062,
   "human": 0,
   "reference": 6,
-  "alerts": 0,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -222,8 +222,8 @@
   "lat": 40.1815,
   "lon": -88.90185,
   "human": 0,
-  "reference": 2293,
-  "alerts": 0,
+  "reference": 2285,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -234,7 +234,7 @@
   "lat": 41.89461,
   "lon": -88.76899,
   "human": 0,
-  "reference": 3628,
+  "reference": 3601,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -246,8 +246,8 @@
   "lat": 39.76608,
   "lon": -88.22287,
   "human": 0,
-  "reference": 1310,
-  "alerts": 0,
+  "reference": 1308,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -258,7 +258,7 @@
   "lat": 41.85206,
   "lon": -88.08604,
   "human": 0,
-  "reference": 11889,
+  "reference": 11851,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -270,8 +270,8 @@
   "lat": 39.67904,
   "lon": -87.74711,
   "human": 0,
-  "reference": 2246,
-  "alerts": 0,
+  "reference": 2231,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -282,7 +282,7 @@
   "lat": 38.4171,
   "lon": -88.04794,
   "human": 0,
-  "reference": 676,
+  "reference": 675,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -294,8 +294,8 @@
   "lat": 39.04794,
   "lon": -88.59285,
   "human": 0,
-  "reference": 2960,
-  "alerts": 0,
+  "reference": 2943,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -306,7 +306,7 @@
   "lat": 39.00113,
   "lon": -89.01792,
   "human": 0,
-  "reference": 1979,
+  "reference": 1972,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -330,7 +330,7 @@
   "lat": 37.99185,
   "lon": -88.92632,
   "human": 0,
-  "reference": 1334,
+  "reference": 1329,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -342,7 +342,7 @@
   "lat": 40.46524,
   "lon": -90.20227,
   "human": 0,
-  "reference": 1643,
+  "reference": 1642,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -354,7 +354,7 @@
   "lat": 37.76868,
   "lon": -88.22796,
   "human": 0,
-  "reference": 17,
+  "reference": 15,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -366,7 +366,7 @@
   "lat": 39.35544,
   "lon": -90.38768,
   "human": 0,
-  "reference": 660,
+  "reference": 657,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -378,7 +378,7 @@
   "lat": 41.29241,
   "lon": -88.40105,
   "human": 0,
-  "reference": 4609,
+  "reference": 4587,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -390,7 +390,7 @@
   "lat": 38.08523,
   "lon": -88.53901,
   "human": 0,
-  "reference": 263,
+  "reference": 258,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -402,7 +402,7 @@
   "lat": 40.40132,
   "lon": -91.1688,
   "human": 0,
-  "reference": 11,
+  "reference": 10,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -426,7 +426,7 @@
   "lat": 40.81447,
   "lon": -90.94125,
   "human": 0,
-  "reference": 661,
+  "reference": 658,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -438,7 +438,7 @@
   "lat": 41.35002,
   "lon": -90.13084,
   "human": 0,
-  "reference": 676,
+  "reference": 674,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -450,8 +450,8 @@
   "lat": 40.74887,
   "lon": -87.8336,
   "human": 0,
-  "reference": 1322,
-  "alerts": 0,
+  "reference": 1318,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -462,7 +462,7 @@
   "lat": 37.7861,
   "lon": -89.38121,
   "human": 0,
-  "reference": 3301,
+  "reference": 3284,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -474,8 +474,8 @@
   "lat": 39.00489,
   "lon": -88.15072,
   "human": 0,
-  "reference": 653,
-  "alerts": 0,
+  "reference": 649,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -486,7 +486,7 @@
   "lat": 38.30078,
   "lon": -88.92421,
   "human": 0,
-  "reference": 3543,
+  "reference": 3522,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -498,7 +498,7 @@
   "lat": 39.0802,
   "lon": -90.36138,
   "human": 0,
-  "reference": 903,
+  "reference": 896,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -510,7 +510,7 @@
   "lat": 42.36239,
   "lon": -90.21147,
   "human": 0,
-  "reference": 1445,
+  "reference": 1430,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -534,7 +534,7 @@
   "lat": 41.93959,
   "lon": -88.42804,
   "human": 0,
-  "reference": 6590,
+  "reference": 6588,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -546,8 +546,8 @@
   "lat": 41.13951,
   "lon": -87.86112,
   "human": 0,
-  "reference": 3593,
-  "alerts": 0,
+  "reference": 3573,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -558,7 +558,7 @@
   "lat": 41.58814,
   "lon": -88.43063,
   "human": 0,
-  "reference": 2696,
+  "reference": 2687,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -570,7 +570,7 @@
   "lat": 40.93095,
   "lon": -90.21379,
   "human": 0,
-  "reference": 6741,
+  "reference": 6703,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -582,7 +582,7 @@
   "lat": 41.34334,
   "lon": -88.88593,
   "human": 0,
-  "reference": 5230,
+  "reference": 5213,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -594,7 +594,7 @@
   "lat": 42.18597,
   "lon": -87.80594,
   "human": 0,
-  "reference": 9449,
+  "reference": 9396,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -607,7 +607,7 @@
   "lon": -87.73022,
   "human": 0,
   "reference": 668,
-  "alerts": 0,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -618,7 +618,7 @@
   "lat": 41.74745,
   "lon": -89.29936,
   "human": 0,
-  "reference": 2909,
+  "reference": 2891,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -630,7 +630,7 @@
   "lat": 40.89438,
   "lon": -88.55285,
   "human": 0,
-  "reference": 2891,
+  "reference": 2863,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -642,8 +642,8 @@
   "lat": 40.12928,
   "lon": -89.36531,
   "human": 0,
-  "reference": 2936,
-  "alerts": 0,
+  "reference": 2915,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -654,8 +654,8 @@
   "lat": 39.86024,
   "lon": -88.96153,
   "human": 0,
-  "reference": 3183,
-  "alerts": 0,
+  "reference": 3164,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -666,7 +666,7 @@
   "lat": 39.26591,
   "lon": -89.92633,
   "human": 0,
-  "reference": 23,
+  "reference": 22,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -678,7 +678,7 @@
   "lat": 38.82712,
   "lon": -89.90023,
   "human": 0,
-  "reference": 5079,
+  "reference": 5052,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -690,7 +690,7 @@
   "lat": 38.64824,
   "lon": -88.92036,
   "human": 0,
-  "reference": 4781,
+  "reference": 4752,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -702,7 +702,7 @@
   "lat": 41.03112,
   "lon": -89.34237,
   "human": 0,
-  "reference": 3260,
+  "reference": 3240,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -726,7 +726,7 @@
   "lat": 37.21612,
   "lon": -88.70566,
   "human": 0,
-  "reference": 2237,
+  "reference": 2224,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -738,7 +738,7 @@
   "lat": 40.45581,
   "lon": -90.67895,
   "human": 0,
-  "reference": 2883,
+  "reference": 2870,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -750,7 +750,7 @@
   "lat": 42.3243,
   "lon": -88.45225,
   "human": 0,
-  "reference": 4902,
+  "reference": 4884,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -762,8 +762,8 @@
   "lat": 40.49456,
   "lon": -88.84454,
   "human": 0,
-  "reference": 5532,
-  "alerts": 0,
+  "reference": 5494,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -774,7 +774,7 @@
   "lat": 40.02257,
   "lon": -89.79413,
   "human": 0,
-  "reference": 1327,
+  "reference": 1326,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -786,7 +786,7 @@
   "lat": 41.2056,
   "lon": -90.74177,
   "human": 0,
-  "reference": 1321,
+  "reference": 1316,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -798,7 +798,7 @@
   "lat": 38.27798,
   "lon": -90.17908,
   "human": 0,
-  "reference": 16,
+  "reference": 17,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -810,7 +810,7 @@
   "lat": 39.22807,
   "lon": -89.47814,
   "human": 0,
-  "reference": 2909,
+  "reference": 2896,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -822,7 +822,7 @@
   "lat": 39.71766,
   "lon": -90.20499,
   "human": 0,
-  "reference": 2597,
+  "reference": 2581,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -834,8 +834,8 @@
   "lat": 39.6369,
   "lon": -88.62573,
   "human": 0,
-  "reference": 1320,
-  "alerts": 0,
+  "reference": 1316,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -846,7 +846,7 @@
   "lat": 42.04188,
   "lon": -89.32018,
   "human": 0,
-  "reference": 992,
+  "reference": 990,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -858,7 +858,7 @@
   "lat": 40.78597,
   "lon": -89.76699,
   "human": 0,
-  "reference": 3209,
+  "reference": 3188,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -882,8 +882,8 @@
   "lat": 40.00903,
   "lon": -88.59235,
   "human": 0,
-  "reference": 1003,
-  "alerts": 0,
+  "reference": 1001,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -894,7 +894,7 @@
   "lat": 39.62511,
   "lon": -90.88903,
   "human": 0,
-  "reference": 2898,
+  "reference": 2884,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -906,7 +906,7 @@
   "lat": 37.41717,
   "lon": -88.54237,
   "human": 0,
-  "reference": 1533,
+  "reference": 1530,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -918,7 +918,7 @@
   "lat": 37.21561,
   "lon": -89.12775,
   "human": 0,
-  "reference": 951,
+  "reference": 950,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -942,7 +942,7 @@
   "lat": 38.05651,
   "lon": -89.82121,
   "human": 0,
-  "reference": 3525,
+  "reference": 3511,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -954,8 +954,8 @@
   "lat": 38.71219,
   "lon": -88.08545,
   "human": 0,
-  "reference": 2069,
-  "alerts": 0,
+  "reference": 2128,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -966,7 +966,7 @@
   "lat": 41.46842,
   "lon": -90.57212,
   "human": 0,
-  "reference": 3830,
+  "reference": 3808,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -978,7 +978,7 @@
   "lat": 37.75151,
   "lon": -88.54502,
   "human": 0,
-  "reference": 3243,
+  "reference": 3225,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -990,8 +990,8 @@
   "lat": 39.75689,
   "lon": -89.66244,
   "human": 0,
-  "reference": 9673,
-  "alerts": 0,
+  "reference": 9805,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -1002,7 +1002,7 @@
   "lat": 40.15691,
   "lon": -90.61346,
   "human": 0,
-  "reference": 6,
+  "reference": 5,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1014,7 +1014,7 @@
   "lat": 39.637,
   "lon": -90.47777,
   "human": 0,
-  "reference": 665,
+  "reference": 662,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1026,8 +1026,8 @@
   "lat": 39.38492,
   "lon": -88.79887,
   "human": 0,
-  "reference": 1656,
-  "alerts": 0,
+  "reference": 1651,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -1038,7 +1038,7 @@
   "lat": 38.4702,
   "lon": -89.92855,
   "human": 0,
-  "reference": 7375,
+  "reference": 7330,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1062,7 +1062,7 @@
   "lat": 42.34973,
   "lon": -89.66599,
   "human": 0,
-  "reference": 2912,
+  "reference": 2891,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1074,7 +1074,7 @@
   "lat": 40.50807,
   "lon": -89.51626,
   "human": 0,
-  "reference": 1935,
+  "reference": 1979,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1098,8 +1098,8 @@
   "lat": 40.18675,
   "lon": -87.72678,
   "human": 0,
-  "reference": 1589,
-  "alerts": 0,
+  "reference": 1582,
+  "alerts": 2,
   "events": 0,
   "top_metric": null
  },
@@ -1110,7 +1110,7 @@
   "lat": 38.44582,
   "lon": -87.83917,
   "human": 0,
-  "reference": 683,
+  "reference": 681,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1134,7 +1134,7 @@
   "lat": 38.35314,
   "lon": -89.41719,
   "human": 0,
-  "reference": 1317,
+  "reference": 1322,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1146,7 +1146,7 @@
   "lat": 38.43186,
   "lon": -88.43243,
   "human": 0,
-  "reference": 3156,
+  "reference": 3147,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1158,7 +1158,7 @@
   "lat": 38.08733,
   "lon": -88.17862,
   "human": 0,
-  "reference": 990,
+  "reference": 987,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1170,7 +1170,7 @@
   "lat": 41.75067,
   "lon": -89.91101,
   "human": 0,
-  "reference": 4470,
+  "reference": 4453,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1182,8 +1182,8 @@
   "lat": 41.44847,
   "lon": -87.97846,
   "human": 0,
-  "reference": 12456,
-  "alerts": 0,
+  "reference": 12383,
+  "alerts": 1,
   "events": 0,
   "top_metric": null
  },
@@ -1194,7 +1194,7 @@
   "lat": 37.73035,
   "lon": -88.93002,
   "human": 0,
-  "reference": 2940,
+  "reference": 2926,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1206,7 +1206,7 @@
   "lat": 42.3374,
   "lon": -89.1612,
   "human": 0,
-  "reference": 5268,
+  "reference": 5247,
   "alerts": 0,
   "events": 0,
   "top_metric": null
@@ -1218,7 +1218,7 @@
   "lat": 40.78979,
   "lon": -89.21059,
   "human": 0,
-  "reference": 1010,
+  "reference": 1006,
   "alerts": 0,
   "events": 0,
   "top_metric": null
