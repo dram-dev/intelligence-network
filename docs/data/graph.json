@@ -124,14 +124,14 @@
    "kind": "topic",
    "label": "Air",
    "topic": "air",
-   "n": 448
+   "n": 517
   },
   {
    "id": "metric:pm25_ugm3",
    "kind": "metric",
    "label": "PM2.5",
    "topic": "air",
-   "n": 414,
+   "n": 469,
    "flag": false
   },
   {
@@ -147,7 +147,7 @@
    "kind": "metric",
    "label": "Ozone",
    "topic": "air",
-   "n": 34,
+   "n": 48,
    "flag": false
   },
   {
@@ -179,14 +179,14 @@
    "kind": "topic",
    "label": "Farm markets",
    "topic": "markets",
-   "n": 0
+   "n": 25
   },
   {
    "id": "metric:corn_basis",
    "kind": "metric",
    "label": "Corn basis",
    "topic": "markets",
-   "n": 0,
+   "n": 12,
    "flag": false
   },
   {
@@ -194,7 +194,7 @@
    "kind": "metric",
    "label": "Soybean basis",
    "topic": "markets",
-   "n": 0,
+   "n": 12,
    "flag": false
   },
   {
@@ -210,7 +210,7 @@
    "kind": "metric",
    "label": "Wheat basis",
    "topic": "markets",
-   "n": 0,
+   "n": 1,
    "flag": false
   },
   {
@@ -455,14 +455,14 @@
    "kind": "topic",
    "label": "Water",
    "topic": "water",
-   "n": 10204
+   "n": 10162
   },
   {
    "id": "metric:stage_m",
    "kind": "metric",
    "label": "Stage (gauge height)",
    "topic": "water",
-   "n": 5341,
+   "n": 5313,
    "flag": false
   },
   {
@@ -470,7 +470,7 @@
    "kind": "metric",
    "label": "Streamflow",
    "topic": "water",
-   "n": 4380,
+   "n": 4374,
    "flag": false
   },
   {
@@ -478,7 +478,7 @@
    "kind": "metric",
    "label": "Water temperature",
    "topic": "water",
-   "n": 483,
+   "n": 475,
    "flag": false
   },
   {
@@ -574,14 +574,14 @@
    "kind": "topic",
    "label": "Weather",
    "topic": "weather",
-   "n": 9313
+   "n": 9208
   },
   {
    "id": "metric:temp_c",
    "kind": "metric",
    "label": "Temperature",
    "topic": "weather",
-   "n": 1313,
+   "n": 1316,
    "flag": false
   },
   {
@@ -589,7 +589,7 @@
    "kind": "metric",
    "label": "Dew point",
    "topic": "weather",
-   "n": 1306,
+   "n": 1315,
    "flag": false
   },
   {
@@ -597,7 +597,7 @@
    "kind": "metric",
    "label": "Relative humidity",
    "topic": "weather",
-   "n": 1306,
+   "n": 1315,
    "flag": false
   },
   {
@@ -605,7 +605,7 @@
    "kind": "metric",
    "label": "Pressure",
    "topic": "weather",
-   "n": 1313,
+   "n": 1316,
    "flag": false
   },
   {
@@ -613,7 +613,7 @@
    "kind": "metric",
    "label": "Sustained wind",
    "topic": "weather",
-   "n": 1289,
+   "n": 1292,
    "flag": false
   },
   {
@@ -621,7 +621,7 @@
    "kind": "metric",
    "label": "Wind gust",
    "topic": "weather",
-   "n": 16,
+   "n": 0,
    "flag": false
   },
   {
@@ -629,7 +629,7 @@
    "kind": "metric",
    "label": "Rainfall",
    "topic": "weather",
-   "n": 1465,
+   "n": 1339,
    "flag": false
   },
   {
@@ -653,7 +653,7 @@
    "kind": "metric",
    "label": "Visibility",
    "topic": "weather",
-   "n": 1305,
+   "n": 1315,
    "flag": false
   },
   {
@@ -716,25 +716,31 @@
    "id": "feed:usgs_water",
    "kind": "feed",
    "label": "usgs_water",
-   "n": 10204
+   "n": 10162
   },
   {
    "id": "feed:iem_asos",
    "kind": "feed",
    "label": "iem_asos",
-   "n": 9161
+   "n": 9185
   },
   {
    "id": "feed:airnow",
    "kind": "feed",
    "label": "airnow",
-   "n": 448
+   "n": 517
+  },
+  {
+   "id": "feed:ams_grain",
+   "kind": "feed",
+   "label": "ams_grain",
+   "n": 25
   },
   {
    "id": "feed:cocorahs",
    "kind": "feed",
    "label": "cocorahs",
-   "n": 152
+   "n": 23
   },
   {
    "id": "event:351",
@@ -900,81 +906,23 @@
    "label": "Shelby"
   },
   {
-   "id": "event:341",
+   "id": "event:364",
    "kind": "event",
-   "label": "Drought category (USDM) D2 \u2014 Clark County",
-   "topic": "agriculture",
+   "label": "PM2.5 38 \u00b5g/m\u00b3 (AQI 107, unhealthy for sensitive groups) \u2014 St. Clair County",
+   "topic": "air",
    "n": 1,
-   "score": 1.0,
+   "score": 0.95,
    "verified": true
   },
   {
-   "id": "event:342",
-   "kind": "event",
-   "label": "Drought category (USDM) D2 \u2014 Coles County",
-   "topic": "agriculture",
-   "n": 1,
-   "score": 1.0,
-   "verified": true
+   "id": "county:17163",
+   "kind": "county",
+   "label": "St. Clair"
   },
   {
-   "id": "event:343",
+   "id": "event:363",
    "kind": "event",
-   "label": "Drought category (USDM) D2 \u2014 Cumberland County",
-   "topic": "agriculture",
-   "n": 1,
-   "score": 1.0,
-   "verified": true
-  },
-  {
-   "id": "event:344",
-   "kind": "event",
-   "label": "Drought category (USDM) D2 \u2014 Douglas County",
-   "topic": "agriculture",
-   "n": 1,
-   "score": 1.0,
-   "verified": true
-  },
-  {
-   "id": "event:345",
-   "kind": "event",
-   "label": "Drought category (USDM) D2 \u2014 Edgar County",
-   "topic": "agriculture",
-   "n": 1,
-   "score": 1.0,
-   "verified": true
-  },
-  {
-   "id": "event:346",
-   "kind": "event",
-   "label": "Drought category (USDM) D2 \u2014 Effingham County",
-   "topic": "agriculture",
-   "n": 1,
-   "score": 1.0,
-   "verified": true
-  },
-  {
-   "id": "event:347",
-   "kind": "event",
-   "label": "Drought category (USDM) D2 \u2014 Moultrie County",
-   "topic": "agriculture",
-   "n": 1,
-   "score": 1.0,
-   "verified": true
-  },
-  {
-   "id": "event:348",
-   "kind": "event",
-   "label": "Drought category (USDM) D2 \u2014 Shelby County",
-   "topic": "agriculture",
-   "n": 1,
-   "score": 1.0,
-   "verified": true
-  },
-  {
-   "id": "event:349",
-   "kind": "event",
-   "label": "PM2.5 37.5 \u00b5g/m\u00b3 (AQI 106, unhealthy for sensitive groups) \u2014 Madison County",
+   "label": "PM2.5 36.1 \u00b5g/m\u00b3 (AQI 102, unhealthy for sensitive groups) \u2014 Madison County",
    "topic": "air",
    "n": 1,
    "score": 0.95,
@@ -986,6 +934,15 @@
    "label": "Madison"
   },
   {
+   "id": "event:349",
+   "kind": "event",
+   "label": "PM2.5 37.5 \u00b5g/m\u00b3 (AQI 106, unhealthy for sensitive groups) \u2014 Madison County",
+   "topic": "air",
+   "n": 1,
+   "score": 0.95,
+   "verified": true
+  },
+  {
    "id": "event:350",
    "kind": "event",
    "label": "PM2.5 39.3 \u00b5g/m\u00b3 (AQI 110, unhealthy for sensitive groups) \u2014 St. Clair County",
@@ -993,11 +950,6 @@
    "n": 1,
    "score": 0.95,
    "verified": true
-  },
-  {
-   "id": "county:17163",
-   "kind": "county",
-   "label": "St. Clair"
   }
  ],
  "links": [
@@ -1497,85 +1449,97 @@
    "source": "feed:usgs_water",
    "target": "metric:stage_m",
    "kind": "reports",
-   "weight": 5341
+   "weight": 5313
   },
   {
    "source": "feed:usgs_water",
    "target": "metric:discharge_cms",
    "kind": "reports",
-   "weight": 4380
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:temp_c",
-   "kind": "reports",
-   "weight": 1313
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:dewpoint_c",
-   "kind": "reports",
-   "weight": 1306
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:humidity_pct",
-   "kind": "reports",
-   "weight": 1306
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:wind_ms",
-   "kind": "reports",
-   "weight": 1289
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:rain_mm",
-   "kind": "reports",
-   "weight": 1313
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:pressure_hpa",
-   "kind": "reports",
-   "weight": 1313
-  },
-  {
-   "source": "feed:iem_asos",
-   "target": "metric:visibility_km",
-   "kind": "reports",
-   "weight": 1305
+   "weight": 4374
   },
   {
    "source": "feed:usgs_water",
    "target": "metric:water_temp_c",
    "kind": "reports",
-   "weight": 483
+   "weight": 475
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:temp_c",
+   "kind": "reports",
+   "weight": 1316
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:dewpoint_c",
+   "kind": "reports",
+   "weight": 1315
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:humidity_pct",
+   "kind": "reports",
+   "weight": 1315
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:wind_ms",
+   "kind": "reports",
+   "weight": 1292
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:rain_mm",
+   "kind": "reports",
+   "weight": 1316
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:pressure_hpa",
+   "kind": "reports",
+   "weight": 1316
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:visibility_km",
+   "kind": "reports",
+   "weight": 1315
   },
   {
    "source": "feed:airnow",
    "target": "metric:ozone_ppb",
    "kind": "reports",
-   "weight": 34
+   "weight": 48
   },
   {
    "source": "feed:airnow",
    "target": "metric:pm25_ugm3",
    "kind": "reports",
-   "weight": 414
+   "weight": 469
   },
   {
-   "source": "feed:iem_asos",
-   "target": "metric:wind_gust_ms",
+   "source": "feed:ams_grain",
+   "target": "metric:soy_basis",
    "kind": "reports",
-   "weight": 16
+   "weight": 12
+  },
+  {
+   "source": "feed:ams_grain",
+   "target": "metric:wheat_basis",
+   "kind": "reports",
+   "weight": 1
+  },
+  {
+   "source": "feed:ams_grain",
+   "target": "metric:corn_basis",
+   "kind": "reports",
+   "weight": 12
   },
   {
    "source": "feed:cocorahs",
    "target": "metric:rain_mm",
    "kind": "reports",
-   "weight": 152
+   "weight": 23
   },
   {
    "source": "event:351",
@@ -1722,98 +1686,26 @@
    "weight": 1
   },
   {
-   "source": "event:341",
-   "target": "metric:drought_category",
+   "source": "event:364",
+   "target": "metric:pm25_ugm3",
    "kind": "about",
    "weight": 1
   },
   {
-   "source": "event:341",
-   "target": "county:17023",
+   "source": "event:364",
+   "target": "county:17163",
    "kind": "in",
    "weight": 1
   },
   {
-   "source": "event:342",
-   "target": "metric:drought_category",
+   "source": "event:363",
+   "target": "metric:pm25_ugm3",
    "kind": "about",
    "weight": 1
   },
   {
-   "source": "event:342",
-   "target": "county:17029",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:343",
-   "target": "metric:drought_category",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:343",
-   "target": "county:17035",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:344",
-   "target": "metric:drought_category",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:344",
-   "target": "county:17041",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:345",
-   "target": "metric:drought_category",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:345",
-   "target": "county:17045",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:346",
-   "target": "metric:drought_category",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:346",
-   "target": "county:17049",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:347",
-   "target": "metric:drought_category",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:347",
-   "target": "county:17139",
-   "kind": "in",
-   "weight": 1
-  },
-  {
-   "source": "event:348",
-   "target": "metric:drought_category",
-   "kind": "about",
-   "weight": 1
-  },
-  {
-   "source": "event:348",
-   "target": "county:17173",
+   "source": "event:363",
+   "target": "county:17119",
    "kind": "in",
    "weight": 1
   },
