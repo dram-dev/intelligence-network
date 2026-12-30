@@ -124,14 +124,14 @@
    "kind": "topic",
    "label": "Air",
    "topic": "air",
-   "n": 517
+   "n": 479
   },
   {
    "id": "metric:pm25_ugm3",
    "kind": "metric",
    "label": "PM2.5",
    "topic": "air",
-   "n": 469,
+   "n": 434,
    "flag": false
   },
   {
@@ -147,7 +147,7 @@
    "kind": "metric",
    "label": "Ozone",
    "topic": "air",
-   "n": 48,
+   "n": 45,
    "flag": false
   },
   {
@@ -455,14 +455,14 @@
    "kind": "topic",
    "label": "Water",
    "topic": "water",
-   "n": 10162
+   "n": 10550
   },
   {
    "id": "metric:stage_m",
    "kind": "metric",
    "label": "Stage (gauge height)",
    "topic": "water",
-   "n": 5313,
+   "n": 5519,
    "flag": false
   },
   {
@@ -470,7 +470,7 @@
    "kind": "metric",
    "label": "Streamflow",
    "topic": "water",
-   "n": 4374,
+   "n": 4546,
    "flag": false
   },
   {
@@ -478,7 +478,7 @@
    "kind": "metric",
    "label": "Water temperature",
    "topic": "water",
-   "n": 475,
+   "n": 485,
    "flag": false
   },
   {
@@ -574,14 +574,14 @@
    "kind": "topic",
    "label": "Weather",
    "topic": "weather",
-   "n": 9208
+   "n": 8599
   },
   {
    "id": "metric:temp_c",
    "kind": "metric",
    "label": "Temperature",
    "topic": "weather",
-   "n": 1316,
+   "n": 1233,
    "flag": false
   },
   {
@@ -589,7 +589,7 @@
    "kind": "metric",
    "label": "Dew point",
    "topic": "weather",
-   "n": 1315,
+   "n": 1228,
    "flag": false
   },
   {
@@ -597,7 +597,7 @@
    "kind": "metric",
    "label": "Relative humidity",
    "topic": "weather",
-   "n": 1315,
+   "n": 1227,
    "flag": false
   },
   {
@@ -605,7 +605,7 @@
    "kind": "metric",
    "label": "Pressure",
    "topic": "weather",
-   "n": 1316,
+   "n": 1233,
    "flag": false
   },
   {
@@ -613,7 +613,7 @@
    "kind": "metric",
    "label": "Sustained wind",
    "topic": "weather",
-   "n": 1292,
+   "n": 1212,
    "flag": false
   },
   {
@@ -621,7 +621,7 @@
    "kind": "metric",
    "label": "Wind gust",
    "topic": "weather",
-   "n": 0,
+   "n": 3,
    "flag": false
   },
   {
@@ -629,7 +629,7 @@
    "kind": "metric",
    "label": "Rainfall",
    "topic": "weather",
-   "n": 1339,
+   "n": 1235,
    "flag": false
   },
   {
@@ -653,7 +653,7 @@
    "kind": "metric",
    "label": "Visibility",
    "topic": "weather",
-   "n": 1315,
+   "n": 1228,
    "flag": false
   },
   {
@@ -713,22 +713,22 @@
    "flag": true
   },
   {
-   "id": "feed:usgs_water",
-   "kind": "feed",
-   "label": "usgs_water",
-   "n": 10162
-  },
-  {
    "id": "feed:iem_asos",
    "kind": "feed",
    "label": "iem_asos",
-   "n": 9185
+   "n": 8597
+  },
+  {
+   "id": "feed:usgs_water",
+   "kind": "feed",
+   "label": "usgs_water",
+   "n": 10550
   },
   {
    "id": "feed:airnow",
    "kind": "feed",
    "label": "airnow",
-   "n": 517
+   "n": 479
   },
   {
    "id": "feed:ams_grain",
@@ -740,7 +740,7 @@
    "id": "feed:cocorahs",
    "kind": "feed",
    "label": "cocorahs",
-   "n": 23
+   "n": 2
   },
   {
    "id": "event:351",
@@ -906,9 +906,23 @@
    "label": "Shelby"
   },
   {
-   "id": "event:364",
+   "id": "event:366",
    "kind": "event",
-   "label": "PM2.5 38 \u00b5g/m\u00b3 (AQI 107, unhealthy for sensitive groups) \u2014 St. Clair County",
+   "label": "PM2.5 45.9 \u00b5g/m\u00b3 (AQI 127, unhealthy for sensitive groups) \u2014 Madison County",
+   "topic": "air",
+   "n": 2,
+   "score": 0.95,
+   "verified": true
+  },
+  {
+   "id": "county:17119",
+   "kind": "county",
+   "label": "Madison"
+  },
+  {
+   "id": "event:365",
+   "kind": "event",
+   "label": "PM2.5 39.3 \u00b5g/m\u00b3 (AQI 110, unhealthy for sensitive groups) \u2014 St. Clair County",
    "topic": "air",
    "n": 1,
    "score": 0.95,
@@ -920,6 +934,15 @@
    "label": "St. Clair"
   },
   {
+   "id": "event:364",
+   "kind": "event",
+   "label": "PM2.5 38 \u00b5g/m\u00b3 (AQI 107, unhealthy for sensitive groups) \u2014 St. Clair County",
+   "topic": "air",
+   "n": 1,
+   "score": 0.95,
+   "verified": true
+  },
+  {
    "id": "event:363",
    "kind": "event",
    "label": "PM2.5 36.1 \u00b5g/m\u00b3 (AQI 102, unhealthy for sensitive groups) \u2014 Madison County",
@@ -927,11 +950,6 @@
    "n": 1,
    "score": 0.95,
    "verified": true
-  },
-  {
-   "id": "county:17119",
-   "kind": "county",
-   "label": "Madison"
   },
   {
    "id": "event:349",
@@ -950,6 +968,20 @@
    "n": 1,
    "score": 0.95,
    "verified": true
+  },
+  {
+   "id": "event:367",
+   "kind": "event",
+   "label": "Visibility down to 1/8 mi \u2014 Winnebago County",
+   "topic": "weather",
+   "n": 1,
+   "score": 0.9,
+   "verified": true
+  },
+  {
+   "id": "county:17201",
+   "kind": "county",
+   "label": "Winnebago"
   }
  ],
  "links": [
@@ -1446,76 +1478,76 @@
    "weight": 1
   },
   {
-   "source": "feed:usgs_water",
-   "target": "metric:stage_m",
-   "kind": "reports",
-   "weight": 5313
-  },
-  {
-   "source": "feed:usgs_water",
-   "target": "metric:discharge_cms",
-   "kind": "reports",
-   "weight": 4374
-  },
-  {
-   "source": "feed:usgs_water",
-   "target": "metric:water_temp_c",
-   "kind": "reports",
-   "weight": 475
-  },
-  {
    "source": "feed:iem_asos",
    "target": "metric:temp_c",
    "kind": "reports",
-   "weight": 1316
+   "weight": 1233
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:dewpoint_c",
    "kind": "reports",
-   "weight": 1315
+   "weight": 1228
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:humidity_pct",
    "kind": "reports",
-   "weight": 1315
+   "weight": 1227
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:wind_ms",
    "kind": "reports",
-   "weight": 1292
+   "weight": 1212
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:rain_mm",
    "kind": "reports",
-   "weight": 1316
+   "weight": 1233
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:pressure_hpa",
    "kind": "reports",
-   "weight": 1316
+   "weight": 1233
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:visibility_km",
    "kind": "reports",
-   "weight": 1315
+   "weight": 1228
+  },
+  {
+   "source": "feed:usgs_water",
+   "target": "metric:stage_m",
+   "kind": "reports",
+   "weight": 5519
+  },
+  {
+   "source": "feed:usgs_water",
+   "target": "metric:discharge_cms",
+   "kind": "reports",
+   "weight": 4546
+  },
+  {
+   "source": "feed:usgs_water",
+   "target": "metric:water_temp_c",
+   "kind": "reports",
+   "weight": 485
   },
   {
    "source": "feed:airnow",
    "target": "metric:ozone_ppb",
    "kind": "reports",
-   "weight": 48
+   "weight": 45
   },
   {
    "source": "feed:airnow",
    "target": "metric:pm25_ugm3",
    "kind": "reports",
-   "weight": 469
+   "weight": 434
   },
   {
    "source": "feed:ams_grain",
@@ -1536,10 +1568,16 @@
    "weight": 12
   },
   {
+   "source": "feed:iem_asos",
+   "target": "metric:wind_gust_ms",
+   "kind": "reports",
+   "weight": 3
+  },
+  {
    "source": "feed:cocorahs",
    "target": "metric:rain_mm",
    "kind": "reports",
-   "weight": 23
+   "weight": 2
   },
   {
    "source": "event:351",
@@ -1686,6 +1724,30 @@
    "weight": 1
   },
   {
+   "source": "event:366",
+   "target": "metric:pm25_ugm3",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:366",
+   "target": "county:17119",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:365",
+   "target": "metric:pm25_ugm3",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:365",
+   "target": "county:17163",
+   "kind": "in",
+   "weight": 1
+  },
+  {
    "source": "event:364",
    "target": "metric:pm25_ugm3",
    "kind": "about",
@@ -1730,6 +1792,18 @@
   {
    "source": "event:350",
    "target": "county:17163",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:367",
+   "target": "metric:visibility_km",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:367",
+   "target": "county:17201",
    "kind": "in",
    "weight": 1
   }
