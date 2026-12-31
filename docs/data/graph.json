@@ -124,14 +124,14 @@
    "kind": "topic",
    "label": "Air",
    "topic": "air",
-   "n": 479
+   "n": 356
   },
   {
    "id": "metric:pm25_ugm3",
    "kind": "metric",
    "label": "PM2.5",
    "topic": "air",
-   "n": 434,
+   "n": 322,
    "flag": false
   },
   {
@@ -147,7 +147,7 @@
    "kind": "metric",
    "label": "Ozone",
    "topic": "air",
-   "n": 45,
+   "n": 34,
    "flag": false
   },
   {
@@ -329,14 +329,14 @@
    "kind": "topic",
    "label": "Earthquakes",
    "topic": "quake",
-   "n": 0
+   "n": 4
   },
   {
    "id": "metric:felt_intensity",
    "kind": "metric",
    "label": "Felt intensity",
    "topic": "quake",
-   "n": 0,
+   "n": 1,
    "flag": false
   },
   {
@@ -344,7 +344,7 @@
    "kind": "metric",
    "label": "Magnitude",
    "topic": "quake",
-   "n": 0,
+   "n": 3,
    "flag": false
   },
   {
@@ -455,14 +455,14 @@
    "kind": "topic",
    "label": "Water",
    "topic": "water",
-   "n": 10550
+   "n": 10177
   },
   {
    "id": "metric:stage_m",
    "kind": "metric",
    "label": "Stage (gauge height)",
    "topic": "water",
-   "n": 5519,
+   "n": 5324,
    "flag": false
   },
   {
@@ -470,7 +470,7 @@
    "kind": "metric",
    "label": "Streamflow",
    "topic": "water",
-   "n": 4546,
+   "n": 4386,
    "flag": false
   },
   {
@@ -478,7 +478,7 @@
    "kind": "metric",
    "label": "Water temperature",
    "topic": "water",
-   "n": 485,
+   "n": 467,
    "flag": false
   },
   {
@@ -574,14 +574,14 @@
    "kind": "topic",
    "label": "Weather",
    "topic": "weather",
-   "n": 8599
+   "n": 8875
   },
   {
    "id": "metric:temp_c",
    "kind": "metric",
    "label": "Temperature",
    "topic": "weather",
-   "n": 1233,
+   "n": 1269,
    "flag": false
   },
   {
@@ -589,7 +589,7 @@
    "kind": "metric",
    "label": "Dew point",
    "topic": "weather",
-   "n": 1228,
+   "n": 1246,
    "flag": false
   },
   {
@@ -597,7 +597,7 @@
    "kind": "metric",
    "label": "Relative humidity",
    "topic": "weather",
-   "n": 1227,
+   "n": 1246,
    "flag": false
   },
   {
@@ -605,7 +605,7 @@
    "kind": "metric",
    "label": "Pressure",
    "topic": "weather",
-   "n": 1233,
+   "n": 1286,
    "flag": false
   },
   {
@@ -613,7 +613,7 @@
    "kind": "metric",
    "label": "Sustained wind",
    "topic": "weather",
-   "n": 1212,
+   "n": 1264,
    "flag": false
   },
   {
@@ -621,7 +621,7 @@
    "kind": "metric",
    "label": "Wind gust",
    "topic": "weather",
-   "n": 3,
+   "n": 2,
    "flag": false
   },
   {
@@ -629,7 +629,7 @@
    "kind": "metric",
    "label": "Rainfall",
    "topic": "weather",
-   "n": 1235,
+   "n": 1288,
    "flag": false
   },
   {
@@ -653,7 +653,7 @@
    "kind": "metric",
    "label": "Visibility",
    "topic": "weather",
-   "n": 1228,
+   "n": 1274,
    "flag": false
   },
   {
@@ -716,19 +716,25 @@
    "id": "feed:iem_asos",
    "kind": "feed",
    "label": "iem_asos",
-   "n": 8597
+   "n": 8873
   },
   {
    "id": "feed:usgs_water",
    "kind": "feed",
    "label": "usgs_water",
-   "n": 10550
+   "n": 10177
   },
   {
    "id": "feed:airnow",
    "kind": "feed",
    "label": "airnow",
-   "n": 479
+   "n": 356
+  },
+  {
+   "id": "feed:usgs_quake",
+   "kind": "feed",
+   "label": "usgs_quake",
+   "n": 4
   },
   {
    "id": "feed:ams_grain",
@@ -771,9 +777,9 @@
    "label": "Lake"
   },
   {
-   "id": "event:361",
+   "id": "event:373",
    "kind": "event",
-   "label": "Magnitude 3.73 M \u2014 Alexander County",
+   "label": "Magnitude 3.2 M \u2014 Alexander County",
    "topic": "quake",
    "n": 1,
    "score": 1.0,
@@ -783,6 +789,24 @@
    "id": "county:17003",
    "kind": "county",
    "label": "Alexander"
+  },
+  {
+   "id": "event:374",
+   "kind": "event",
+   "label": "Felt intensity 4.2 MMI \u2014 Alexander County",
+   "topic": "quake",
+   "n": 1,
+   "score": 1.0,
+   "verified": true
+  },
+  {
+   "id": "event:361",
+   "kind": "event",
+   "label": "Magnitude 3.73 M \u2014 Alexander County",
+   "topic": "quake",
+   "n": 1,
+   "score": 1.0,
+   "verified": true
   },
   {
    "id": "event:362",
@@ -906,6 +930,34 @@
    "label": "Shelby"
   },
   {
+   "id": "event:372",
+   "kind": "event",
+   "label": "PM2.5 43 \u00b5g/m\u00b3 (AQI 119, unhealthy for sensitive groups) \u2014 Macon County",
+   "topic": "air",
+   "n": 1,
+   "score": 0.95,
+   "verified": true
+  },
+  {
+   "id": "county:17115",
+   "kind": "county",
+   "label": "Macon"
+  },
+  {
+   "id": "event:369",
+   "kind": "event",
+   "label": "PM2.5 50.5 \u00b5g/m\u00b3 (AQI 138, unhealthy for sensitive groups) \u2014 St. Clair County",
+   "topic": "air",
+   "n": 3,
+   "score": 0.95,
+   "verified": true
+  },
+  {
+   "id": "county:17163",
+   "kind": "county",
+   "label": "St. Clair"
+  },
+  {
    "id": "event:366",
    "kind": "event",
    "label": "PM2.5 45.9 \u00b5g/m\u00b3 (AQI 127, unhealthy for sensitive groups) \u2014 Madison County",
@@ -927,11 +979,6 @@
    "n": 1,
    "score": 0.95,
    "verified": true
-  },
-  {
-   "id": "county:17163",
-   "kind": "county",
-   "label": "St. Clair"
   },
   {
    "id": "event:364",
@@ -970,7 +1017,21 @@
    "verified": true
   },
   {
-   "id": "event:367",
+   "id": "event:376",
+   "kind": "event",
+   "label": "Visibility down to 1/8 mi \u2014 Cook County",
+   "topic": "weather",
+   "n": 5,
+   "score": 0.9,
+   "verified": true
+  },
+  {
+   "id": "county:17031",
+   "kind": "county",
+   "label": "Cook"
+  },
+  {
+   "id": "event:375",
    "kind": "event",
    "label": "Visibility down to 1/8 mi \u2014 Winnebago County",
    "topic": "weather",
@@ -982,6 +1043,47 @@
    "id": "county:17201",
    "kind": "county",
    "label": "Winnebago"
+  },
+  {
+   "id": "event:371",
+   "kind": "event",
+   "label": "Visibility down to 1/8 mi \u2014 St. Clair County",
+   "topic": "weather",
+   "n": 1,
+   "score": 0.9,
+   "verified": true
+  },
+  {
+   "id": "event:367",
+   "kind": "event",
+   "label": "Visibility down to 1/8 mi \u2014 Winnebago County",
+   "topic": "weather",
+   "n": 8,
+   "score": 0.9,
+   "verified": true
+  },
+  {
+   "id": "event:370",
+   "kind": "event",
+   "label": "Visibility down to 1/8 mi \u2014 McLean County",
+   "topic": "weather",
+   "n": 1,
+   "score": 0.9,
+   "verified": true
+  },
+  {
+   "id": "county:17113",
+   "kind": "county",
+   "label": "McLean"
+  },
+  {
+   "id": "event:368",
+   "kind": "event",
+   "label": "Visibility down to 1/8 mi \u2014 St. Clair County",
+   "topic": "weather",
+   "n": 1,
+   "score": 0.9,
+   "verified": true
   }
  ],
  "links": [
@@ -1481,73 +1583,85 @@
    "source": "feed:iem_asos",
    "target": "metric:temp_c",
    "kind": "reports",
-   "weight": 1233
+   "weight": 1269
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:dewpoint_c",
    "kind": "reports",
-   "weight": 1228
+   "weight": 1246
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:humidity_pct",
    "kind": "reports",
-   "weight": 1227
+   "weight": 1246
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:wind_ms",
    "kind": "reports",
-   "weight": 1212
+   "weight": 1264
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:rain_mm",
    "kind": "reports",
-   "weight": 1233
+   "weight": 1286
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:pressure_hpa",
    "kind": "reports",
-   "weight": 1233
+   "weight": 1286
   },
   {
    "source": "feed:iem_asos",
    "target": "metric:visibility_km",
    "kind": "reports",
-   "weight": 1228
-  },
-  {
-   "source": "feed:usgs_water",
-   "target": "metric:stage_m",
-   "kind": "reports",
-   "weight": 5519
+   "weight": 1274
   },
   {
    "source": "feed:usgs_water",
    "target": "metric:discharge_cms",
    "kind": "reports",
-   "weight": 4546
+   "weight": 4386
+  },
+  {
+   "source": "feed:usgs_water",
+   "target": "metric:stage_m",
+   "kind": "reports",
+   "weight": 5324
   },
   {
    "source": "feed:usgs_water",
    "target": "metric:water_temp_c",
    "kind": "reports",
-   "weight": 485
+   "weight": 467
   },
   {
    "source": "feed:airnow",
    "target": "metric:ozone_ppb",
    "kind": "reports",
-   "weight": 45
+   "weight": 34
   },
   {
    "source": "feed:airnow",
    "target": "metric:pm25_ugm3",
    "kind": "reports",
-   "weight": 434
+   "weight": 322
+  },
+  {
+   "source": "feed:usgs_quake",
+   "target": "metric:magnitude",
+   "kind": "reports",
+   "weight": 3
+  },
+  {
+   "source": "feed:iem_asos",
+   "target": "metric:wind_gust_ms",
+   "kind": "reports",
+   "weight": 2
   },
   {
    "source": "feed:ams_grain",
@@ -1568,10 +1682,10 @@
    "weight": 12
   },
   {
-   "source": "feed:iem_asos",
-   "target": "metric:wind_gust_ms",
+   "source": "feed:usgs_quake",
+   "target": "metric:felt_intensity",
    "kind": "reports",
-   "weight": 3
+   "weight": 1
   },
   {
    "source": "feed:cocorahs",
@@ -1600,6 +1714,30 @@
   {
    "source": "event:352",
    "target": "county:17097",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:373",
+   "target": "metric:magnitude",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:373",
+   "target": "county:17003",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:374",
+   "target": "metric:felt_intensity",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:374",
+   "target": "county:17003",
    "kind": "in",
    "weight": 1
   },
@@ -1724,6 +1862,30 @@
    "weight": 1
   },
   {
+   "source": "event:372",
+   "target": "metric:pm25_ugm3",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:372",
+   "target": "county:17115",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:369",
+   "target": "metric:pm25_ugm3",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:369",
+   "target": "county:17163",
+   "kind": "in",
+   "weight": 1
+  },
+  {
    "source": "event:366",
    "target": "metric:pm25_ugm3",
    "kind": "about",
@@ -1791,6 +1953,42 @@
   },
   {
    "source": "event:350",
+   "target": "county:17163",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:376",
+   "target": "metric:visibility_km",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:376",
+   "target": "county:17031",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:375",
+   "target": "metric:visibility_km",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:375",
+   "target": "county:17201",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:371",
+   "target": "metric:visibility_km",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:371",
    "target": "county:17163",
    "kind": "in",
    "weight": 1
@@ -1804,6 +2002,30 @@
   {
    "source": "event:367",
    "target": "county:17201",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:370",
+   "target": "metric:visibility_km",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:370",
+   "target": "county:17113",
+   "kind": "in",
+   "weight": 1
+  },
+  {
+   "source": "event:368",
+   "target": "metric:visibility_km",
+   "kind": "about",
+   "weight": 1
+  },
+  {
+   "source": "event:368",
+   "target": "county:17163",
    "kind": "in",
    "weight": 1
   }
