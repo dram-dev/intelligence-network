@@ -4,7 +4,7 @@
   "topic": "weather",
   "title": "Visibility down to 1/8 mi \u2014 Cook County",
   "severity": 0.4,
-  "status": "open",
+  "status": "closed",
   "counties": [
    "Lake"
   ],
@@ -12,181 +12,12 @@
    "17097"
   ],
   "opened_at": "2026-12-31T01:52:00+00:00",
-  "updated_at": "2026-12-31T06:52:00+00:00",
+  "updated_at": "2026-12-31T10:52:00+00:00",
   "lat": 42.121,
   "lon": -87.905,
-  "brief": "Visibility in Cook County dropped to 1/8 mile [1]. This observation was verified by five official sources and four citizen reports [1].",
+  "brief": "Visibility in Cook County dropped to 1/8 mile [1]. This observation was verified by nine official sources and eight citizen reports [1].",
   "facts": [
-   "Visibility peak 1/8 mi in Cook County, from -4 people and 5 official sources, verified"
-  ]
- },
- {
-  "id": 180,
-  "topic": "weather",
-  "title": "Visibility down to 1/8 mi \u2014 Winnebago County",
-  "severity": 0.4,
-  "status": "closed",
-  "counties": [
-   "Winnebago"
-  ],
-  "fips": [
-   "17201"
-  ],
-  "opened_at": "2026-12-30T18:54:00+00:00",
-  "updated_at": "2026-12-30T18:54:00+00:00",
-  "lat": 42.192,
-  "lon": -89.088,
-  "brief": "Visibility dropped to 1/8 mile in Winnebago County [1]. This observation was verified by one official source [1].",
-  "facts": [
-   "Visibility peak 1/8 mi in Winnebago County, from 1 official source, verified"
-  ]
- },
- {
-  "id": 179,
-  "topic": "quake",
-  "title": "Magnitude 3.2 M \u2014 Alexander County",
-  "severity": 0.4,
-  "status": "closed",
-  "counties": [
-   "Alexander"
-  ],
-  "fips": [
-   "17003"
-  ],
-  "opened_at": "2026-12-30T18:00:56+00:00",
-  "updated_at": "2026-12-30T18:00:56+00:00",
-  "lat": 36.311,
-  "lon": -89.478,
-  "brief": "The storm peaked at magnitude 3.2 M in Alexander County [1]. Felt intensity reached 4.2 MMI in the same area [2]. Both data points are verified by one official source [1][2].",
-  "facts": [
-   "Magnitude peak 3.2 M in Alexander County, from 1 official source, verified",
-   "Felt intensity peak 4.2 MMI in Alexander County, from 1 official source, verified"
-  ]
- },
- {
-  "id": 178,
-  "topic": "air",
-  "title": "PM2.5 43 \u00b5g/m\u00b3 (AQI 119, unhealthy for sensitive groups) \u2014 Macon County",
-  "severity": 0.4,
-  "status": "closed",
-  "counties": [
-   "Macon"
-  ],
-  "fips": [
-   "17115"
-  ],
-  "opened_at": "2026-12-30T17:00:00+00:00",
-  "updated_at": "2026-12-30T17:00:00+00:00",
-  "lat": 39.867,
-  "lon": -88.926,
-  "brief": "PM2.5 levels peaked at 43 \u00b5g/m\u00b3 in Macon County [1]. This data comes from one official source [1]. The reading has been verified [1].",
-  "facts": [
-   "PM2.5 peak 43 \u00b5g/m\u00b3 in Macon County, from 1 official source, verified"
-  ]
- },
- {
-  "id": 177,
-  "topic": "weather",
-  "title": "Visibility down to 1/8 mi \u2014 St. Clair County",
-  "severity": 0.4,
-  "status": "closed",
-  "counties": [
-   "St. Clair"
-  ],
-  "fips": [
-   "17163"
-  ],
-  "opened_at": "2026-12-30T16:31:00+00:00",
-  "updated_at": "2026-12-30T16:31:00+00:00",
-  "lat": 38.545,
-  "lon": -89.852,
-  "brief": "Visibility dropped to 1/8 mile in St. Clair County [1]. This observation was verified by one official source [1].",
-  "facts": [
-   "Visibility peak 1/8 mi in St. Clair County, from 1 official source, verified"
-  ]
- },
- {
-  "id": 175,
-  "topic": "air",
-  "title": "PM2.5 50.5 \u00b5g/m\u00b3 (AQI 138, unhealthy for sensitive groups) \u2014 St. Clair County",
-  "severity": 0.4,
-  "status": "closed",
-  "counties": [
-   "St. Clair"
-  ],
-  "fips": [
-   "17163"
-  ],
-  "opened_at": "2026-12-30T14:00:00+00:00",
-  "updated_at": "2026-12-30T16:00:00+00:00",
-  "lat": 38.612,
-  "lon": -90.161,
-  "brief": "PM2.5 levels peaked at 50.5 \u00b5g/m\u00b3 in St. Clair County [1]. This data was verified by three official sources and two citizen reports [1].",
-  "facts": [
-   "PM2.5 peak 50.5 \u00b5g/m\u00b3 in St. Clair County, from -2 people and 3 official sources, verified"
-  ]
- },
- {
-  "id": 173,
-  "topic": "weather",
-  "title": "Visibility down to 1/8 mi \u2014 Winnebago County",
-  "severity": 0.4,
-  "status": "closed",
-  "counties": [
-   "Winnebago"
-  ],
-  "fips": [
-   "17201"
-  ],
-  "opened_at": "2026-12-30T07:54:00+00:00",
-  "updated_at": "2026-12-30T14:54:00+00:00",
-  "lat": 42.192,
-  "lon": -89.088,
-  "brief": "Visibility in Winnebago County dropped to 1/8 mile [1]. This observation was verified by eight official sources and seven citizen reports [1].",
-  "facts": [
-   "Visibility peak 1/8 mi in Winnebago County, from -7 people and 8 official sources, verified"
-  ]
- },
- {
-  "id": 176,
-  "topic": "weather",
-  "title": "Visibility down to 1/8 mi \u2014 McLean County",
-  "severity": 0.4,
-  "status": "closed",
-  "counties": [
-   "McLean"
-  ],
-  "fips": [
-   "17113"
-  ],
-  "opened_at": "2026-12-30T14:00:00+00:00",
-  "updated_at": "2026-12-30T14:00:00+00:00",
-  "lat": 40.477,
-  "lon": -88.916,
-  "brief": "Visibility dropped to 1/8 mile in McLean County [1]. This observation was verified by one official source [1].",
-  "facts": [
-   "Visibility peak 1/8 mi in McLean County, from 1 official source, verified"
-  ]
- },
- {
-  "id": 174,
-  "topic": "weather",
-  "title": "Visibility down to 1/8 mi \u2014 St. Clair County",
-  "severity": 0.4,
-  "status": "closed",
-  "counties": [
-   "St. Clair"
-  ],
-  "fips": [
-   "17163"
-  ],
-  "opened_at": "2026-12-30T12:55:00+00:00",
-  "updated_at": "2026-12-30T12:55:00+00:00",
-  "lat": 38.545,
-  "lon": -89.852,
-  "brief": "Visibility dropped to 1/8 mile in St. Clair County [1]. This observation was verified by one official source [1].",
-  "facts": [
-   "Visibility peak 1/8 mi in St. Clair County, from 1 official source, verified"
+   "Visibility peak 1/8 mi in Cook County, from -8 people and 9 official sources, verified"
   ]
  }
 ]
